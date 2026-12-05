@@ -1,14 +1,78 @@
 {
-  "lastUpdated": "2026-12-05T17:42:12.890Z",
+  "lastUpdated": "2026-12-05T23:45:59.089Z",
   "finanza": {
     "italia": [
+      {
+        "title": "Il mondo della Sanità in piazza: “Ci svendono ai privati. Ora il governo deve ascoltarci”",
+        "link": "https://www.repubblica.it/economia/2026/12/06/news/il_mondo_della_sanita_in_piazza_ci_svendono_ai_privati_ora_il_governo_deve_ascoltarci-425775598/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-05T21:00:00.000Z",
+        "excerpt": "Per la prima volta sfilano insieme 65 sigle: siamo pronti allo sciopero generale. I sindacati: “Soldi e riforme per salvare il sistema”. Landini: investire sul territorio",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/05/220328510-25e00654-5001-43d1-a49c-fd5aa7eac7f6.jpg"
+      },
+      {
+        "title": "Verso l'intesa Ue sull'euro digitale, resta il nodo dell'accesso per i sanzionati",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/verso-lintesa-ue-sulleuro-digitale-resta-il-nodo-dellaccesso-per-i-sanzionati_a073ffc1-3818-4404-976b-194be67263e6.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-05T20:09:01.000Z",
+        "excerpt": "Atteso il negoziato finale mercoledì 9 dicembre. Spunta l'ipotesi della clausola di revisione",
+        "image": null
+      },
+      {
+        "title": "Migliaia in piazza a Roma per 'La Terra chiamò - Insieme per il clima'",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/migliaia-in-piazza-a-roma-per-la-terra-chiamo-insieme-per-il-clima_59c749b1-9de7-4708-a92a-ba83498c2fdd.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-05T20:05:08.000Z",
+        "excerpt": "Organizzatori: 'Siamo in 20mila'. Le associazioni chiedono cambio di passo alla politica",
+        "image": null
+      },
+      {
+        "title": "Elettricità futura, 'spiace che Meloni veda elettrico unico responsabile caro energia'",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/elettricita-futura-spiace-che-meloni-veda-elettrico-unico-responsabile-caro_436159ac-d12e-4c4e-9284-7d9d0e2970d4.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-05T19:15:59.000Z",
+        "excerpt": "'Ci piacerebbe confronto diretto', 'crisi dipende soprattutto da prezzo gas'",
+        "image": null
+      },
       {
         "title": "Quei 260 “non so” che inguaiano Huang: “Ha chiuso gli occhi”",
         "link": "https://www.repubblica.it/economia/2026/12/05/news/quei_260_non_so_che_inguaiano_huang_ha_chiuso_gli_occhi-425774979/?rss",
         "source": "Repubblica Economia",
-        "pubDate": "2026-12-05T17:30:20.000Z",
+        "pubDate": "2026-12-05T18:49:38.000Z",
         "excerpt": "I documenti dell’audizione del 1° dicembre: device incustoditi mentre dormiva con l’amante-spia. Il manager credeva di avere il via libera di Trump",
         "image": "https://www.repstatic.it/content/nazionale/img/2026/12/05/183006951-f41cab50-2905-418d-8710-dcaae5c4c8a0.jpg"
+      },
+      {
+        "title": "++ Meloni, ai medici in piazza ha già dato risposte l'ultimo Cdm ++",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/meloni-ai-medici-in-piazza-ha-gia-dato-risposte-lultimo-cdm_5d6c8b71-f1d0-485c-8c76-5d45a2c35595.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-05T18:23:58.000Z",
+        "excerpt": "Approvato il rinnovo del contratto anche per infermieri e sanitari",
+        "image": null
+      },
+      {
+        "title": "Anthropic e OpenAI: i modelli AI hanno scoperto falle nella crittografia",
+        "link": "https://it.investing.com/news/stock-market-news/anthropic-e-openai-i-modelli-ai-hanno-scoperto-falle-nella-crittografia-3677555",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-05T18:17:44.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXNPEB5S0BB_M.jpg"
+      },
+      {
+        "title": "Meloni: a fine legislatura l’Italia  fuori dalla procedura Ue. Presto  2,5 miliardi contro il caro bollette",
+        "link": "https://www.ilsole24ore.com/art/meloni-fine-legislatura-l-italia-fuori-procedura-ue-deficit-eccessivo-AJUIBOdC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-05T17:49:00.000Z",
+        "excerpt": "«Quando questa legislatura finirà l’Italia sarà fuori dalla procedura per deficit eccessivo e sarà più libera perché non dovrà più rendere conto a Bruxelles di ogni euro ogni sei mesi....",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/06/Immagini/Ritagli/LP_25004807-U54038044884fAt-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Mercedes-Benz sigla un accordo da 7 miliardi in Germania con i sindacati",
+        "link": "https://it.investing.com/news/stock-market-news/mercedesbenz-sigla-un-accordo-da-7-miliardi-in-germania-con-i-sindacati-3677547",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-05T17:33:54.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXNPEB6R0AQ_M.jpg"
       },
       {
         "title": ">>>ANSA/ Cala la domanda di gas in Asia e il prezzo scende in Europa",
@@ -32,14 +96,6 @@
         "source": "ANSA Economia",
         "pubDate": "2026-12-05T16:58:45.000Z",
         "excerpt": "Elisa madrina dell'iniziativa, in piazza esponenti di cultura, spettacolo e scienza",
-        "image": null
-      },
-      {
-        "title": "Immacolata: albero per 9 famiglie su 10: in 3,6 milioni scelgono quello vero",
-        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/immacolata-albero-per-9-famiglie-su-10-in-36-milioni-scelgono-quello-vero_38f9a2f8-49eb-426e-9164-ede4f3802557.html",
-        "source": "ANSA Economia",
-        "pubDate": "2026-12-05T16:29:04.000Z",
-        "excerpt": "Indagine Coldiretti/Ixè, spesa media di 45 euro, cresce svolta green con addobbi naturali",
         "image": null
       },
       {
@@ -115,28 +171,12 @@
         "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/06/Immagini/Ritagli/4564fec7a2909a1378c7d6841dd63096-U32751205533QPq-1440x752@IlSole24Ore-Web.jpg"
       },
       {
-        "title": "Su euro digitale si cerca intesa Ue il 9, 'accesso universale' ma nodo sanzioni",
-        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/su-euro-digitale-si-cerca-intesa-ue-il-9-accesso-universale-ma-nodo-sanzioni_8b086e67-d5f8-41ea-a093-0f77a7ce358f.html",
-        "source": "ANSA Economia",
-        "pubDate": "2026-12-05T14:07:56.000Z",
-        "excerpt": "Possibile rinvio delle misure a tutela dei sanzionati. Ipotesi clausola di revisione",
-        "image": null
-      },
-      {
         "title": "Il segnale rialzista di Morgan Stanley: le azioni europee potrebbero rimbalzare",
         "link": "https://it.investing.com/news/stock-market-news/il-segnale-rialzista-di-morgan-stanley-le-azioni-europee-potrebbero-rimbalzare-3677518",
         "source": "Investing.com Italia",
         "pubDate": "2026-12-05T14:07:45.000Z",
         "excerpt": "",
         "image": "https://content-media.investing.com/news/LYNXMPEE3B0E7_M.jpg"
-      },
-      {
-        "title": "Bitcoin ancora in calo, scende sotto i 42.000 dollari",
-        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/bitcoin-ancora-in-calo-scende-sotto-i-42.000-dollari_4a95ba2d-a1d4-4701-9e8f-6cfb3a8d5b73.html",
-        "source": "ANSA Economia",
-        "pubDate": "2026-12-05T14:07:44.000Z",
-        "excerpt": "Per la prima volta in quasi tre anni",
-        "image": null
       },
       {
         "title": "Colto da malore, il padre di Elon Musk in terapia intensiva a Roma",
@@ -147,20 +187,20 @@
         "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/06/Immagini/Ritagli/2025-06-09T110605Z_757730849_RC2VYEAYHVQU_RTRMADP_3_USA-TRUMP-MUSK-U55851063217Zky-1440x752@IlSole24Ore-Web.JPG"
       },
       {
-        "title": "Emergenza casa, Gamberini (Legacoop): “Il pubblico metta i terreni o non c’è abitare sostenibile”",
-        "link": "https://www.repubblica.it/economia/2026/12/05/news/emergenza_casa_gamberini_legacoop_il_pubblico_metta_i_terreni_o_non_c_e_abitare_sostenibile-425772519/?rss",
-        "source": "Repubblica Economia",
-        "pubDate": "2026-12-05T14:00:00.000Z",
-        "excerpt": "“Con il nostro modello housing alla metà del prezzo”. I dubbi sull’efficacia del Piano Casa e sulla manovra: “Non ha direzione”",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/04/160628323-2c10e6e7-27e0-4076-b6a5-60017313ba0b.jpg"
-      },
-      {
         "title": "A Milano l’affitto arriva a mangiarsi il 76% dello stipendio. Cinque ricette per la sostenibilità",
         "link": "https://www.repubblica.it/economia/2026/12/05/news/a_milano_l_affitto_arriva_a_mangiarsi_il_76_dello_stipendio_cinque_ricette_per_la_sostenibilita-425772517/?rss",
         "source": "Repubblica Economia",
         "pubDate": "2026-12-05T14:00:00.000Z",
         "excerpt": "Un italiano su quattro in difficoltà. Le soluzioni sulla base dei modelli europei: dal progetto “Case ai lavoratori” alle piattaforme di acquisti comuni",
         "image": "https://www.repstatic.it/content/nazionale/img/2026/12/04/160611773-2198086b-8fa6-4708-8ab3-acca607c7aaf.jpg"
+      },
+      {
+        "title": "Emergenza casa, Gamberini (Legacoop): “Il pubblico metta i terreni o non c’è abitare sostenibile”",
+        "link": "https://www.repubblica.it/economia/2026/12/05/news/emergenza_casa_gamberini_legacoop_il_pubblico_metta_i_terreni_o_non_c_e_abitare_sostenibile-425772519/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-05T14:00:00.000Z",
+        "excerpt": "“Con il nostro modello housing alla metà del prezzo”. I dubbi sull’efficacia del Piano Casa e sulla manovra: “Non ha direzione”",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/04/160628323-2c10e6e7-27e0-4076-b6a5-60017313ba0b.jpg"
       },
       {
         "title": "Meno italiani in viaggio per il Ponte dell’Immacolata, ma spese su a 9,6 miliardi. Vincono le città",
@@ -171,28 +211,12 @@
         "image": "https://www.repstatic.it/content/nazionale/img/2026/12/05/145743554-559f8064-1fe1-41de-945a-120047f11277.jpg"
       },
       {
-        "title": "Orcel sfonda in Germania ma pensa ancora a Banco Bpm",
-        "link": "https://www.repubblica.it/economia/2026/12/05/news/banche_orcel_commerz_unicredit_germania_banco_bpm-425774574/?rss",
-        "source": "Repubblica Economia",
-        "pubDate": "2026-12-05T13:50:17.000Z",
-        "excerpt": "Il 4 febbraio la svolta su Commerzbank con l’arrivo del management che guiderà la gestione operativa e la fusione con Hypovereinsbank. In Italia il risiko è al termine ma Unicredit considera le ultime possibilità prima c",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/05/145007165-b7119ae9-8643-48de-8829-eec9dc4c4825.jpg"
-      },
-      {
         "title": "Manovra,  emendamento del governo: le Regioni potranno gestire direttamente il 112",
         "link": "https://www.ilsole24ore.com/art/manovra-emendamento-governo-regioni-potranno-gestire-direttamente-112-AJIAFCdC",
         "source": "Il Sole 24 Ore",
         "pubDate": "2026-12-05T13:15:00.000Z",
         "excerpt": "Alle Regioni la gestione del numero unico europeo 112, laddove svolta da società in house, con conseguenti nuove assunzioni ma senza maggiori oneri, per rendere il servizio più efficiente. Lo...",
         "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/06/Immagini/Ritagli/15_centrale-operativa-112-fotogramma-U13186172108LNX-1440x752@IlSole24Ore-Web.JPG"
-      },
-      {
-        "title": "Sono stati inaugurati i nuovi tornanti del colle di Tenda",
-        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/sono-stati-inaugurati-i-nuovi-tornanti-del-colle-di-tenda_264de913-598b-417a-ae51-7059b6173d10.html",
-        "source": "ANSA Economia",
-        "pubDate": "2026-12-05T13:05:58.000Z",
-        "excerpt": "Ad Anas: \"Ora appalto canna storica\", cerimonia con Alberto di Monaco",
-        "image": null
       },
       {
         "title": "La NHTSA chiude la petizione di richiamo per accelerazione involontaria di Tesla Inc",
@@ -233,33 +257,17 @@
         "pubDate": "2026-12-05T08:44:00.000Z",
         "excerpt": "Beniamino Zuncheddu chiede il risarcimento di 16 milioni per i 32 anni passati in carcere. Il pastore incarcerato innocente nel 1991 e liberato trentadue anni dopo, tornato a Burcei, nella...",
         "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/06/Immagini/Ritagli/Screenshot%202026-12-05%20094152-U00475451624ume-1440x752@IlSole24Ore-Web.png"
-      },
-      {
-        "title": "AI e minacce informatiche, l’Italia alza la guardia: nuova crittografia, fondi per l’Agenzia cyber e regole per i parlamentari",
-        "link": "https://www.ilsole24ore.com/art/ai-l-alert-dell-agenzia-cyber-rafforzare-sistemi-digitali-protetti-crittografia-AJYQZ5cC",
-        "source": "Il Sole 24 Ore",
-        "pubDate": "2026-12-05T08:39:00.000Z",
-        "excerpt": "Le chiavi matematiche che proteggono comunicazioni o firme digitali potrebbero non reggere quanto previsto. E il dubbio non nasce più soltanto dai futuri computer quantistici, ma dai progressi dell’intelligenza artificia",
-        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/06/Immagini/Ritagli/2026-11-18T043451Z_402373404_RC24QOAY6EUQ_RTRMADP_5_CYBERSECURITY-JAVA-U35225667204WMA-1440x752@IlSole24Ore-Web.JPG"
-      },
-      {
-        "title": "Cheniere Energy e Roivant Sciences entreranno nell’S&P 500 nel ribilanciamento trimestrale",
-        "link": "https://it.investing.com/news/stock-market-news/cheniere-energy-e-roivant-sciences-entreranno-nellsp-500-nel-ribilanciamento-trimestrale-3677291",
-        "source": "Investing.com Italia",
-        "pubDate": "2026-12-04T22:49:37.000Z",
-        "excerpt": "",
-        "image": "https://content-media.investing.com/news/SP500StandardandPoors500Index_800x533_L_1657544297.jpg"
-      },
-      {
-        "title": "NVIDIA ritarda il deposito del 10-Q tra indagini su Huang e carenze nei controlli",
-        "link": "https://it.investing.com/news/stock-market-news/nvidia-ritarda-il-deposito-del-10q-tra-indagini-su-huang-e-carenze-nei-controlli-3677245",
-        "source": "Investing.com Italia",
-        "pubDate": "2026-12-04T21:57:36.000Z",
-        "excerpt": "",
-        "image": "https://content-media.investing.com/news/LYNXNPEB6J0AJ_M.jpg"
       }
     ],
     "europa": [
+      {
+        "title": "OpenAI e Anthropic scoprono vulnerabilità nella crittografia. Scatta la corsa a nuovi sistemi di sicurezza",
+        "link": "https://www.ilsole24ore.com/art/openai-e-anthropic-scoprono-vulnerabilita-crittografia-scatta-corsa-nuovi-sistemi-sicurezza-AJRqBOdC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-05T18:26:00.000Z",
+        "excerpt": "Le debolezze sono emerse durante i test di modelli di intelligenza artificiale ancora inediti. Informato il governo americano",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/06/Immagini/Ritagli/2026-12-04T204028Z_116586468_RC22ROAPYUL6_RTRMADP_5_ANTHROPIC-OPENAI-CHINA-U81268635107ZQQ-1440x752@IlSole24Ore-Web.JPG"
+      },
       {
         "title": "Mike Waltz, il ritorno del Berretto Verde alla Casa Bianca: chi è il nuovo portavoce di Trump",
         "link": "https://www.ilsole24ore.com/art/mike-waltz-ritorno-berretto-verde-casa-bianca-chi-e-nuovo-portavoce-trump-AJR1uGdC",
@@ -309,7 +317,7 @@
         "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/06/Immagini/Ritagli/2026-12-04T230853Z_1252074741_RC2B1PAWZ343_RTRMADP_5_USA-TRUMP-U83367552722tan-1440x752@IlSole24Ore-Web.JPG"
       },
       {
-        "title": "Pakistan, attacco a una miniera: otto morti. Due australiani tra gli oltre 20 ostaggi",
+        "title": "Pakistan, morti tutti gli assalitori della miniera in Balochistan. Uccisi anche otto ostaggi ",
         "link": "https://www.ilsole24ore.com/art/attaccata-miniera-pakistan-due-australiani-la-trentina-ostaggi-AJ0181cC",
         "source": "Il Sole 24 Ore Mondo",
         "pubDate": "2026-12-05T07:12:00.000Z",
@@ -365,11 +373,11 @@
         "image": "https://content-media.investing.com/news/moved_LYNXMPEM4416N_1200_L.jpg"
       },
       {
-        "title": "Via libera della Corte Suprema alla fucilazione di sabato del killer di Fort Hood  ",
+        "title": "Fucilato il killer di Fort Hood dopo il via libera della Corte Suprema ",
         "link": "https://www.ilsole24ore.com/art/via-libera-corte-suprema-fucilazione-sabato-killer-fort-hood-AJS3hkcC",
         "source": "Il Sole 24 Ore Mondo",
         "pubDate": "2026-12-04T19:35:00.000Z",
-        "excerpt": "La Corte Suprema dà il via libera alla fuciliazione di Nidal Hasan, il killer di Fort Hood. L’esecuzione è in programma sabato 5 dicembre 2026. Lo riporta l’agenzia Bloomberg. Il...",
+        "excerpt": "Il killer di Fort Hood, Nidal Hasan, è stato fucilato da un plotone di esecuzione composto da volontari dell’esercito. La fucilazione è avvenuta nella stessa base in Texas dove Hasan...",
         "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/05/Immagini/Ritagli/004df4e93ffd7b342b0ccd5e73b44cbc-U64724360781Uzh-1440x752@IlSole24Ore-Web.jpg"
       },
       {
@@ -379,25 +387,129 @@
         "pubDate": "2026-12-04T19:21:53.000Z",
         "excerpt": "John Bolton, l’ex consigliere alla sicurezza nazionale di Donald Trump, è stato condannato a sei mesi di carcere per come ha gestito le informazioni riservate di cui era in possesso....",
         "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/05/Immagini/Ritagli/2026-12-04T135334Z_1206834850_RC201PAQ5Q8O_RTRMADP_5_USA-TRUMP-BOLTON-U24415255800nCv-1440x752@IlSole24Ore-Web.JPG"
-      },
-      {
-        "title": "Trump contro la «licence fee: non accetta l’estensione della tassa della BBC a Netflix",
-        "link": "https://www.ilsole24ore.com/art/trump-contro-licence-fee-non-accetta-l-estensione-tassa-bbc-netflix-AJM0ZecC",
-        "source": "Il Sole 24 Ore Mondo",
-        "pubDate": "2026-12-04T19:18:43.000Z",
-        "excerpt": "Il governo inglese ha proposto che il canone che gli utenti britannici devono pagare alla BBC venga esteso anche ai fruitori delle piattaforme online, e questo ha subito creato polemiche...",
-        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/04/Immagini/Ritagli/AP26265816592468-U10128628036QUQ-1440x752@IlSole24Ore-Web.jpg"
       }
     ],
     "usa": [],
     "mondo": [
       {
-        "title": "Cuba, operazione Meatstick: chi è l’uomo che ha sorvolato L’Avana lanciando volantini e snack",
-        "link": "https://www.repubblica.it/esteri/2026/12/05/news/cuba_uomo_sorvola_l_avana_lanciando_volantini_e_snack-425774788/?rss",
+        "title": "Brasile, Jair Bolsonaro dimesso dopo 15 giorni di ricovero in ospedale",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/06/brasile-jair-bolsonaro-dimesso-dopo-15-giorni-di-ricovero-in-ospedale_ce3174cc-59a3-4377-83bc-c38ccd43ed63.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-05T23:34:53.000Z",
+        "excerpt": "Dopo le cure per sub-occlusione intestinale e polmonite torna ai domiciliari",
+        "image": null
+      },
+      {
+        "title": "Eisenkot, per il governo è corsa contro il tempo. Serve il sì degli ortodossi",
+        "link": "https://www.repubblica.it/esteri/2026/12/05/news/eisenkot_governo_corsa_contro_il_tempo_nodo_ultraortodossi-425775489/?rss",
         "source": "Repubblica Esteri",
-        "pubDate": "2026-12-05T17:22:58.000Z",
-        "excerpt": "Canadese e trumpiano, 37 anni, Steve Edwin Mylrea è il misterioso pilota che ieri, con il suo cane, ha bucato indisturbato lo spazio aereo dell’isola. Costretto all’atterraggio d’emergenza in Florida, è finito in manette",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/05/171151544-54bd8aee-35c2-4cb9-8a3a-85f6357337a2.jpg"
+        "pubDate": "2026-12-05T23:34:48.000Z",
+        "excerpt": "A mezzanotte scade il mandato del premier incaricato per formare un esecutivo in Israele. Attesa per il responso di due rabbini",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/05/212019841-0b0b13df-b84f-4d5b-a188-fa61fba77b99.jpg"
+      },
+      {
+        "title": "Brasile, Lula sottoposto a due interventi chirurgici a San Paolo",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/06/brasile-lula-sottoposto-a-due-interventi-chirurgici-a-san-paolo_19e8f06f-d535-419b-b40c-debff84ae67d.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-05T23:12:15.000Z",
+        "excerpt": "Rimossa una lesione tumorale della pelle ed eseguita una blefaroplastica",
+        "image": null
+      },
+      {
+        "title": "Le purghe infinite di Xi: con il leader di Shanghai cadono anche gli amici",
+        "link": "https://www.repubblica.it/esteri/2026/12/06/news/purghe_xi_epurazioni_pechino-425775088/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-05T23:01:00.000Z",
+        "excerpt": "Sono caduti nella rete quattro membri su 24 del Politburo, l’organo direttivo del Partito. Non accadeva dalla Rivoluzione culturale di Mao",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/05/190816702-2cc22824-eb42-4aa6-bd45-201a936ff8d5.jpg"
+      },
+      {
+        "title": "Il Golfo tra guerra e pace al Forum di Doha. Americani grandi assenti, è show di Lavrov",
+        "link": "https://www.repubblica.it/esteri/2026/12/06/news/forum_doha_guerra_show_russia_usa_assenti-425775572/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-05T23:00:00.000Z",
+        "excerpt": "Il Qatar prova a rilanciarsi come mediatore nella regione. Sullo sfondo della conferenza crisi economica e “sfiducia” globale",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/05/215802918-4d9ac5ee-7315-4030-bed2-2f308b3c740f.jpg"
+      },
+      {
+        "title": "Fucilato Nidal Hasan, condannato per la strage di Fort Hood: aveva il viso coperto e un bersaglio sul cuore",
+        "link": "https://www.repubblica.it/esteri/2026/12/05/news/fucilazione_condanna_morte_hasan_killer_fort_hood-425775300/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-05T21:24:19.000Z",
+        "excerpt": "Eseguita la condanna a morte per l’ex psichiatra dell’esercito. Il plotone d'esecuzione era composto da 14 militari, tra cui una donna: quattro con munizioni vere, nove con munizioni a salve. Trump: “Un atto di giustizia",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/05/201344454-2f76986d-31cb-463a-9832-94c5187fd2f2.jpg"
+      },
+      {
+        "title": "Pasdaran, cinque petroliere colpite mentre tentavano di attraversare Hormuz",
+        "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/05/pasdaran-cinque-petroliere-colpite-mentre-tentavano-di-attraversare-hormuz_9c81b52f-8d3a-4eaf-be8d-993b9e76a2f3.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-05T20:47:28.000Z",
+        "excerpt": "",
+        "image": null
+      },
+      {
+        "title": "Slovik, il disertore che ispirò Sinatra, film e libri è l’ultimo militare Usa fucilato (nel ‘45)",
+        "link": "https://www.repubblica.it/esteri/2026/12/05/news/fucilazione_storia_hasan_slovik_sinatra_film-425775445/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-05T20:07:14.000Z",
+        "excerpt": "Ottantuno anni fa il soldato si era rifiutato di combattere in Francia: ignaro firmò la confessione sul modulo della mensa",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/05/210241173-3a669c58-54f4-4466-a110-d672e34866ef.jpg"
+      },
+      {
+        "title": "A Gaza alluvioni e malattie. “La Striscia è zona disastrata”",
+        "link": "https://www.repubblica.it/esteri/2026/12/05/news/gaza_maltempo_crisi_umanitaria_unione_comuni_zona_disastrata-425775193/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-05T20:00:00.000Z",
+        "excerpt": "Dieci campi di rifugiati sono stati completamente sommersi. L’Unione dei Comuni: “Striscia zona disastrata. Catastrofe senza precedenti”",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/05/200853577-3e081807-60bd-40e2-a334-d2b3369f4d4c.jpg"
+      },
+      {
+        "title": "Il killer di Fort Hood è stato fucilato",
+        "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/05/il-killer-di-fort-hood-e-stato-fucilato_0cdda5be-b8d6-477e-92de-22347f19d0fd.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-05T19:31:11.000Z",
+        "excerpt": "La prima di un plotone di esecuzione dal 1945. Nella base militare teatro della sua strage",
+        "image": null
+      },
+      {
+        "title": "Alta tensione a Hormuz, abbattuto un F-16 Usa. “È stata la mano di Dio”",
+        "link": "https://www.repubblica.it/esteri/2026/12/05/news/hormuz_f16_usa_abbattuto_iran_mano_di_dio-425775207/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-05T19:26:19.000Z",
+        "excerpt": "Il pilota salvato da un drone marino. Alcune fonti parlano di fuoco amico, altre di colpi della contraerea. Teheran resta ambigua",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/05/195546898-5f5ec64e-3ef5-413d-9994-0c2f964d86de.jpg"
+      },
+      {
+        "title": "Pakistan, un australiano e due sudafricani tra le vittime in attacco a miniera",
+        "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/05/pakistan-un-australiano-e-due-sudafricani-tra-le-vittime-in-attacco-a-miniera_60782fe8-9ec7-4b9b-9837-6ddad3424de8.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-05T18:12:31.000Z",
+        "excerpt": "Le condoglianze del premier Sharif a Canberra e Pretoria",
+        "image": null
+      },
+      {
+        "title": "OpenAI e Anthropic hanno scoperto debolezze nella crittografia di internet",
+        "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/05/openai-e-anthropic-hanno-scoperto-debolezze-nella-crittografia-di-internet_db3c7b16-0765-4ea9-8530-a4e53aef3dce.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-05T17:48:05.000Z",
+        "excerpt": "Nota congiunta, da questo l'allarme della Nsa. 'Acceleriamo la nostra migrazione al 2027'",
+        "image": null
+      },
+      {
+        "title": "Pakistan, '8 ostaggi uccisi dopo attacco a miniera, morti pure 7 miliziani'",
+        "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/05/pakistan-8-ostaggi-uccisi-dopo-attacco-a-miniera-morti-pure-7-miliziani_0da21cc8-7c2c-4fc4-9037-7013710ac5eb.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-05T17:43:03.000Z",
+        "excerpt": "'Ha perso la vita anche un soldato'",
+        "image": null
+      },
+      {
+        "title": "L’Ue accusa Putin: “Mira ai civili, sono crimini di guerra”. Orrore a Zaporizhzhia",
+        "link": "https://www.repubblica.it/esteri/2026/12/05/news/ue_accusa_putin_crimini_di_guerra_albero_di_natale_a_zaporizhzhia-425775023/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-05T17:41:29.000Z",
+        "excerpt": "La denuncia della Alta rappresentante Kaja Kallas. Drone di Mosca colpisce sotto un grande albero di Natale nella città del sud: cinque feriti tra cui due bimbi. E la Francia dimezzerà i visti turistici ai russi",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/05/184102571-c204cd1d-1fa4-4df2-9e6b-b1bd236140ff.jpg"
       },
       {
         "title": "Venezuela, attaccato il corteo della leader dell'opposizione Machado",
@@ -408,118 +520,6 @@
         "image": null
       },
       {
-        "title": "Mercosur, Lula avverte Argentina e Uruguay sul rispetto degli accordi",
-        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/05/mercosur-lula-avverte-argentina-e-uruguay-sul-rispetto-degli-accordi_383bb2f2-ab61-440f-9445-2a412c28714d.html",
-        "source": "ANSA Mondo",
-        "pubDate": "2026-12-05T14:45:53.000Z",
-        "excerpt": "'Il Brasile non resterà a braccia conserte mentre i suoi interessi vengono danneggiati'",
-        "image": null
-      },
-      {
-        "title": "Uccise il Ceo di UnitedHealth, i legali di Mangione chiedono 25 anni di carcere",
-        "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/05/uccise-il-ceo-di-unitedhealth-i-legali-di-mangione-chiedono-25-anni-di-carcere_da895beb-8a98-498d-8532-79ad812fe34a.html",
-        "source": "ANSA Mondo",
-        "pubDate": "2026-12-05T14:45:22.000Z",
-        "excerpt": "",
-        "image": null
-      },
-      {
-        "title": "Il fisico russo Podvig: “Incidente di Sarov insolito, sappiamo poco di quello che succede lì”",
-        "link": "https://www.repubblica.it/esteri/2026/12/05/news/intervista_fisico_russo_incidente_sarov_insolito_sappiamo_poco-425774515/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2026-12-05T13:25:57.000Z",
-        "excerpt": "Il ricercatore dell’Università di Princeton e dell’Istituto delle Nazioni Unite per il disarmo: “Qualcosa è andato storto ma la versione ufficiale dell’esplosione è la più credibile”. Ed esclude che la causa sia un attac",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/05/142544227-79e46ac8-bb56-4e1a-bd36-155a16c6b3f8.jpg"
-      },
-      {
-        "title": "Municipi di Gaza dichiarano lo stato di disastro, 'crisi senza precedenti'",
-        "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/05/municipi-di-gaza-dichiarano-lo-stato-di-disastro-crisi-senza-precedenti_0c0d7980-3038-41a1-9b4c-810cebd7515a.html",
-        "source": "ANSA Mondo",
-        "pubDate": "2026-12-05T12:27:34.000Z",
-        "excerpt": "Appello all'Onu dopo le forti piogge, 'soccorsi dai Paesi confinanti, aprire i valichi'",
-        "image": null
-      },
-      {
-        "title": "Board of peace, 'accuse ad Hamas di sfruttare sofferenza a Gaza, inaccettabile'",
-        "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/05/board-of-peace-accuse-ad-hamas-di-sfruttare-sofferenza-a-gaza-inaccettabile_f875f0d4-b422-4eac-bada-789aa1165263.html",
-        "source": "ANSA Mondo",
-        "pubDate": "2026-12-05T12:23:48.000Z",
-        "excerpt": "'In un contesto di gravi inondazioni e di un peggioramento delle condizioni invernali'",
-        "image": null
-      },
-      {
-        "title": "Capo MI6, 'da IA rischi potenzialmente catastrofici, Cina e Occidente collaborino'",
-        "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/05/capo-mi6-da-ia-rischi-potenzialmente-catastrofici-cina-e-occidente-collaborino_75032235-3d6e-4809-9f0f-481f1ec29a82.html",
-        "source": "ANSA Mondo",
-        "pubDate": "2026-12-05T11:50:45.000Z",
-        "excerpt": "Blaise Metreweli: 'La guerra con la Russia non è inevitabile ma ci aspettano tempi duri'",
-        "image": null
-      },
-      {
-        "title": "Ue, attacchi sistematici russi sui civili in Ucraina possibili crimini di guerra",
-        "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/05/ue-attacchi-sistematici-russi-sui-civili-in-ucraina-possibili-crimini-di-guerra_88383b7a-8fe6-4018-af02-704750951f89.html",
-        "source": "ANSA Mondo",
-        "pubDate": "2026-12-05T11:29:29.000Z",
-        "excerpt": "L'Alta rappresentante Kallas a nome dei 27, 'Mosca cerca di provocare crisi umanitaria'",
-        "image": null
-      },
-      {
-        "title": "Cannabis, l’Oms avverte: fumare marijuana può essere cancerogeno",
-        "link": "https://www.repubblica.it/esteri/2026/12/05/news/cannabis_oms_avverte_puo_essere_cancerogeno-425774325/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2026-12-05T11:24:25.000Z",
-        "excerpt": "L’Agenzia internazionale per la ricerca sul cancro la inserisce nella lista delle sostanze pericolose per l’uomo. Le evidenze riguardano soprattutto il possibile legame con il tumore ai testicoli. La valutazione non rigu",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/05/122414801-e6a2a3fe-231e-4105-b94b-11fd80bf4c8b.jpg"
-      },
-      {
-        "title": "Scompare durante un viaggio in treno: ritrova il padre dopo 12 anni grazie a un’impronta digitale",
-        "link": "https://www.repubblica.it/esteri/2026/12/05/news/scompare_durante_viaggio_treno_ritrova_padre_dopo_12_anni_grazie_a_impronta_digitale-425774249/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2026-12-05T10:55:26.000Z",
-        "excerpt": "In India, un ragazzo con disabilità si è ricongiunto con la sua famiglia con cui aveva perso ogni contatto dal 2014 grazie a un controllo biometrico",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/05/115515281-d6c2b4a2-7ac4-4c42-a8ac-1e5481f8e1f8.jpg"
-      },
-      {
-        "title": "Entro il 2030 25 milioni di morti per il taglio degli aiuti allo sviluppo. Che adesso si pagano con dati sanitari",
-        "link": "https://www.repubblica.it/esteri/2026/12/05/news/entro_2030_25_milioni_di_morti_per_taglio_aiuti_internazionali_adesso_si_pagano_con_dati_sanitari-425774109/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2026-12-05T09:34:16.000Z",
-        "excerpt": "A denunciarlo è Amnesty International nel suo ultimo rapporto. Che svela anche come l’erogazione di fondi sia sempre più condizionata alla consegna di cartelle cliniche e campioni biologici e patogeni",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/05/103405569-d4107ab1-43ec-4f73-80c6-fd0e93d5bfc8.jpg"
-      },
-      {
-        "title": "Gambia vota per presidenziali a turno unico, favorito di poco l'uscente Barrow",
-        "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/05/gambia-vota-per-presidenziali-a-turno-unico-favorito-di-poco-luscente-barrow_5ac56f25-9f29-4dd7-8d65-5311fb6266e6.html",
-        "source": "ANSA Mondo",
-        "pubDate": "2026-12-05T09:24:43.000Z",
-        "excerpt": "Candidato a terzo mandato, conta su divisione avversari. Urne aperte fino alle 18",
-        "image": null
-      },
-      {
-        "title": "Hong Kong, quello di Abby Choi “fu un massacro”: ergastolo per l’ex marito e i suoi familiari",
-        "link": "https://www.repubblica.it/esteri/2026/12/05/news/hong_kong_omicidio_abby_choi_ergastolo_ex_marito_e_familiari-425774000/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2026-12-05T08:39:26.000Z",
-        "excerpt": "La 28enne era stata trovata smembrata in un appartamento nel 2023. Alex Kwong, suo padre e suo fratello sono stati condannati ieri dopo essersi accusati a vicenda nel corso del processo che ha tenuto tutta la città col f",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/05/093909400-860e0fec-9027-4ad9-99db-a931a1d2d0f4.jpg"
-      },
-      {
-        "title": "Brexit, ecco quanti italiani saranno ammessi ogni anno in Regno Unito nella nuova mobilità giovanile",
-        "link": "https://www.repubblica.it/esteri/2026/12/05/news/brexit_ecco_quanti_italiani_saranno_ammessi_ogni_anno_regno_unito_nuovo_accordo_mobilita_giovanile-425773846/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2026-12-05T07:39:57.000Z",
-        "excerpt": "Sono state decise le quote degli under 32 dai Paesi europei che presto saranno ammessi nel Regno Unito, dove potranno studiare e lavorare liberamente per tre anni. Ma resta un nodo cruciale",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/05/083946063-4a7b1558-f7e8-4523-8839-e1f716875f36.jpg"
-      },
-      {
-        "title": "Mike Waltz nuovo portavoce della Casa Bianca. Succede a Zacharia, in carica per soli 5 giorni",
-        "link": "https://www.repubblica.it/esteri/2026/12/05/news/mike_waltz_nuovo_portavoce_casa_bianca-425773735/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2026-12-05T05:17:10.000Z",
-        "excerpt": "L’annuncio di Trump via Truth, che per i rapporti con la stampa ha scelto l’ambasciatore Usa alle Nazioni Unite. Il ruolo era scoperto da metà ottobre",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/05/061659633-f3fc2cc2-2734-4501-b458-00c422e12295.jpg"
-      },
-      {
         "title": "Il presidente iraniano afferma che l'Iran è pronto al dialogo con gli Stati Uniti",
         "link": "https://www.investing.com/news/commodities-news/iranian-president-says-iran-is-ready-for-dialogue-with-us-5067672",
         "source": "Investing.com Commodities",
@@ -528,7 +528,7 @@
         "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB31E3_L.jpg"
       },
       {
-        "title": "L'oro rimbalza dopo che i dati sull'occupazione negli Stati Uniti mostrano un calo inaspettato dell'occupazione",
+        "title": "L'oro rimbalza dopo che i dati sull'occupazione negli Stati Uniti mostrano un calo imprevisto dell'occupazione",
         "link": "https://www.investing.com/news/commodities-news/gold-holds-weekly-advance-as-crypto-selloff-revives-safehaven-demand-5065990",
         "source": "Investing.com Commodities",
         "pubDate": "2026-12-04T22:15:17.000Z",
@@ -536,7 +536,7 @@
         "image": "https://content-media.investing.com/news/moved_LYNXMPEL2D0V8_L.jpg"
       },
       {
-        "title": "Il petrolio prosegue nella sua discesa, poiché le previsioni sull'offerta di petrolio mettono in ombra le tensioni in Medio Oriente",
+        "title": "Il petrolio prosegue il calo poiché le previsioni sull'offerta di petrolio mettono in ombra le tensioni in Medio Oriente",
         "link": "https://www.investing.com/news/commodities-news/oil-set-for-strongest-weekly-gain-since-october-as-hormuz-tensions-persist-5066012",
         "source": "Investing.com Commodities",
         "pubDate": "2026-12-04T21:50:12.000Z",
@@ -560,7 +560,7 @@
         "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB302V_L.jpg"
       },
       {
-        "title": "Secondo quanto dichiarato da un consulente, i contratti petroliferi del Venezuela saranno rivisti e potrebbero essere modificati se l'opposizione vincerà le elezioni",
+        "title": "Secondo quanto dichiarato da un consulente, i contratti petroliferi del Venezuela saranno rivisti e potrebbero essere modificati se l'opposizione dovesse vincere le elezioni",
         "link": "https://www.investing.com/news/commodities-news/venezuela-oil-contracts-will-be-reviewed-and-could-be-changed-if-opposition-wins-election-adviser-says-5067772",
         "source": "Investing.com Commodities",
         "pubDate": "2026-12-04T17:12:38.000Z",
@@ -576,7 +576,7 @@
         "image": "https://content-media.investing.com/news/LYNXNPEC5E0W5_M.jpg"
       },
       {
-        "title": "Perché oggi i futures sul Brent stanno scendendo?",
+        "title": "Perché i futures sul Brent stanno scendendo oggi?",
         "link": "https://www.investing.com/news/commodities-news/why-are-brent-oil-futures-sliding-today-93CH-5067217",
         "source": "Investing.com Commodities",
         "pubDate": "2026-12-04T12:35:52.000Z",
@@ -595,67 +595,59 @@
       "image": null
     },
     {
-      "title": "++ OpenAI e Anthropic hanno scoperto debolezze nella crittografia di internet ++",
-      "link": "https://www.ansa.it/sito/notizie/flash/2026/12/05/-openai-e-anthropic-hanno-scoperto-debolezze-nella-crittografia-di-internet-_cc6d991f-40e3-4f71-9f1f-29d5d90ef937.html",
-      "source": "ANSA",
-      "pubDate": "2026-12-05T17:34:46.000Z",
-      "excerpt": "Nota congiunta, da questo l'allarme della Nsa. 'Acceleriamo la nostra migrazione al 2027'",
+      "title": "McTominay sbaglia, Geubbels no: il Lecce affonda il Napoli, Allegri verso l’esonero",
+      "link": "https://www.repubblica.it/sport/calcio/serie-a/napoli/2026/12/05/news/napoli_lecce_allegri_esonero-425775671/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-05T22:06:09.000Z",
+      "excerpt": "Il Maradona fischia la squadra e contesta le scelte del tecnico. Martedì in Champions contro il Bruges l’ultima spiaggia",
       "image": null
     },
     {
-      "title": "La mia generazione di mezzo e quel senso di fallimento che piace tanto ai social",
-      "link": "https://www.repubblica.it/cronaca/2026/12/05/news/trentenni_generazione_giorgiomaria_cornelio-425774948/",
+      "title": "L’Italia femminile vola ai Mondiali in Brasile: Finlandia ko 2-0 nel ritorno della finale playoff",
+      "link": "https://www.repubblica.it/sport/calcio/nazionale/2026/12/05/news/italia_femminile_finlandia_qualificazione_mondiali-425775666/",
       "source": "Repubblica",
-      "pubDate": "2026-12-05T17:18:06.000Z",
-      "excerpt": "Lo scrittore spiega perché la narrazione vuole i trentenni frustrati e disillusi. Quando la realtà è molto più variegata e positiva. È il momento di progettare “la vita bella”",
+      "pubDate": "2026-12-05T22:03:27.000Z",
+      "excerpt": "Le azzurre di Soncin vincono anche a Taranto dopo l’1-0 di Helsinki. Terza qualificazione consecutiva alla Coppa del Mondo",
       "image": null
     },
     {
-      "title": "Garlasco, l’ufficiale dei ris Marino in una mail al superiore: “Ho escluso io il dna maschile”",
-      "link": "https://milano.repubblica.it/cronaca/2026/12/05/news/garlasco_ufficiale_alberot_marino_ris_dna_maschile_escluso_mail_carabinieri-425774856/",
+      "title": "Il mondo della Sanità in piazza: “Ci svendono ai privati. Ora il governo deve ascoltarci”",
+      "link": "https://www.repubblica.it/economia/2026/12/06/news/il_mondo_della_sanita_in_piazza_ci_svendono_ai_privati_ora_il_governo_deve_ascoltarci-425775598/",
       "source": "Repubblica",
-      "pubDate": "2026-12-05T16:35:53.000Z",
-      "excerpt": "Ai pm diceva: “Non ricordo”. Per gli inquirenti, con questa mail “l’indagato ammette di aver alterato la tabella originale”",
+      "pubDate": "2026-12-05T21:00:00.000Z",
+      "excerpt": "Per la prima volta sfilano insieme 65 sigle: siamo pronti allo sciopero generale. I sindacati: “Soldi e riforme per salvare il sistema”. Landini: investire sul territorio",
       "image": null
     },
     {
-      "title": "Hadjar, prima pole del piccolo Prost. Ferrari dietro, Hamilton: “Non mi sento compreso”",
-      "link": "https://www.repubblica.it/sport/formulauno/2026/12/05/news/hadjar_pole_abu_dhabi_ferrari_hamilton_risponde_vasseur-425774804/",
+      "title": "L’Inter si salva a Frosinone: 4-4. Chivu nervoso: “Noi presuntuosi? Cazzate”",
+      "link": "https://www.repubblica.it/sport/calcio/serie-a/inter/2026/12/05/news/inter_frosinone_gol_chivu_polemica-425775508/",
       "source": "Repubblica",
-      "pubDate": "2026-12-05T16:18:06.000Z",
-      "excerpt": "Ad Abu Dhabi il francese fa meglio di Antonelli, comunque in prima fila. Male le rosse, con il britannico che replica a Vasseur",
+      "pubDate": "2026-12-05T20:25:27.000Z",
+      "excerpt": "La rimonta allo Stirpe dal 4-1 del primo tempo non nasconde le crepe in difesa. Esposito: “Non va bene prendere quattro gol”. Ma il tecnico respinge le critiche: “Mettete sempre noi nel mirino”",
       "image": null
     },
     {
-      "title": "Cuba, operazione Meatstick: chi è l’uomo che ha sorvolato L’Avana lanciando volantini e snack",
-      "link": "https://www.repubblica.it/esteri/2026/12/05/news/cuba_uomo_sorvola_l_avana_lanciando_volantini_e_snack-425774788/",
+      "title": "Slovik, il disertore che ispirò Sinatra, film e libri è l’ultimo militare Usa fucilato (nel ‘45)",
+      "link": "https://www.repubblica.it/esteri/2026/12/05/news/fucilazione_storia_hasan_slovik_sinatra_film-425775445/",
       "source": "Repubblica",
-      "pubDate": "2026-12-05T16:12:10.000Z",
-      "excerpt": "Canadese e trumpiano, 37 anni, Steve Edwin Mylrea è il misterioso pilota che ieri, con il suo cane, ha bucato indisturbato lo spazio aereo dell’isola. Costretto all’atterraggio d’emergenza in Florida, è finito in manette",
+      "pubDate": "2026-12-05T20:02:53.000Z",
+      "excerpt": "Ottantuno anni fa il soldato si era rifiutato di combattere in Francia: ignaro firmò la confessione sul modulo della mensa",
       "image": null
     },
     {
-      "title": "IA, l’allarme dei servizi segreti britannici: “Pericolo reale, serve un telefono rosso Usa-Cina”",
-      "link": "https://www.repubblica.it/politica/2026/12/05/news/ia_blaise_metreweli_mi6_telefono_rosso_usa_cina_rischi-425774729/",
+      "title": "Fucilato Nidal Hasan, condannato per la strage di Fort Hood: aveva il viso coperto e un bersaglio sul cuore",
+      "link": "https://www.repubblica.it/esteri/2026/12/05/news/fucilazione_condanna_morte_hasan_killer_fort_hood-425775300/",
       "source": "Repubblica",
-      "pubDate": "2026-12-05T15:34:06.000Z",
-      "excerpt": "La proposta di Blaise Metreweli, numero uno dell’MI6, al Doha Forum: “Rischio di cyberdisordini ampi e complessi, è fondamentale fare scorte di beni di base”",
+      "pubDate": "2026-12-05T19:14:37.000Z",
+      "excerpt": "Eseguita la condanna a morte per l’ex psichiatra dell’esercito. Il plotone d'esecuzione era composto da 14 militari, tra cui una donna: quattro con munizioni vere, nove con munizioni a salve. Trump: “Un atto di giustizia",
       "image": null
     },
     {
-      "title": "Amazon e Paramount occhi sul calcio italiano",
-      "link": "https://www.repubblica.it/economia/2026/12/05/news/amazon_e_paramount_occhi_sul_calcio_italiano-425772515/",
+      "title": "Curtis tra record e medaglie: argento con la staffetta, insegue un altro oro",
+      "link": "https://www.repubblica.it/sport/vari/2026/12/05/news/mondiali_nuoto_vasca_corta_pechino_sara_curtis-425775200/",
       "source": "Repubblica",
-      "pubDate": "2026-12-05T15:00:00.000Z",
-      "excerpt": "Si muove la macchina per i rinnovi dei diritti Tv ma si teme un raffreddamento dell’interesse. La Lega punta sugli streamer: il test della Coppa",
-      "image": null
-    },
-    {
-      "title": "Accademia Vivarium Novum, gli incontri segreti in Vaticano e l’hard disk con foto di minorenni",
-      "link": "https://roma.repubblica.it/cronaca/2026/12/05/news/accademia_vivarium_novum_incontri_vaticano_hard_disk_foto_di_minorenni-425774605/",
-      "source": "Repubblica",
-      "pubDate": "2026-12-05T13:59:48.000Z",
-      "excerpt": "Nelle carte dell’inchiesta sull’istituto di Frascati la testimonianza di un giovane sudamericano: i sospetti su un traffico di scambi sessuali legato a finti seminari, la scoperta del materiale pedopornografico, le minac",
+      "pubDate": "2026-12-05T18:54:00.000Z",
+      "excerpt": "Nella 4x100 mista mixed Sara sale sul podio per la quarta volta nei Mondiali di vasca corta a Pechino. Nei 50 stile è in finale dopo il primato italiano in batteria",
       "image": null
     },
     {
@@ -691,6 +683,14 @@
       "image": null
     },
     {
+      "title": "Spaghetti all'Assassina, la pasta ribelle di Bari alla conquista del mondo",
+      "link": "https://www.ansa.it/canale_lifestyle/notizie/food/2026/12/03/spaghetti-allassassina-la-pasta-ribelle-di-bari-alla-conquista-del-mondo_25c43ef0-61c4-4846-b95a-74183ccaa4e8.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-04T16:18:08.000Z",
+      "excerpt": "Tutto nacque da un errore ma ormai da Roma a Milano e New York è tendenza",
+      "image": null
+    },
+    {
       "title": "Osservate le fasi del risveglio da un pisolino",
       "link": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/03/cervello-osservate-le-fasi-del-risveglio-da-un-pisolino_a9052a22-5264-4ade-b0d4-4801c3a595a2.html",
       "source": "ANSA",
@@ -717,67 +717,67 @@
   ],
   "sport": [
     {
-      "title": "Serie A: Frosinone-Inter 3-1 DIRETTA",
-      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/serie-a-frosinone-inter-3-1-diretta_f513c088-e726-4ffe-a619-abcd96e0f62c.html",
+      "title": "L'Italia gela la Finlandia e vola a Brasile 2027",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/litalia-gela-la-finlandia-e-vola-ai-mondiali-a-taranto-parte-la-festa_5dddb14a-372f-448d-a84f-6da978fa550d.html",
       "source": "ANSA Sport",
-      "pubDate": "2026-12-05T17:38:37.000Z",
-      "excerpt": "Match valido per la 14esima giornata di campionato",
+      "pubDate": "2026-12-05T22:46:30.000Z",
+      "excerpt": "Nella sfida dei playoff decisivi i gol di Caruso e Cantore dopo il successo 1-0 a Helsinky",
       "image": null
     },
     {
-      "title": "F1: Abu Dhabi; Hamilton replica a Vasseur 'mai cercato di fare il team principal'",
-      "link": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/05/f1-abu-dhabi-hamilton-replica-a-vasseur-mai-cercato-di-fare-il-team-principal_6c3f01e9-22e7-4263-8285-78a57062ab7f.html",
+      "title": "Allegri, 'non ci aspettavamo sconfitta, girone d'andata disastroso'",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/allegri-non-ci-aspettavamo-sconfitta-girone-dandata-disastroso_a5e981ec-9001-4ece-bf96-23d0f1dcb995.html",
       "source": "ANSA Sport",
-      "pubDate": "2026-12-05T17:22:48.000Z",
-      "excerpt": "Il pilota inglese: 'vorrei solo aiutare per avere una Ferrari migliore'",
+      "pubDate": "2026-12-05T22:45:14.000Z",
+      "excerpt": "Il tecnico del Napoli: \"Non ci sono scuse e alibi, dobbiamo fare tutti di più\"",
       "image": null
     },
     {
-      "title": "Manchester United-Coventry si gioca, in campo dopo le proteste",
-      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/manchester-united-coventry-si-gioca-in-campo-dopo-le-proteste_2714e587-ad4c-4ce7-9eb6-bda29d8bda6c.html",
+      "title": "Calcio: Italdonne ai Mondiali, Malagò 'mancava questo tassello, chiuso un cerchio'",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/calcio-italdonne-ai-mondiali-malago-mancava-questo-tassello-chiuso-un-cerchio_ea854763-96c1-4eae-881d-510a85e6d76b.html",
       "source": "ANSA Sport",
-      "pubDate": "2026-12-05T16:57:55.000Z",
-      "excerpt": "Bus della squadra bloccato dai tifosi, fischio d'inizio con quasi due ore di ritardo",
+      "pubDate": "2026-12-05T22:27:57.000Z",
+      "excerpt": "Commissario Figc su elezioni: 'competizione non prevista, specchio del Paese'",
       "image": null
     },
     {
-      "title": "Como: Fabregas 'sconfitta solo mia, partita persa nel primo tempo'",
-      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/como-fabregas-sconfitta-solo-mia-partita-persa-nel-primo-tempo_fc141985-0af4-45c9-844a-bfb8820d1a99.html",
+      "title": "Calcio: Italdonne ai Mondiali, Soncin 'ci aspetta un'estate di passione azzurra'",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/calcio-italdonne-ai-mondiali-soncin-ci-aspetta-unestate-di-passione-azzurra_6aac5945-23e8-4cac-a9de-00292758c0bc.html",
       "source": "ANSA Sport",
-      "pubDate": "2026-12-05T16:43:22.000Z",
-      "excerpt": "Il tecnico: 'Mi prendo tutte le responsabilità'",
+      "pubDate": "2026-12-05T22:20:00.000Z",
+      "excerpt": "Ct azzurre: 'Mondiale è qualcosa di magico, le ragazze sono state fantastiche'",
       "image": null
     },
     {
-      "title": "Monza: Juric 'partita perfetta, non li abbiamo mai fatti giocare'",
-      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/monza-juric-partita-perfetta-non-li-abbiamo-mai-fatti-giocare_edcb661e-9604-4386-8ee1-15176d2a0dd4.html",
+      "title": "Serie A: il Napoli cola a picco, Inter show a Frosinone, cade ancora il Como",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/serie-a-il-napoli-cola-a-picco-inter-show-a-frosinone-cade-ancora-il-como_3d0300b2-24f1-40e8-b1d1-8dc82d65c307.html",
       "source": "ANSA Sport",
-      "pubDate": "2026-12-05T16:36:14.000Z",
-      "excerpt": "'Varela forte ma può ancora migliorare'",
+      "pubDate": "2026-12-05T22:04:43.000Z",
+      "excerpt": "Il Lecce espugna il Maradona, il Frosinone sogna poi finisce 4-4 con i nerazzurri. Volano i brianzoli contro Fabregas",
       "image": null
     },
     {
-      "title": "Serie A: Colpo del Monza trascinato da Varela, cade ancora il Como",
-      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/serie-a-colpo-del-monza-trascinato-da-varela-cade-ancora-il-como_ff40ae5d-e1ef-43bf-ab6e-cc125941a01a.html",
+      "title": "Calcio: 2-0 alla Finlandia, azzurre qualificate ai Mondiali",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/calcio-2-0-alla-finlandia-azzurre-qualificate-ai-mondiali_afd3c37c-0945-4597-bafd-1f9e8ca0e410.html",
       "source": "ANSA Sport",
-      "pubDate": "2026-12-05T16:35:49.000Z",
-      "excerpt": "Al Brianteo vittoria meritata dei biancorossi, Mangas firma il raddoppio",
+      "pubDate": "2026-12-05T22:03:51.000Z",
+      "excerpt": "I gol dell'Italia tutti nella ripresa: apre Caruso e chiude Cantore",
       "image": null
     },
     {
-      "title": "Il solito Varela e Mangas, colpo del Monza con il Como",
-      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/il-solito-varela-e-mangas-colpo-del-monza-con-il-como_024a6530-cd60-4bb3-b2bd-8a321df82fa6.html",
+      "title": "Serie A: Napoli-Lecce 0-1",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/serie-a-napoli-lecce-0-1_5c891bdf-8e55-44a8-b073-f7cf14fa424c.html",
       "source": "ANSA Sport",
-      "pubDate": "2026-12-05T16:10:12.000Z",
-      "excerpt": "Juric ferma Fabregas, i lariani battuti 2-0",
+      "pubDate": "2026-12-05T21:39:44.000Z",
+      "excerpt": "Decisivo il gol di Geubbels ad inizio partita",
       "image": null
     },
     {
-      "title": "F1: Antonelli, 'contento del risultato, abbiamo provato per l'anno prossimo'",
-      "link": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/05/f1-antonelli-contento-del-risultato-abbiamo-provato-per-lanno-prossimo_43ead491-a757-4d90-aa1f-a1e04e3cdfb2.html",
+      "title": "Chivu respinge le critiche 'presuntuosi? Sull'Inter aspettative alte'",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/chivu-respinge-le-critiche-presuntuosi-sullinter-aspettative-alte_edb3e49c-d6bc-4697-bb27-24325d8a2ba3.html",
       "source": "ANSA Sport",
-      "pubDate": "2026-12-05T15:34:04.000Z",
-      "excerpt": "Il campione del mondo: \"È stata molto difficile, ma condizioni ottime\"",
+      "pubDate": "2026-12-05T20:57:11.000Z",
+      "excerpt": "'Abbiamo commesso errori, ma il punto conquistato non era scontato'",
       "image": null
     }
   ]
