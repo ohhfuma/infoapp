@@ -4,6 +4,198 @@
   "finanza": {
     "italia": [
       {
+        "title": "Meteo, perturbazioni in tutta Italia nel fine settimana",
+        "link": "https://www.ilsole24ore.com/art/meteo-arrivo-perturbazione-tutto-fine-settimana-AJSejkoC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-17T09:19:00.000Z",
+        "excerpt": "Ci avviciniamo a un fine settimana caratterizzato da un meteo incerto in tutta Italia. Infatti a partire da oggi, giovedì 17 dicembre, una perturbazione atlantica apre...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/18/Immagini/Ritagli/Imagoeconomica_1545471-kQSE--1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Borsa: Milano prosegue in rialzo, brillano Stm e Technoprobe",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-milano-prosegue-in-rialzo-brillano-stm-e-technoprobe_ba222415-3e9e-41a9-985a-f3e4be7781f8.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-17T09:13:48.000Z",
+        "excerpt": "Positiva Stellantis, in calo Campari e Ferrari. Lo spread tra Btp e Bund a 103 punti",
+        "image": null
+      },
+      {
+        "title": "Con treni e bus risparmio da 5.600 euro l'anno a pendolare ma ancora troppi disservizi",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/con-treni-e-bus-risparmio-da-5.600-euro-lanno-a-pendolare-ma-ancora-troppi_ff82366c-aa59-4554-9dc7-820a9120e58b.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-17T09:13:33.000Z",
+        "excerpt": "Pendolaria, ritardi, soppressioni e pochi collegamenti. 'Governo dirotti gli investimenti'",
+        "image": null
+      },
+      {
+        "title": "Le azioni degli orologi svizzeri salgono con le esportazioni di novembre +16%",
+        "link": "https://it.investing.com/news/stock-market-news/le-azioni-degli-orologi-svizzeri-salgono-con-le-esportazioni-di-novembre-16-3692448",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-17T09:09:30.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXNPEB5S0BT_M.jpg"
+      },
+      {
+        "title": "Mercati scontano due rialzi tassi Bce entro marzo, allentamento dopo estate",
+        "link": "https://it.investing.com/news/stock-market-news/mercati-scontano-due-rialzi-tassi-bce-entro-marzo-allentamento-dopo-estate-3692443",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-17T09:08:38.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBG0S6_L.jpg"
+      },
+      {
+        "title": "Le azioni EVN scendono dopo previsioni di calo degli utili",
+        "link": "https://it.investing.com/news/stock-market-news/le-azioni-evn-scendono-dopo-previsioni-di-calo-degli-utili-93CH-3692440",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-17T09:06:45.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXNPEC0Q0MJ_M.jpg"
+      },
+      {
+        "title": "Warpaint London crolla dopo il taglio delle previsioni FY26",
+        "link": "https://it.investing.com/news/stock-market-news/warpaint-london-crolla-dopo-il-taglio-delle-previsioni-fy26-93CH-3692439",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-17T09:05:35.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXNPEB6J0AJ_M.jpg"
+      },
+      {
+        "title": "STMicroelectronics, Equita alza il target price dopo la svolta nei laser per l’IA",
+        "link": "https://it.investing.com/news/stock-market-news/stmicroelectronics-equita-alza-il-target-price-dopo-la-svolta-nei-laser-per-lia-3692436",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-17T09:03:43.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEB59082_L.jpg"
+      },
+      {
+        "title": "Fino al 61% di rialzo: scopri i titoli scelti dall’IA prima che la nostra offerta del 55% scada oggi",
+        "link": "https://it.investing.com/news/stock-market-news/fino-al-61-di-rialzo-scopri-i-titoli-scelti-dallia-prima-che-la-nostra-offerta-del-55-scada-oggi-3692441",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-17T09:03:14.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXNPEB6J0AJ_M.jpg"
+      },
+      {
+        "title": "Le azioni di Trainline crollano sul piano di tetto ai prezzi dei biglietti ferroviari nel Regno Unito",
+        "link": "https://it.investing.com/news/stock-market-news/le-azioni-di-trainline-crollano-sul-piano-di-tetto-ai-prezzi-dei-biglietti-ferroviari-nel-regno-unito-93CH-3692434",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-17T09:02:24.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXNPEC0D0AP_M.jpg"
+      },
+      {
+        "title": "Inflazione e fine Pnrr: l’Italia frena. Nelle imprese un tesoretto da smuovere che vale 140 miliardi",
+        "link": "https://www.repubblica.it/economia/2026/12/17/news/inflazione_e_fine_pnrr_l_italia_frena_nelle_imprese_un_tesoretto_da_smuovere_che_vale_140_miliardi-425802371/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-17T09:00:00.000Z",
+        "excerpt": "Le previsioni di Prometeia: dalla manovra misure per l’immediato che non compensano la fine del Piano. Pil a +0,9% quest’anno, poi scende a 0,6 e 0,4 per cento",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/17/095434369-582f116b-c56e-4c16-b5bf-9e9fff418d15.jpg"
+      },
+      {
+        "title": "Perché il titolo Aubay è in rialzo del 40% oggi?",
+        "link": "https://it.investing.com/news/stock-market-news/perche-il-titolo-aubay-e-in-rialzo-del-40-oggi-93CH-3692429",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-17T08:54:45.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXNPEB6J0AJ_M.jpg"
+      },
+      {
+        "title": "Barbo (Amazon), audit superato su equilibrio vita-lavoro riconosce gli sforzi fatti",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/barbo-amazon-audit-superato-su-equilibrio-vita-lavoro-riconosce-gli-sforzi_bc660674-fe51-4669-81ed-105c8441242d.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-17T08:33:56.000Z",
+        "excerpt": "L'ad, 'un percorso strutturato, che vogliamo continuare ad arricchire nel tempo'",
+        "image": null
+      },
+      {
+        "title": "Isfort, donne più prudenti alla guida, 19,8% delle vittime contro 80,2% uomini",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/isfort-donne-piu-prudenti-alla-guida-198-delle-vittime-contro_a38a34a5-de2a-431d-a1b6-1ddef764b11e.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-17T08:31:23.000Z",
+        "excerpt": "Italia quart'ultima in Europa su sicurezza stradale, davanti a Croazia, Romania, Bulgaria",
+        "image": null
+      },
+      {
+        "title": "Borsa: l'Europa apre positiva, si guarda alle banche centrali",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-leuropa-apre-positiva-si-guarda-alle-banche-centrali_3289d9c8-9a88-4316-a77c-1d6c4eb63999.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-17T08:09:46.000Z",
+        "excerpt": "Francoforte (+0,94%), Parigi (+0,46%) e Londra (+0,16%)",
+        "image": null
+      },
+      {
+        "title": "Borsa: Milano apre in rialzo dell'1,12%",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-milano-apre-in-rialzo-dell112_15aad7d9-d748-46f3-b90b-c948729b613b.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-17T08:08:11.000Z",
+        "excerpt": "Il primo indice Ftse Mib a 48.800 punti",
+        "image": null
+      },
+      {
+        "title": "Ferrovie: rinnovato anche per il 2027 il collegamento Frecciarossa",
+        "link": "https://www.ilsole24ore.com/art/ferrovie-rinnovato-anche-il-2027-collegamento-frecciarossa-AJ4NjioC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-17T08:07:22.000Z",
+        "excerpt": "Anche nel 2027 la Regione Basilicata avrà il collegamento ferroviario Frecciarossa sulla direttrice Salerno-Potenza-Metaponto-Taranto che sarà garantita con le fermate e le frequenze attualmente in vigore fino al prossim",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/17/Immagini/Ritagli/Imagoeconomica_1331723-U87308610268WIk-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "I furgoni elettrici alla prova delle consegne in città",
+        "link": "https://www.repubblica.it/economia/dossier-native/come-cambia-la-mobilita-di-chi-lavora/2026/12/17/news/furgoni_elettrici_prova_consegne_citta-425799837/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-17T08:00:00.000Z",
+        "excerpt": "Dagli acquisti online agli interventi degli artigiani, il lavoro su strada passa per soste frequenti e carichi diversi. Dal vano alle manovre nei cortili, come scegliere il mezzo adatto al proprio giro",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/16/130125571-e482228e-8e8a-41d3-8fbb-58441f06b528.jpg"
+      },
+      {
+        "title": "Lo spread tra Btp e Bund apre in lieve calo a 102 punti",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/lo-spread-tra-btp-e-bund-apre-in-lieve-calo-a-102-punti_d1dc13bb-df6b-4335-a83c-6d9dadb54919.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-17T07:35:55.000Z",
+        "excerpt": "Il rendimento del decennale italiano sale al 4,15%",
+        "image": null
+      },
+      {
+        "title": "Borsa: l'Asia chiude positiva, torna il sereno sull'intelligenza artificiale",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-lasia-chiude-positiva-torna-il-sereno-sullintelligenza-artificiale_9a601781-48ee-4f36-9069-650d75badb6e.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-17T07:25:38.000Z",
+        "excerpt": "Balzo di Tokyo e Taiwan. Debole la Cina. Lo yen stabile sul dollaro",
+        "image": null
+      },
+      {
+        "title": "Bollo auto, la lite tra Aci e Sicilia si chiude dopo trent’anni: lo Stato versa 43 milioni alla Regione",
+        "link": "https://www.ilsole24ore.com/art/bollo-auto-lite-aci-e-sicilia-si-chiude-trent-anni-stato-versa-43-milioni-regione-AJ1IvIoC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-17T06:47:01.000Z",
+        "excerpt": "Un emendamento del governo alla manovra copre la condanna della Corte d’appello di Palermo sulle tasse del 1995-1998. In cambio l’ente rinuncia al ricorso in Cassazione",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/17/Immagini/Ritagli/SOLECARTA_2020012407170553-U67621651684rqb-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Manovra, cedolare secca più semplice per chi affitta. Parte il rush finale alla Camera",
+        "link": "https://www.ilsole24ore.com/art/manovra-cedolare-secca-piu-semplice-chi-affitta-parte-rush-finale-camera-AJLseOoC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-17T06:15:00.000Z",
+        "excerpt": "Comunicazione della cedolare secca sugli affitti più semplice. È il tentativo bipartisan che arriva in manovra e che resta ancora in corsa dopo l’accantonamento. La proposta è stata presentata da...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/18/Immagini/Ritagli/EDIFICIO_FACCIATE_ISS_15298_00650-U35241878626qfl-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Lotteria degli scontrini, oggi la maxi estrazione da 5 milioni. E dal prossimo anno premi istantanei",
+        "link": "https://www.repubblica.it/economia/2026/12/17/news/lotteria_scontrini_estrazione_5_milioni_come_funziona-425800934/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-17T04:00:00.000Z",
+        "excerpt": "In palio anche un milione di euro per l’esercizio che ha emesso lo scontrino con il codice vincente",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/16/182030876-c4c4d51a-eaf8-47de-95b9-e094754893f6.jpg"
+      },
+      {
+        "title": "Bce verso un nuovo aumento dei tassi, cosa cambia per chi ha un mutuo",
+        "link": "https://www.repubblica.it/economia/2026/12/17/news/bce_aumento_tassi_interesse_mutui_euro_inflazione-425800918/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-17T04:00:00.000Z",
+        "excerpt": "Chi ha un tasso variabile pagherà qualche decina di euro in più al mese, per chi ha il fisso non cambia nulla. Mentre per chi sta per comprare casa il divario tra le due formule si restringe",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/16/181236908-e7afe99d-f3dd-4a2f-a454-e1bb0f471dec.jpg"
+      },
+      {
         "title": "Santos e partner approvano investimento da ~14 mld $ nel progetto Papua LNG",
         "link": "https://it.investing.com/news/stock-market-news/santos-e-partner-approvano-investimento-da-14-mld--nel-progetto-papua-lng-3692242",
         "source": "Investing.com Italia",
@@ -262,6 +454,30 @@
     ],
     "europa": [
       {
+        "title": "La Cina conferma un’ulteriore proroga della tregua commerciale con gli Usa",
+        "link": "https://www.ilsole24ore.com/art/cina-conferma-ulteriore-proroga-tregua-commerciale-gli-usa-AJ32ojoC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-17T08:22:00.000Z",
+        "excerpt": "La svolta dopo il vertice del G20 di Miami: si punta a preservare la stabilità degli scambi",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/18/Immagini/Ritagli/2026-12-16T062549Z_703177169_RC2G8PATIXO8_RTRMADP_5_G20-SUMMIT-CHINA-U43427380014mNA-1440x752@IlSole24Ore-Web.JPG"
+      },
+      {
+        "title": "Ue: «Sostegno fermo e incrollabile a Ucraina». Ma per i fondi serve il Bilancio",
+        "link": "https://www.ilsole24ore.com/art/ue-sostegno-fermo-e-incrollabile-ucraina-ma-i-fondi-serve-bilancio-AJFPegoC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-17T07:46:00.000Z",
+        "excerpt": "Il vertice europeo prende le distanze dalle posizioni espresse da Trump al G-20. Pronto intanto l’insediamento dei vertici Bce",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/18/Immagini/Ritagli/41bb3fc8aa1c4f2f787742011b58a01a-U56812024826oGy-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Epstein files, Trump pone il veto sulla pubblicazione di nuovi documenti",
+        "link": "https://www.ilsole24ore.com/art/epstein-files-trump-pone-veto-pubblicazione-nuovi-documenti-AJmTDcoC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-17T05:36:00.000Z",
+        "excerpt": "Il blocco deciso dal presidente potrebbe non durare a lungo. Nonappena i deputati torneranno in aula, la Camera avvierà la procedura per annullarlo",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/18/Immagini/Ritagli/LP_25035123-U00444728330djr-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
         "title": "Il Gruppo RUM amplia il consiglio di amministrazione e nomina Andrew Hruska amministratore indipendente",
         "link": "https://www.investing.com/news/sec-filings/rum-group-expands-board-appoints-andrew-hruska-as-independent-director-93CH-5091283",
         "source": "Investing.com Eurozona",
@@ -392,6 +608,78 @@
     ],
     "usa": [],
     "mondo": [
+      {
+        "title": "Brasile: Bolsonaro chiede una riduzione della pena a 22 anni",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/brasile-bolsonaro-chiede-una-riduzione-della-pena-a-22-anni_b0801aba-7456-485b-91d1-87c0cab84e5f.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-17T09:16:32.000Z",
+        "excerpt": "L'ex presidente attualmente sta scontando una condanna a 27 anni",
+        "image": null
+      },
+      {
+        "title": "Spagna, perquisizione nella sede di Vox a Madrid per sospetta frode sui fondi Ue",
+        "link": "https://www.repubblica.it/esteri/2026/12/17/news/spagna_perquisizione_sede_vox_a_madrid_sospetta_frode_fondi_ue-425802364/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-17T09:13:57.000Z",
+        "excerpt": "Sotto la lente dll’inchiesta della procura ci sono una serie di contratti di assistenti locali della delegazione europea del partito",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/17/095411273-618b1206-6e19-4b1f-b52c-c73b2ba32a2f.jpg"
+      },
+      {
+        "title": "Idf sospende lanci di mortaio in Siria e Libano dopo attacco a base Onu",
+        "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/17/idf-sospende-lanci-di-mortaio-in-siria-e-libano-dopo-attacco-a-base-onu_76d5b6ef-d52a-42a5-af9f-4dd62117a391.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-17T08:45:44.000Z",
+        "excerpt": "Fino a completamento indagine su errore che ha causato la morte di 4 caschi blu",
+        "image": null
+      },
+      {
+        "title": "Pechino conferma un'ulteriore proroga della tregua commerciale con gli Usa",
+        "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/17/pechino-conferma-ulteriore-proroga-della-tregua-commerciale-con-gli-usa_6be0b834-f35d-4068-b308-31e08e4de757.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-17T08:41:55.000Z",
+        "excerpt": "Annuncio del ministero del Commercio cinese, l'obiettivo è 'fornire aspettative stabili alle imprese'",
+        "image": null
+      },
+      {
+        "title": "Croazia, il memoriale per una bambina uccisa nel ‘91 fa esplodere la maggioranza di governo",
+        "link": "https://www.repubblica.it/esteri/2026/12/17/news/croazia_memoriale_per_bambina_uccisa_nel_91_scatena_crisi_governo-425802238/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-17T08:15:19.000Z",
+        "excerpt": "L’estrema destra ha ritirato il sostegno al governo conservatore di Plenkovic, adesso costretto a trovare nuovi alleati in Parlamento. Rischio di nuove elezioni in un crescente clima d’odio",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/17/091507940-c15ebb02-5c32-4a65-a7b5-c953cb9cb06d.jpg"
+      },
+      {
+        "title": "Congressisti, oggi voto per annullare il veto di Trump alla legge sul caso Epstein",
+        "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/congressisti-oggi-voto-per-annullare-il-veto-di-trump-alla-legge-sul_51a10c54-9107-4934-95b4-b33ced822a89.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-17T07:41:59.000Z",
+        "excerpt": "Repubblicano Massie, 'seduta alla Camera fissata in mattinata'",
+        "image": null
+      },
+      {
+        "title": "Epstein, Trump mette il veto alla legge sulla pubblicazione di nuovi file",
+        "link": "https://www.repubblica.it/esteri/2026/12/17/news/epstein_trump_veto_legge_pubblicazione_nuovi_file-425801892/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-17T07:39:47.000Z",
+        "excerpt": "Il presidente contro il Transparency Act II, approvato dal Congresso per rendere pubblici altri milioni di documenti legati al caso",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/17/060958063-d53c84e1-3058-4a67-ad05-483ba70a1d2c.jpg"
+      },
+      {
+        "title": "Trump, 'legge sul caso Epstein incostituzionale, danneggerebbe le vittime'",
+        "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/trump-legge-sul-caso-epstein-incostituzionale-danneggerebbe-le-vittime_f2ea2377-e304-43e9-9f6f-fa0f3ba45415.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-17T07:06:55.000Z",
+        "excerpt": "Affermazioni del presidente Usa in una dichiarazione rilasciata dalla Casa Bianca",
+        "image": null
+      },
+      {
+        "title": "L'AIE prevede una domanda di carbone record nel 2026, pari a 8,9 miliardi di tonnellate",
+        "link": "https://www.investing.com/news/commodities-news/iea-sees-record-coal-demand-in-2026-at-89-billion-tonnes-93CH-5091703",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-17T06:16:15.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEDAC0DM_M.jpg"
+      },
       {
         "title": "Haiti, quasi un milione e mezzo di sfollati nel 2026 secondo l'Onu",
         "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/haiti-quasi-un-milione-e-mezzo-di-sfollati-nel-2026-secondo-lonu_23768366-db73-407c-a789-a7b6f39976e4.html",
@@ -588,6 +876,46 @@
   },
   "attualita": [
     {
+      "title": "Scontro tra auto nella notte a Roma, morti due ragazzi",
+      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/scontro-tra-auto-nella-notte-a-roma-morti-due-ragazzi_db21e107-eba8-44cd-ab49-cb34ac370c9c.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-17T09:01:51.000Z",
+      "excerpt": "Tre feriti trasportati in ospedale, accertamenti sulla dinamica",
+      "image": null
+    },
+    {
+      "title": "Spagna, perquisizione nella sede di Vox a Madrid per sospetta frode sui fondi Ue",
+      "link": "https://www.repubblica.it/esteri/2026/12/17/news/spagna_perquisizione_sede_vox_a_madrid_sospetta_frode_fondi_ue-425802364/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-17T08:54:16.000Z",
+      "excerpt": "Sotto la lente i contratti di assistenti locali della delegazione europea del partito",
+      "image": null
+    },
+    {
+      "title": "Aliscafo affondato a Ponza, verifiche su velocità, test droga e alcol su equipaggio",
+      "link": "https://roma.repubblica.it/cronaca/2026/12/17/news/aliscafo_affondato_a_ponza_velocita_test_droga_alcol_equipaggio-425802285/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-17T08:34:54.000Z",
+      "excerpt": "L’imbarcazione si è schiantata contro lo Scoglio Rosso. Accertamenti in corso su un possibile malore del comandante, rimasto ferito gravemente. Alle 11 nuovo sopralluogo della Guardia Costiera",
+      "image": null
+    },
+    {
+      "title": "Tragico incidente a San Paolo, due giovani perdono la vita. Tre i feriti",
+      "link": "https://roma.repubblica.it/cronaca/2026/12/17/news/incidente_san_paolo_due_morti_tre_feriti-425802001/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-17T07:18:54.000Z",
+      "excerpt": "Una Fiat Panda si è scontrata con un camion, all’incrocio tra via Baldelli e via Civita. Sul posto mezzi di soccorso e gli agenti della polizia locale. Chiuso un tratto di strada",
+      "image": null
+    },
+    {
+      "title": "Epstein, Trump mette il veto alla legge sulla pubblicazione di nuovi file",
+      "link": "https://www.repubblica.it/esteri/2026/12/17/news/epstein_trump_veto_legge_pubblicazione_nuovi_file-425801892/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-17T05:10:03.000Z",
+      "excerpt": "Il presidente contro il Transparency Act II, approvato dal Congresso per rendere pubblici altri milioni di documenti legati al caso",
+      "image": null
+    },
+    {
       "title": "Le Pen, doccia fredda dalla Cassazione. Ora il verdetto incombe sulla campagna elettorale",
       "link": "https://www.repubblica.it/esteri/2026/12/17/news/le_pen_francia_cassazione_ricorso_braccialetto_elettronico-425801792/",
       "source": "Repubblica",
@@ -717,6 +1045,46 @@
     }
   ],
   "sport": [
+    {
+      "title": "La Supercoppa italiana anche per tifosi ciechi e ipovedenti",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/la-supercoppa-italiana-anche-per-tifosi-ciechi-e-ipovedenti_7eeb5bdc-c3db-4d2b-aef7-1769fd05f34f.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-17T09:22:48.000Z",
+      "excerpt": "Progetto realizzato da CMT Translations in collaborazione con Lega di Serie A",
+      "image": null
+    },
+    {
+      "title": "Rugby: Twickenham apre al rock per garantirsi più entrate finanziarie",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/17/rugby-twickenham-apre-al-rock-per-garantirsi-piu-entrate-finanziarie_04365209-63db-489f-b091-f39be4ab11a3.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-17T08:56:43.000Z",
+      "excerpt": "Secondo la Federazione gli eventi non sportivi possano generare 27 milioni di sterline",
+      "image": null
+    },
+    {
+      "title": "Indiscrezione Sun, famiglia Pozzo in trattativa per cedere il Watford",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/indiscrezione-sun-famiglia-pozzo-in-trattativa-per-cedere-il-watford_fdb0f061-c694-4fa6-ac35-dfab43a2c962.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-17T08:46:30.000Z",
+      "excerpt": "Secondo la Bbc una quota di maggioranza andrebbe ad un consorzio giapponese",
+      "image": null
+    },
+    {
+      "title": "Dal Flamengo, Jorginho squalificato quattro mesi per doping",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/dal-flamengo-jorginho-squalificato-quattro-mesi-per-doping_4ccd1c0b-4941-463e-92e8-44ef8f203f28.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-17T08:12:06.000Z",
+      "excerpt": "L'ex azzurro positivo ad un diuretico vietato, rilavato \"in quantità minima\"",
+      "image": null
+    },
+    {
+      "title": "Nba: Doncic trascina i Lakers al successo su Minnesota",
+      "link": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/17/nba-doncic-trascina-i-lakers-al-successo-su-minnesota_9e0176cb-b571-43a2-bac8-b27d61e85dc1.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-17T07:34:04.000Z",
+      "excerpt": "Lo sloveno autore di 42 punti, vittorie anche per Spurs e Celtics",
+      "image": null
+    },
     {
       "title": "Coppa Italia: Vanoli \"grandissima prestazione di gruppo, godiamoci questa serata\"",
       "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/coppa-italia-vanoli-grandissima-prestazione-di-gruppo-godiamoci-questa-serata_e1f1b4a9-5235-4c4a-a700-f55c81b288b7.html",
