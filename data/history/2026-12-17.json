@@ -1,0 +1,785 @@
+{
+  "date": "2026-12-17",
+  "label": "gio 17/12",
+  "finanza": {
+    "italia": [
+      {
+        "title": "Santos e partner approvano investimento da ~14 mld $ nel progetto Papua LNG",
+        "link": "https://it.investing.com/news/stock-market-news/santos-e-partner-approvano-investimento-da-14-mld--nel-progetto-papua-lng-3692242",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-17T02:26:36.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXNPEE3205G_M.jpg"
+      },
+      {
+        "title": "Hai perso il Black Friday e il Cyber Monday? Oggi è l’ultimo giorno della nostra offerta estesa: 55% di sconto",
+        "link": "https://it.investing.com/news/stock-market-news/hai-perso-il-black-friday-e-il-cyber-monday-oggi-e-lultimo-giorno-55-di-sconto-3692231",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-17T01:55:13.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEB230DM_M.jpg"
+      },
+      {
+        "title": "Trump: Microsoft e Amazon firmeranno l’accordo AI della Casa Bianca",
+        "link": "https://it.investing.com/news/stock-market-news/trump-microsoft-e-amazon-firmeranno-laccordo-ai-della-casa-bianca-3692220",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-17T01:01:37.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEB3R08Z_M.jpg"
+      },
+      {
+        "title": "Borsa: Tokyo, apertura in rialzo (+0,81%)",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-tokyo-apertura-in-rialzo-081_e651bcca-8201-4539-a68b-c559b36f95e6.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-17T00:21:13.000Z",
+        "excerpt": "Semiconduttori e AI spingono il Nikkei verso 59mila punti",
+        "image": null
+      },
+      {
+        "title": "I futures USA in rialzo dopo il rimbalzo tech a Wall Street",
+        "link": "https://it.investing.com/news/stock-market-news/i-futures-usa-in-rialzo-dopo-il-rimbalzo-tech-a-wall-street-3692203",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-17T00:15:48.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEM3K18K_1200_L.jpg"
+      },
+      {
+        "title": "Armani, futuro con L’Oréal ed Essilux. “Rispettata la visione di Giorgio”",
+        "link": "https://www.repubblica.it/economia/2026/12/17/news/arman_l_oreal_essilux_vendita-425801629/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-17T00:00:00.000Z",
+        "excerpt": "L’Oreal rileva il 10%, la famiglia il 3% e Essilux il 2%, rinnovando la licenza per gli occhiali per altri cinque anni fino al 2042",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/16/221547973-c5c92e37-441b-4be0-8d45-f3ffeb305029.jpg"
+      },
+      {
+        "title": "Sertori (Lombardia): “Dighe, Roma colpisce i Comuni per tagliare un euro in bolletta”",
+        "link": "https://www.repubblica.it/economia/2026/12/17/news/massimo_sertori_intervista_lombardia_idroelettrico_bolletta-425801433/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-17T00:00:00.000Z",
+        "excerpt": "L’assessore all’energia: “A rischio miliardi d’investimenti sull’idroelettrico”. Trattativa con l’Ue sulle modifiche",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/16/210131250-1fbfd6b9-c235-4a38-a2e9-76645462ec29.jpg"
+      },
+      {
+        "title": "Primo reattore nucleare raffreddato a piombo, via ai test sul simulatore Newcleo a Bologna",
+        "link": "https://www.repubblica.it/economia/2026/12/17/news/reattore_nucleare_piombo_test_newcleo_enea_bologna_energia-425801249/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-17T00:00:00.000Z",
+        "excerpt": "La startup inaugura con Enea il Precursor, un prototipo da 10 megawatt con cui provare materiali e tecnologie destinate ai nuovi impianti di quarta generazione",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/16/194943153-1e25ddae-9d37-4f57-9484-4c3bb5c1e232.jpg"
+      },
+      {
+        "title": "Pensioni, le Quote di Salvini costano più di 38 miliardi allo Stato",
+        "link": "https://www.repubblica.it/economia/dossier/manovra-finanziaria-legge-di-bilancio/2026/12/16/news/pensioni_spesa_quote_salvini_lega_uscite_manovra-425800849/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-17T00:00:00.000Z",
+        "excerpt": "La Ragioneria dello Stato aggiorna gli accessi a Quota 100, 102 e 103. Il nuovo anticipo a 64 anni vale altri 2,3 miliardi nel triennio. Con Opzione donna il totale sale a 43,6 miliardi",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/16/174858327-5c80c956-f122-4c5b-a38f-4faf7d1327ed.jpg"
+      },
+      {
+        "title": "SS&C, Miami International e KBR salgono dopo le modifiche agli indici S&P",
+        "link": "https://it.investing.com/news/stock-market-news/ssc-miami-international-e-kbr-salgono-dopo-le-modifiche-agli-indici-sp-3692172",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-16T23:08:46.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEM3E1BM_1200_L.jpg"
+      },
+      {
+        "title": "Il titolo HBT Financial sale dopo l’approvazione di un buyback da $30M",
+        "link": "https://it.investing.com/news/stock-market-news/il-titolo-hbt-financial-sale-dopo-lapprovazione-di-un-buyback-da-30m-3692144",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-16T22:33:28.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEB230DM_M.jpg"
+      },
+      {
+        "title": "Il titolo di Zeta Global sale con un programma di riacquisto da 400 milioni di dollari",
+        "link": "https://it.investing.com/news/stock-market-news/il-titolo-di-zeta-global-sale-con-un-programma-di-riacquisto-da-400-milioni-di-dollari-3692140",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-16T22:30:26.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEM4J1W2_1200_L.jpg"
+      },
+      {
+        "title": "Il titolo di Rezolute sale dopo che ersodetug raggiunge l’endpoint della Fase 3",
+        "link": "https://it.investing.com/news/stock-market-news/il-titolo-di-rezolute-sale-dopo-che-ersodetug-raggiunge-lendpoint-della-fase-3-3692137",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-16T22:28:56.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEM3115H_1200_L.jpg"
+      },
+      {
+        "title": "Aliscafo contro gli scogli a Ponza,  due feriti gravi in codice rosso",
+        "link": "https://www.ilsole24ore.com/art/aliscafo-contro-scogli-ponza-due-feriti-gravi-codice-rosso-AJQ4HToC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-16T21:24:34.000Z",
+        "excerpt": "Un aliscafo è finito contro gli scogli dell’isola di Ponza. Secondo le prime informazioni, l’Ares 118 ha soccorso almeno quattro persone dell’equipaggio, una delle quali è stata trasportata con l’elisoccorso...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/17/Immagini/Ritagli/mxqkfbxmsyfz672unv-U60340672280hUP-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Stellantis sprofonda in Borsa, titolo al minimo storico: “Pagamenti rinviati ai fornitori”",
+        "link": "https://www.repubblica.it/economia/2026/12/16/news/stellantis_borsa_minimo_storico_pagamenti_rinviati_fornitori-425801320/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-16T20:07:51.000Z",
+        "excerpt": "Il titolo perde il 9%. L’azienda: “Trattativa con i partner per riallinearci alla condizioni di mercato”. Allarme nelle imprese dell’indotto",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/16/201200824-2ee5c94b-d0dc-4d38-97fc-8d33c9da3447.jpg"
+      },
+      {
+        "title": "Il petrolio chiude in deciso rialzo a New York a 78,59 dollari",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-petrolio-chiude-in-deciso-rialzo-a-new-york-a-7859-dollari_7a1bb1cb-c089-4b58-bf5f-c7bf80cf50b4.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-16T19:38:01.000Z",
+        "excerpt": "Aumento del 3,3%",
+        "image": null
+      },
+      {
+        "title": "Condono, al lavoro sulla sanatoria in Campania: si apre un nuovo fronte sui vincoli",
+        "link": "https://www.ilsole24ore.com/art/condono-lavoro-sanatoria-campania-si-apre-nuovo-fronte-vincoli-AJDXmKoC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-16T19:20:51.000Z",
+        "excerpt": "Dopo la presentazione dell’emendamento sulla chiusura delle vecchie pratiche, c’è una nuova proposta sul tavolo",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/17/Immagini/Ritagli/Imagoeconomica_261152-U15243071665KJA-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Il 15% di Armani a L'Oreal, Essilux ed eredi, 'in linea con la visione del fondatore'",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-15-di-armani-a-loreal-essilux-ed-eredi-in-linea-con-visione-del-fondatore_5f55b14e-7bd4-4eae-8027-7c4c96dddbd1.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-16T18:29:27.000Z",
+        "excerpt": "Per il gruppo francese un posto in cda",
+        "image": null
+      },
+      {
+        "title": "Pininfarina, Lapucci nominato chief marketing & communication officer",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/pininfarina-lapucci-nominato-chief-marketing-communication-officer_2120126a-5b72-4e31-8a6a-8a8354fb6efd.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-16T18:24:29.000Z",
+        "excerpt": "Esperienza di 18 anni nel mondo del lusso",
+        "image": null
+      },
+      {
+        "title": "Oipe, in calo a 2,2 milioni le famiglie in povertà energetica nel 2025",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/oipe-in-calo-a-22-milioni-le-famiglie-in-poverta-energetica-nel-2025_ae9c37c5-6ad3-4b7f-b805-7962535d754c.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-16T18:07:54.000Z",
+        "excerpt": "(V. 'Bankitalia, dal 2027 Istat misurerà...' delle 14.54)",
+        "image": null
+      },
+      {
+        "title": "Mps-Mediobanca, il Senato nega l’accesso alla chat dell’ex direttore del Mef con i parlamentari",
+        "link": "https://www.repubblica.it/politica/2026/12/16/news/mps_mediobanca_accesso_chat_sala_parlamentari-425801107/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-16T18:05:36.000Z",
+        "excerpt": "La procura di Milano aveva chiesto di poter accedere alle conversazioni nell’ambito dell’inchiesta sulla scalata",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/16/190530507-4cf8322c-f6b3-4241-9573-b254489dc709.jpg"
+      },
+      {
+        "title": "Tfr in azienda o nel fondo pensione, come fare i conti giusti",
+        "link": "https://www.repubblica.it/economia/dossier/risparmio-futuro/2026/12/16/news/tfr_in_azienda_o_nel_fondo_pensione_come_fare_i_conti_giusti-425801081/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-16T17:54:44.000Z",
+        "excerpt": "La liquidazione si rivaluta con l’inflazione, mentre la previdenza complementare può contare sul contributo del datore di lavoro e su una tassazione agevolata. Il confronto dipende anche da quando serviranno i soldi",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/16/185439220-2a87742c-73d0-4c52-a032-fbf6bdc3e1e4.jpg"
+      },
+      {
+        "title": "E-commerce: la corsa ai regali finisce il 17 dicembre",
+        "link": "https://www.repubblica.it/economia/rapporti/osserva-italia/trend/2026/12/16/news/e-commerce_la_corsa_ai_regali_finisce_il_17_dicembre-425801068/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-16T17:48:30.000Z",
+        "excerpt": "Le analisi condotte da Novazon e Keep Growing evidenziano una flessione degli acquisti online a partire dal 18 dicembre",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/16/184709785-2c116d13-10d9-458b-bcd1-aece191fe8ec.jpg"
+      },
+      {
+        "title": "Intelligenza artificiale nelle imprese, la classifica delle regioni: Trentino-Alto Adige in testa, Basilicata ultima",
+        "link": "https://www.ilsole24ore.com/art/intelligenza-artificiale-imprese-classifica-regioni-trentino-alto-adige-testa-basilicata-ultima-AJCMFsmC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-16T17:39:53.000Z",
+        "excerpt": "Tra la Provincia autonoma di Bolzano e la Basilicata, sull’intelligenza artificiale, corrono quasi trenta punti percentuali. Nella prima la usa il 47,2% delle imprese con almeno 10 addetti, nella seconda...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/16/Immagini/Ritagli/AdobeStock_2204692456-U85160002368eei-1440x752@IlSole24Ore-Web.jpeg"
+      },
+      {
+        "title": "Il prezzo del gas scende a 67,74 euro, ai minimi da agosto scorso",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-prezzo-del-gas-scende-a-6774-euro-ai-minimi-da-agosto-scorso_7b95897a-a3c6-45aa-9326-ebd85fe99442.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-16T17:34:58.000Z",
+        "excerpt": "Ad Amsterdam l'indice Ttf in calo del 5,7%",
+        "image": null
+      },
+      {
+        "title": "Leo Dell'Orco, scelte realtà di prestigio come indicato da Armani nel testamento'",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/leo-dellorco-scelte-realta-di-prestigio-come-indicato-da-armani-nel-testamento_4f83b2af-f525-49b1-a078-b98ecd26cc33.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-16T17:18:37.000Z",
+        "excerpt": "'Fondazione resta saldamente azionista di maggioranza'",
+        "image": null
+      },
+      {
+        "title": "Borsa: Milano chiude in calo con l'Europa, scivolano Stellantis e Cucinelli",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-16T17:11:54.000Z",
+        "excerpt": "Brillante Stm, bene Unipol. Lo spread tra Btp e Bund a 103 punti",
+        "image": null
+      },
+      {
+        "title": "Ex Ilva, parte il negoziato in esclusiva con Arvedi",
+        "link": "https://www.ilsole24ore.com/art/ex-ilva-parte-negoziato-esclusiva-arvedi-AJlf4snC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-16T15:18:00.000Z",
+        "excerpt": "Il ministro delle Imprese e del made in Italy, Adolfo Urso, conferma il via libera al negoziato in esclusiva con il gruppo Arvedi per l’acquisizione degli asset dell’ex Ilva. La...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/17/Immagini/Ritagli/AdobeStock_732637434-U34863316406wQi-1440x752@IlSole24Ore-Web.jpeg"
+      },
+      {
+        "title": "Energia: bolletta a 68,3 miliardi (+31%) ma l’Italia tiene grazie a diversificazione e raffinerie",
+        "link": "https://www.ilsole24ore.com/art/energia-bolletta-683-miliardi-31percento-ma-l-italia-tiene-grazie-diversificazione-e-raffinerie-AJN1i6mC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-16T14:33:00.000Z",
+        "excerpt": "I dati illustrati dal presidente dell’associazione, Gianni Murano. Nel 2026 la crisi di Hormuz spinge i costi, ma l’Italia limita l’esposizione allo Stretto al 3,6% e rafforza l’export dei prodotti raffinati",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/16/Immagini/Ritagli/2022-04-26T112601Z_1736670148_RC2YUT9AIPJ3_RTRMADP_5_UKRAINE-CRISIS-POLAND-SANCTIONS-U62471213651uLs-1440x752@IlSole24Ore-Web.JPG"
+      },
+      {
+        "title": "Banche e assicurazioni, salta la stretta su Ires e su deducibilità Irap",
+        "link": "https://www.ilsole24ore.com/art/banche-e-assicurazioni-salta-stretta-ires-e-deducibilita-irap-AJ1JyNnC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-16T13:41:41.000Z",
+        "excerpt": "Cambiano le norme della legge di bilancio sul prelievo previsto a carico del settore bancario e assicurativo. I saldi della manovra non mutano, anzi forse il governo porta a casa...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/16/Immagini/Ritagli/AdobeStock_75617185-U07382208456ccD-1440x752@IlSole24Ore-Web.jpeg"
+      },
+      {
+        "title": "A Telepass la regìa di due interventi sulla raccolta dei rifiuti in mare",
+        "link": "https://www.ilsole24ore.com/art/a-telepass-regia-due-interventi-raccolta-rifiuti-mare-AJRHztnC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-16T13:11:21.000Z",
+        "excerpt": "Due dispositivi per la raccolta dei rifiuti galleggianti, con una capacità complessiva stimata di una tonnellata all’anno, e un kit per contrastare gli sversamenti accidentali di oli e idrocarburi. Il...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/17/Immagini/Ritagli/Aqualis_dispositivo%20cattura%20plastiche-U72673701772gcb-1440x752@IlSole24Ore-Web.png"
+      },
+      {
+        "title": "Salvini spacca la maggioranza: «Chiederò di non inviare più armi all’Ucraina»",
+        "link": "https://www.ilsole24ore.com/art/salvini-spacca-maggioranza-chiedero-non-inviare-piu-armi-all-ucraina-AJmmarnC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-16T12:41:00.000Z",
+        "excerpt": "Il leader della Lega alza di nuovo il tiro contro gli aiuti militari a Kiev, rendendo di nuovo plastica la divisione nella maggioranza",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/17/Immagini/Ritagli/mxg974a8cyu461hvhdd-U84737245043BGo-1440x752@IlSole24Ore-Web.jpg"
+      }
+    ],
+    "europa": [
+      {
+        "title": "Il Gruppo RUM amplia il consiglio di amministrazione e nomina Andrew Hruska amministratore indipendente",
+        "link": "https://www.investing.com/news/sec-filings/rum-group-expands-board-appoints-andrew-hruska-as-independent-director-93CH-5091283",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-16T23:26:43.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM450ND_1200_L.jpg"
+      },
+      {
+        "title": "Exozymes firma un accordo di fornitura con Max International per il prodotto Tyferyn",
+        "link": "https://www.investing.com/news/sec-filings/exozymes-signs-supply-agreement-with-max-international-for-tyferyn-product-93CH-5091282",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-16T23:22:20.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0V4_1200_L.jpg"
+      },
+      {
+        "title": "Il presidente di Par Technology, James C. Stoffel, andrà in pensione dopo l'assemblea annuale del 2027",
+        "link": "https://www.investing.com/news/sec-filings/par-technology-chairperson-james-c-stoffel-to-retire-after-2027-annual-meeting-93CH-5091277",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-16T23:18:38.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM3S10Z_1200_L.jpg"
+      },
+      {
+        "title": "ImmuCell rivede i piani di maturazione delle stock option per i dirigenti",
+        "link": "https://www.investing.com/news/sec-filings/immucell-revises-vesting-schedules-for-executive-stock-options-93CH-5091266",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-16T23:14:33.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM3S10Z_1200_L.jpg"
+      },
+      {
+        "title": "Gli azionisti di United Natural Foods approvano il consiglio di amministrazione, il piano azionario e la modifica dello statuto",
+        "link": "https://www.investing.com/news/sec-filings/united-natural-foods-shareholders-approve-board-equity-plan-and-charter-amendment-93CH-5091263",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-16T23:09:54.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg"
+      },
+      {
+        "title": "BlueLinx Holdings concede premi in azioni per la fidelizzazione al CEO e al CFO",
+        "link": "https://www.investing.com/news/sec-filings/bluelinx-holdings-grants-retention-equity-awards-to-ceo-and-cfo-93CH-5091250",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-16T23:05:45.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg"
+      },
+      {
+        "title": "Axil Brands elegge Nancy Hundt come amministratrice e ratifica la nomina del revisore dei conti durante l'assemblea annuale",
+        "link": "https://www.investing.com/news/sec-filings/axil-brands-elects-nancy-hundt-as-director-and-ratifies-auditor-at-annual-meeting-93CH-5091239",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-16T23:01:58.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg"
+      },
+      {
+        "title": "Regency Centers pone fine al periodo di blackout per i partecipanti al piano 401(k)",
+        "link": "https://www.investing.com/news/sec-filings/regency-centers-ends-blackout-period-for-401k-plan-participants-93CH-5091228",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-16T22:56:45.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM450ND_1200_L.jpg"
+      },
+      {
+        "title": "Via all’accordo Ue-India, dazi  zero o ridotti sul 95% dei beni",
+        "link": "https://www.ilsole24ore.com/art/via-all-accordo-ue-india-dazi-zero-o-ridotti-95percento-beni-AJ2QuEoC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-16T21:37:00.000Z",
+        "excerpt": "DAL NOSTRO CORRISPONDENTE BRUXELLES – Nel tentativo europeo di diversificare i rapporti commerciali in un contesto mondiale in pieno subbuglio, l’accordo commerciale firmato ieri qui a Bruxelles dall’Unione europea e...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/17/Immagini/Ritagli/2026-12-16T181106Z_714004767_RC259PAKLKAZ_RTRMADP_5_EU-INDIA-TRADE-U78276467061uOW-1440x752@IlSole24Ore-Web.JPG"
+      },
+      {
+        "title": "I leader Ue nominano de Cos prossimo presidente della Bce a partire dall’8 febbraio 2027",
+        "link": "https://www.ilsole24ore.com/art/consiglio-ue-notturno-ucraina-slitta-discussione-bilancio-congelato-prestito-45-miliardi-kiev-AJgfUQoC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-16T20:29:00.000Z",
+        "excerpt": "Il summit europeo ha nominato Pablo Hernandes de Cos prossimo presidente della Bce. Succederà alla presidente uscente, Christine Lagarde, a partire dall’8 febbraio 2027. Il Consiglio europeo ha poi nominato...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/17/Immagini/Ritagli/b4e52fcd9b38b69082968e991e654a4c-U06402221361tkr-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Esplosione in Serbia, «la fabbrica di Barič stava per esportare esplosivi destinati a Kiev»",
+        "link": "https://www.ilsole24ore.com/art/esplosione-serbia-la-fabbrica-baric-stava-esportare-esplosivi-destinati-kiev-AJiIGHoC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-16T18:19:50.000Z",
+        "excerpt": "Due giorni dopo la devastante esplosione, lunedì la fabbrica di esplosivi serba Prva Iskra di Barič avrebbe dovuto consegnare 16 tonnellate di materiale ad alto potenziale a un’industria...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/17/Immagini/Ritagli/LP_25031265-U14203081061SlY-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Nuova bozza Ue sull’auto, sì ai biocarburanti raffinati in Europa",
+        "link": "https://www.ilsole24ore.com/art/nuova-bozza-ue-sull-auto-si-biocarburanti-raffinati-europa-AJJ1l9nC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-16T16:32:00.000Z",
+        "excerpt": "La presidenza irlandese dell’Ue propone di includere anche i “biocarburanti” come elencati “nell’allegato IX, parti A e B, della direttiva sulle energie rinnovabili” nella nuova categoria di carburanti ammissibili (Veef)",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/17/Immagini/Ritagli/imagoeconomica2872923-1796211097816-U12262407817cUv-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Ue e India firmano accordo di libero scambio. Von der Leyen: «Benefici per cittadini e imprese»",
+        "link": "https://www.ilsole24ore.com/art/ue-e-india-firmano-accordo-libero-scambio-AJKTz1nC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-16T15:24:00.000Z",
+        "excerpt": "L’Ue e l’India hanno firmato a Bruxelles l’accordo di libero scambio, che prevede l’eliminazione o la riduzione dei dazi sul 96,6% delle esportazioni europee di beni verso il Paese asiatico,...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/01/24/Immagini/Ritagli/AdobeStock_138642477-U56782854333uOy-1440x752@IlSole24Ore-Web.jpeg"
+      },
+      {
+        "title": "L’Idf spara per errore su una postazione Onu in Siria, morti 4 soldati",
+        "link": "https://www.ilsole24ore.com/art/eisenkot-reprimeremo-violenze-razziste-contro-cittadini-arabi-AJJ1jynC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-16T14:56:00.000Z",
+        "excerpt": "I media israeliani riportano che è salito a quattro nepalesi il bilancio dei caschi blu dell’Onu rimasti uccisi da colpi d’artiglieria dell’Idf contro una struttura delle Nazioni Unite sul Monte...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/17/Immagini/Ritagli/2026-12-05T173126Z_1048129123_RC2P1PAD4ER0_RTRMADP_5_ISRAEL-SYRIA-SECURITY-U87042402877Lpu-1440x752@IlSole24Ore-Web.JPG"
+      },
+      {
+        "title": "L’Ue estende gli aiuti di Stato anche alla siderurgia",
+        "link": "https://www.ilsole24ore.com/art/l-ue-estende-aiuti-stato-anche-siderurgia-AJKyUynC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-16T14:50:21.000Z",
+        "excerpt": "BRUXELLES – La Commissione europea ha pubblicato oggi, mercoledì 16 dicembre, un aggiornamento delle linee-guida relative agli aiuti di Stato nel settore non finanziario. Tra le altre cose, l’esecutivo comunitario...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/17/Immagini/Ritagli/siderurgia-U70406644168pgK-1440x752@IlSole24Ore-Web.png"
+      },
+      {
+        "title": "Case green, l’Ue porta avanti la procedura d’infrazione contro l’Italia",
+        "link": "https://www.ilsole24ore.com/art/case-green-l-ue-porta-avanti-procedura-d-infrazione-contro-l-italia-AJXaXqnC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-16T11:33:00.000Z",
+        "excerpt": "La Commissione europea censura anche le posizioni di Belgio, Danimarca, Germania, Estonia, Grecia, Lettonia, Malta, Portogallo e Romania",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/17/Immagini/Ritagli/CASE%20GREEN-U11581111857SzB-1440x752@IlSole24Ore-Web.jpg"
+      }
+    ],
+    "usa": [],
+    "mondo": [
+      {
+        "title": "Haiti, quasi un milione e mezzo di sfollati nel 2026 secondo l'Onu",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/haiti-quasi-un-milione-e-mezzo-di-sfollati-nel-2026-secondo-lonu_23768366-db73-407c-a789-a7b6f39976e4.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-17T02:15:04.000Z",
+        "excerpt": "Pesano bande e alluvioni, oltre 10.000 persone in fuga da Carrefour",
+        "image": null
+      },
+      {
+        "title": "L'oro sale, ma il dollaro più forte e le scommesse sull'aumento dei tassi della Fed limitano il rialzo",
+        "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-but-stronger-dollar-and-fed-hike-bets-limit-upside-5091443",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-17T01:58:59.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXNPEB8N174_M.jpg"
+      },
+      {
+        "title": "I prezzi del petrolio aumentano poiché gli attacchi ai petrolieri in Medio Oriente riaccendono i timori sull'offerta",
+        "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-5091414",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-17T01:30:19.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBG03J_L.jpg"
+      },
+      {
+        "title": "Messico-Ue, Sheinbaum prevede la ratifica dell'accordo in Senato a febbraio",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/messico-ue-sheinbaum-prevede-la-ratifica-dellaccordo-in-senato-a-febbraio_72350902-6ded-4588-bc6c-784349091e24.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-17T01:07:43.000Z",
+        "excerpt": "Dopo il G20 con Von der Leyen e Jetten, manca solo il voto della Camera alta",
+        "image": null
+      },
+      {
+        "title": "Le Pen, doccia fredda dalla Cassazione. Ora il verdetto incombe sulla campagna elettorale",
+        "link": "https://www.repubblica.it/esteri/2026/12/17/news/le_pen_francia_cassazione_ricorso_braccialetto_elettronico-425801792/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-17T01:04:41.000Z",
+        "excerpt": "La Cassazione boccia le 11 questioni di costituzionalità: il ricorso contro la condanna in appello sarà esaminato dal 4 marzo, a un mese dal voto. La leader sul braccialetto elettronico: “Farei campagna anche con una pal",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/17/020133203-a6b8c60c-fdc4-4efa-b946-9e9d032bc439.jpg"
+      },
+      {
+        "title": "Venezuela, al via il quinto tavolo di dialogo tra chavismo e opposizione",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/venezuela-al-via-il-quinto-tavolo-di-dialogo-tra-chavismo-e-opposizione_63cb6a1d-52d8-41b7-8962-7a2a6aebad1a.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-17T00:29:05.000Z",
+        "excerpt": "Al centro dei colloqui il rinnovo della Corte Suprema e le riforme istituzionali",
+        "image": null
+      },
+      {
+        "title": "Il petrolio prosegue la sua ascesa a seguito degli attacchi alle navi iraniane e dell'inatteso calo delle scorte statunitensi",
+        "link": "https://www.investing.com/news/commodities-news/oil-extends-climb-on-iran-shipping-attacks-surprise-us-inventory-draw-5091350",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-17T00:21:48.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEK4N0FY_L.jpg"
+      },
+      {
+        "title": "Colombia-Usa, accordo sui dazi: 81% dell'export entrerà senza tariffe",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/colombia-usa-accordo-sui-dazi-81-dellexport-entrera-senza-tariffe_dd724da7-81c1-4fd1-b831-a6add91a0026.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-17T00:18:36.000Z",
+        "excerpt": "L'intesa annunciata dal presidente de la Espriella",
+        "image": null
+      },
+      {
+        "title": "L'addio di Sanchez al Consiglio europeo, applausi e foto ricordo per il leader",
+        "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/laddio-di-sanchez-al-consiglio-europeo-applausi-e-foto-ricordo-per-il-leader_ec19bacd-0921-4be4-ae43-27f099c6c613.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-17T00:15:21.000Z",
+        "excerpt": "Nel discorso del socialista un messaggio di fiducia nell'Unione europea",
+        "image": null
+      },
+      {
+        "title": "Trump: 'Giorno bellissimo per Russia e Ucraina con lo scambio di prigionieri'",
+        "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/trump-giorno-bellissimo-per-russia-e-ucraina-con-lo-scambio-di-prigionieri_777e0105-aad9-4893-8a52-b638fa82e98b.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-17T00:12:47.000Z",
+        "excerpt": "'Grazie a Putin e Zelensky. Continuiamo a lavorare per una pace duratura'",
+        "image": null
+      },
+      {
+        "title": "Interrogazioni di Pd e M5S: “Analisi sui rottami nei porti, diteci se vengono da Gaza”",
+        "link": "https://www.repubblica.it/esteri/2026/12/17/news/macerie_gaza_brindisi_interrogazioni_pd_m5s_analisi_sui_rottami_nei_porti_diteci_se_vengono_da_gaza-425801613/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-17T00:00:00.000Z",
+        "excerpt": "La richiesta di chiarimenti dopo la segnalazione di Repubblica sul materiale ferroso arrivato a Brindisi su navi partite da Israele",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/16/220835950-c938d56f-873c-477e-b4c5-b7a2db7ee846.jpg"
+      },
+      {
+        "title": "Umiliato da Trump, Zelensky ritrova l’Europa. Con lui anche i dem Usa",
+        "link": "https://www.repubblica.it/esteri/2026/12/17/news/umiliato_da_trump_zelensky_ritrova_l_europa_con_lui_anche_dem_usa-425801517/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-17T00:00:00.000Z",
+        "excerpt": "Il leader ucraino a Parigi e Bruxelles discute di aiuti militari e civili: “Siamo pronti a dialogare, ma non a cedere il nostro territorio”",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/16/214103669-7c661965-e811-4294-bca3-0072d57b568f.jpg"
+      },
+      {
+        "title": "Bremmer: “Quei convenevoli a Putin e Lavrov, una farsa a cui non crede più nessuno”",
+        "link": "https://www.repubblica.it/esteri/2026/12/17/news/intervista_bremmer_g20_convenevoli_a_putin_e_lavrov_farsa-425801492/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-17T00:00:00.000Z",
+        "excerpt": "L’analista Usa: “L’amministrazione è disposta a tutto pur di mostrare che tiene aperto il dialogo. Gli europei non l’avrebbero mai fatto”",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/16/213344278-8399fe40-b703-4a69-a88c-aad1895c858f.jpg"
+      },
+      {
+        "title": "Stati Uniti e Colombia stringono un accordo commerciale che riduce le tariffe sulle principali esportazioni",
+        "link": "https://www.investing.com/news/commodities-news/us-colombia-tie-up-trade-deal-easing-tariffs-on-key-exports-5091303",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-16T23:54:56.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEM5I125_1200_L.jpg"
+      },
+      {
+        "title": "Zelensky: 'Trump ormai sta con Mosca'. E l'Ue gli fa scudo",
+        "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/zelensky-trump-ormai-sta-con-mosca.-e-lue-gli-fa-scudo_05dd2a7e-05f9-42bf-95af-869a7acda19a.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-16T23:54:20.000Z",
+        "excerpt": "Parigi spinge sullo scudo anti-missili. Costa, 'nessuno al G20 ha difeso la Russia'",
+        "image": null
+      },
+      {
+        "title": "Costa, 'al G20 nessuno ha difeso la Russia, nessuno'",
+        "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/costa-al-g20-nessuno-ha-difeso-la-russia-nessuno_843fe8f6-d87e-4a5d-ab1b-4474d4952c3f.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-16T23:11:38.000Z",
+        "excerpt": "Il presidente del Consiglio Europeo: 'La voce dell'Ucraina era presente'",
+        "image": null
+      },
+      {
+        "title": "Il petrolio registra la migliore giornata da oltre due settimane grazie all'inatteso calo delle scorte di greggio statunitensi e agli attacchi alle navi",
+        "link": "https://www.investing.com/news/commodities-news/oil-holds-near-4mth-lows-amid-supply-glut-concerns-us-inventory-in-focus-5088736",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-16T22:16:40.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEBBH09C_M.jpg"
+      },
+      {
+        "title": "L'oro scende mentre il dollaro statunitense sale sulle aspettative di un rialzo dei tassi della Fed",
+        "link": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-16T21:29:37.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPED180L9_M.jpg"
+      },
+      {
+        "title": "Secondo il capo del Dipartimento dell'Agricoltura degli Stati Uniti, l'aiuto di 8 miliardi di dollari per il gasolio destinato agli agricoltori arriverà a febbraio",
+        "link": "https://www.investing.com/news/commodities-news/usdas-8-billion-diesel-aid-for-farmers-to-come-in-february-farm-chief-says-5090716",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-16T21:06:55.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBF1XM_L.jpg"
+      },
+      {
+        "title": "Carney afferma che Canada e Stati Uniti avranno colloqui su un accordo commerciale nei prossimi giorni",
+        "link": "https://www.investing.com/news/commodities-news/carney-says-canada-us-will-have-talks-on-a-trade-deal-in-coming-days-5090871",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-16T21:00:40.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBF250_L.jpg"
+      },
+      {
+        "title": "Onu senza accordo, tra veti e imbarazzi avrà un segretario ad interim: non succedeva da 65 anni",
+        "link": "https://www.repubblica.it/esteri/2026/12/16/news/onu_segretario_elezione_veti_interim-425800823/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-16T20:50:56.000Z",
+        "excerpt": "Il no della Gran Bretagna su Lana Nusseibeh provoca lo stallo sul successore di Guterres e al voto di oggi i membri del Consiglio di sicurezza non hanno trovato un accordo",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/16/174147314-37632d54-b65a-47b2-905a-35fc7b2881ce.jpg"
+      },
+      {
+        "title": "Il compleanno del Consolato Usa: a Napoli da 230 anni, è il più antico d’Italia",
+        "link": "https://napoli.repubblica.it/cronaca/2026/12/16/news/il_compleanno_del_consolato_usa_a_napoli_da_230_anni_e_il_piu_antico_d_italia-425800706/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-16T20:05:08.000Z",
+        "excerpt": "Il console Terrence Flynn: “Ringraziamo la città per oltre due secoli di amicizia”",
+        "image": "https://www.repstatic.it/content/localirep/img/rep-napoli/2026/12/16/171953435-daba5d71-50f6-4f05-ab6b-e771a1901556.jpg"
+      },
+      {
+        "title": "Quattro Stati americani fanno causa ai colossi dell’IA: “Troppi rischi per la sicurezza pubblica”",
+        "link": "https://www.repubblica.it/esteri/2026/12/16/news/quattro_stati_americani_fanno_causa_ai_colossi_dell_ia_troppi_rischi_per_la_sicurezza_pubblica-425800841/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-16T16:49:03.000Z",
+        "excerpt": "L’iniziativa di Kentucky, New Mexico, New Hampshire e Rhode Island è rivolta alle aziende americane e cinesi, e chiede che gli sviluppi futuri dei sistemi siano valutati da un’autorità indipendente",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/16/174757658-5a797a86-0244-43a0-93a8-1141f78013a5.jpg"
+      },
+      {
+        "title": "Esplosione in Serbia, dalla fabbrica era in partenza un carico verso l’Ucraina",
+        "link": "https://www.repubblica.it/esteri/2026/12/16/news/esplosione_serbia_dalla_fabbrica_in_partenza_carico_verso_ucraina-425800530/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-16T15:36:38.000Z",
+        "excerpt": "Il lunedì successivo all’esplosione sarebbero ricominciate le esportazioni. Un carico era in partenza per la Repubblica Ceca, da anni snodo per le forniture dirette in Ucraina",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/16/163623083-1889352d-9cba-49b3-a906-aa41243c6052.jpg"
+      }
+    ]
+  },
+  "attualita": [
+    {
+      "title": "Le Pen, doccia fredda dalla Cassazione. Ora il verdetto incombe sulla campagna elettorale",
+      "link": "https://www.repubblica.it/esteri/2026/12/17/news/le_pen_francia_cassazione_ricorso_braccialetto_elettronico-425801792/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-17T01:01:38.000Z",
+      "excerpt": "La Cassazione boccia le 11 questioni di costituzionalità: il ricorso contro la condanna in appello sarà esaminato dal 4 marzo, a un mese dal voto. La leader sul braccialetto elettronico: “Farei campagna anche con una pal",
+      "image": null
+    },
+    {
+      "title": "La destra si spacca sull’Ucraina e Salvini insiste: “Mai più armi”. Ora il duello è sul programma",
+      "link": "https://www.repubblica.it/politica/2026/12/17/news/destra_ucraina_programma_armi_salvini-425801620/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "excerpt": "Tensioni in maggioranza alla vigilia del provvedimento per l’invio di forniture nel 2027. Forza Italia: “Nostalgie del governo gialloverde”. Il Carroccio vuole l’appoggio a Kiev fuori dal documento di coalizione. FdI con",
+      "image": null
+    },
+    {
+      "title": "Meloni chiama Salvini: decreto sulle armi a Kiev entro Capodanno ma l’invio solo dopo il voto",
+      "link": "https://www.repubblica.it/politica/2026/12/17/news/telefonata_meloni_salvini_armi_kiev_decreto_invio-425801668/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "excerpt": "Telefonata tra la premier e il leghista che dice: “Così rischiamo di perdere elettori”. A Bruxelles frizioni con la leader danese sui visti turistici ai russi",
+      "image": null
+    },
+    {
+      "title": "Umiliato da Trump, Zelensky ritrova l’Europa. Con lui anche i dem Usa",
+      "link": "https://www.repubblica.it/esteri/2026/12/17/news/umiliato_da_trump_zelensky_ritrova_l_europa_con_lui_anche_dem_usa-425801517/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "excerpt": "Il leader ucraino a Parigi e Bruxelles discute di aiuti militari e civili: “Siamo pronti a dialogare, ma non a cedere il nostro territorio”",
+      "image": null
+    },
+    {
+      "title": "Bremmer: “Quei convenevoli a Putin e Lavrov, una farsa a cui non crede più nessuno”",
+      "link": "https://www.repubblica.it/esteri/2026/12/17/news/intervista_bremmer_g20_convenevoli_a_putin_e_lavrov_farsa-425801492/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "excerpt": "L’analista Usa: “L’amministrazione è disposta a tutto pur di mostrare che tiene aperto il dialogo. Gli europei non l’avrebbero mai fatto”",
+      "image": null
+    },
+    {
+      "title": "Ecco la mediazione su Kiev: “Tutelare le vittime civili”. Mano tesa di Schlein a Conte",
+      "link": "https://www.repubblica.it/politica/2026/12/17/news/cemtrosinistra_mediazione_kiev_cinque_punti_avs-425801695/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "excerpt": "Bozza dei leader di Alleanza Verdi-Sinistra a Pd e 5S per un’intesa in 5 punti: il cessate il fuoco, una politica di pace, la tutela dei civili, il no all’Ucraina nella Nato e la riapertura delle relazioni con la Russia",
+      "image": null
+    },
+    {
+      "title": "Fratoianni: “Inaccettabile impantanarsi a questo punto sull’Ucraina. Aiuti difensivi? Parliamone”",
+      "link": "https://www.repubblica.it/politica/2026/12/17/news/fratoianni_avs_intervista_campo_largo_ucraina_aiuti-425801713/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "excerpt": "Intervista a Nicola Fratoianni, co-leader di Avs: “Il sostegno a Kiev è condiviso da tutti ma non si alimenti la guerra. Il dibattito sulle armi cambia a seconda del contesto”",
+      "image": null
+    },
+    {
+      "title": "Caccia all’eufemismo, la formula magica per tenere tutti uniti",
+      "link": "https://www.repubblica.it/politica/2026/12/17/news/sostegno_kiev_coalizione_centrosinistra_eufemismo-425801500/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "excerpt": "Da “sostegno” a “materiali”, da “strumenti” a “impegno diplomatico”: si cerca l’espressione più larga per non rompere",
+      "image": null
+    },
+    {
+      "title": "'Dunesday', previsto il box office più ricco della storia con 500 milioni",
+      "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/dunesday-previsto-il-box-office-piu-ricco-della-storia-con-500_cb7d8d57-05d6-4e4c-8f56-2f137eea926b.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-16T19:01:58.000Z",
+      "excerpt": "Debutto congiunto di 'Avengers: Doomsday' e 'Dune - Parte Tre'",
+      "image": null
+    },
+    {
+      "title": "Obesità e diabete, l'Ue approva la pillola a somministrazione giornaliera",
+      "link": "https://www.ansa.it/canale_saluteebenessere/notizie/diabete/2026/12/15/obesita-e-diabete-lue-approva-la-pillola-a-somministrazione-giornaliera_5a7d8d57-f1a6-44d0-90da-21662f71da23.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-16T18:00:55.000Z",
+      "excerpt": "Ok della Commissione Europea a orforglipron, prima piccola molecola agonista di Glp-1",
+      "image": null
+    },
+    {
+      "title": "L'IA scova centinaia di studi scientifici anomali, coinvolto anche un Nobel",
+      "link": "https://www.ansa.it/canale_scienza/notizie/frontiere/2026/12/16/lia-scova-centinaia-di-studi-scientifici-anomali-coinvolto-anche-un-nobel_1eed53e6-3fa6-4eb2-b5f3-a496249f9fb7.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-16T17:29:29.000Z",
+      "excerpt": "Negli articoli dati non reali, ma creati da generatori di numeri casuali",
+      "image": null
+    },
+    {
+      "title": "Panettone artigianale in mille varianti, i trend del Natale 2026",
+      "link": "https://www.ansa.it/canale_lifestyle/notizie/food/2026/12/04/panettone-artigianale-in-mille-varianti-i-trend-del-natale-2026_2fd4327c-8a7e-4766-a824-364e8ab1b5e6.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-16T15:39:38.000Z",
+      "excerpt": "Con creme accanto, farciture di albicocca e altre golosità",
+      "image": null
+    },
+    {
+      "title": "Bianca Balti: 'La vita non ha fatto che stupirmi, ho scoperto di avere l'Adhd'",
+      "link": "https://www.ansa.it/canale_lifestyle/notizie/people/2026/12/15/bianca-balti-la-vita-non-ha-fatto-che-stupirmi-ho-scoperto-di-avere-ladhd_eb6daa3e-bf62-41d1-99f0-ed4693388a51.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-16T15:34:22.000Z",
+      "excerpt": "Si racconta a Vanity Fair: \"Per la prima volta sono riuscita a perdonare il mio passato\"",
+      "image": null
+    },
+    {
+      "title": "Cos'è lo shadow banking e come funziona",
+      "link": "https://www.ansa.it/native/ansacom/2026/12/16/cose-lo-shadow-banking-e-come-funziona_998dd786-f62d-47e4-a32b-35614b4fbc43.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-16T06:22:49.000Z",
+      "excerpt": "",
+      "image": null
+    },
+    {
+      "title": "#ioleggoperché, nuovo record di donazioni per un totale di oltre 713.000 volumi",
+      "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/15/ioleggoperche-nuovo-record-di-donazioni-per-un-totale-di-oltre-713.000-volumi_a6fb08f8-7753-4aa5-8731-be970b6c6164.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-15T17:32:05.000Z",
+      "excerpt": "'Il ladro di zucche', 'Nonna Gruffalò' e 'Il ladro di neve' i titoli più donati",
+      "image": null
+    },
+    {
+      "title": "Al Met in mostra il mare di Omero sulle rotte di Ulisse ed Ercole",
+      "link": "https://www.ansa.it/canale_viaggi/notizie/mondo/2026/12/15/al-met-in-mostra-il-mare-di-omero-sulle-rotte-di-ulisse-ed-ercole_85979288-360e-49a7-9d6a-9b9632cbfad2.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-15T17:11:29.000Z",
+      "excerpt": "Lo Zeus di Ugento debutta negli Usa, da Selinunte a Vulci l'Italia protagonista",
+      "image": null
+    }
+  ],
+  "sport": [
+    {
+      "title": "Coppa Italia: Vanoli \"grandissima prestazione di gruppo, godiamoci questa serata\"",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/coppa-italia-vanoli-grandissima-prestazione-di-gruppo-godiamoci-questa-serata_e1f1b4a9-5235-4c4a-a700-f55c81b288b7.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-16T22:51:04.000Z",
+      "excerpt": "Il tecnico della Fiorentina: \"Giocato con personalità, squadra ha grandi margini\"",
+      "image": null
+    },
+    {
+      "title": "La Fiorentina passa ai rigori, in Coppa Italia altra delusione per il Napoli",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/coppa-italia-la-fiorentina-batte-il-napoli-ai-rigori-e-va-ai-quarti_d437b511-02cd-4f26-aaa1-c42c14db94a5.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-16T22:32:13.000Z",
+      "excerpt": "I 90' erano finiti 1-1 con i gol di Njie e il pareggio di Favasuli nella ripresa",
+      "image": null
+    },
+    {
+      "title": "Coppa Italia: la Fiorentina batte il Napoli ai rigori e va ai quarti",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/coppa-italia-la-fiorentina-batte-il-napoli-ai-rigori-e-va-ai-quarti_3e29cbbe-5be8-4e24-aa3c-6b0e85049f8e.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-16T22:16:23.000Z",
+      "excerpt": "Dopo l'1-1 al 90', decisivi gli errori dal dischetto di Politano e Alisson",
+      "image": null
+    },
+    {
+      "title": "Pandev nominato ct della Macedonia del Nord",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/pandev-nominato-ct-della-macedonia-del-nord_022ddf1e-4137-44aa-bc2d-0b4c687e6236.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-16T21:38:54.000Z",
+      "excerpt": "Nessuna esperienza da allenatore per l'ex interista",
+      "image": null
+    },
+    {
+      "title": "Vigna: \"Tanti si offrono come team principal Ferrari, la scelta va ponderata\"",
+      "link": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/16/vigna-tanti-si-offrono-come-team-principal-ferrari-la-scelta-va-ponderata_d5b1cd9b-7f29-4f12-90ba-091589a7a0d6.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-16T19:46:21.000Z",
+      "excerpt": "L'ad di Maranello: \"Il ruolo è centrale, la decisione è del presidente Elkann e mia\"",
+      "image": null
+    },
+    {
+      "title": "Mamelodi battuto 2-0, il PSG vince la Coppa Intercontinentale",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/mamelodi-battuto-2-0-il-psg-vince-la-coppa-intercontinentale_a1baaeba-cdae-4fce-9901-1e3fad276986.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-16T18:04:58.000Z",
+      "excerpt": "Parigini a segno nel primo tempo con Ferran Torres, raddoppio nella ripresa di Ndjantou",
+      "image": null
+    },
+    {
+      "title": "Supercoppa: lunedì Inter e Lazio in Duomo dall'arcivescovo di Milano",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/supercoppa-lunedi-inter-e-lazio-in-duomo-dallarcivescovo-di-milano_721061e5-a444-42dc-b574-3a71ceb0516e.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-16T18:04:36.000Z",
+      "excerpt": "Previsto incontro in forma privata alla vigilia della sfida",
+      "image": null
+    },
+    {
+      "title": "Taekwondo: Molin bronzo agli Europei Under 21",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/16/taekwondo-molin-bronzo-agli-europei-under-21_25a4fafa-a513-4355-8b16-0dd9a238f630.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-16T17:53:56.000Z",
+      "excerpt": "Terza medaglia continentale in tre anni per l'azzurro. \"Fiero di quanto ottenuto\"",
+      "image": null
+    }
+  ]
+}
