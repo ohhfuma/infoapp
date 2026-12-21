@@ -1,7 +1,87 @@
 {
-  "lastUpdated": "2026-12-20T22:06:01.448Z",
+  "lastUpdated": "2026-12-21T01:25:49.836Z",
   "finanza": {
     "italia": [
+      {
+        "title": "I futures di Wall Street stabili tra timori sull’AI e outlook Fed",
+        "link": "https://it.investing.com/news/stock-market-news/i-futures-di-wall-street-stabili-tra-timori-sullai-e-outlook-fed-3695157",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-21T00:28:12.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEM5H1MW_1200_L.jpg"
+      },
+      {
+        "title": "Borsa: Tokyo, apertura in rialzo (+1,08%)",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-tokyo-apertura-in-rialzo-108_29a38b68-3250-4e42-a716-c01ad349989c.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-21T00:24:14.000Z",
+        "excerpt": "Traina il rally Usa, settore tecnologico in testa",
+        "image": null
+      },
+      {
+        "title": "Manovra, più vantaggi per le partite Iva. Tetto flat tax a 100mila euro",
+        "link": "https://www.repubblica.it/economia/2026/12/21/news/manovra_flat_tax_taglio_irpef_fisco-425813998/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-21T00:00:00.000Z",
+        "excerpt": "Il taglio dell’Irpef per il ceto medio varrà al massimo 500 euro all’anno. Nella legge di bilancio l’imposta sostitutiva si moltiplica",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/225402976-776af8b5-b244-4dad-8655-bd5a0bbd701e.jpg"
+      },
+      {
+        "title": "Pensioni, per la mancata rivalutazione 12 miliardi in meno in dieci anni",
+        "link": "https://www.repubblica.it/economia/2026/12/21/news/pensioni_mancata_rivalutazione_manovra_legge_di_bilancio-425813987/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-21T00:00:00.000Z",
+        "excerpt": "Secondo le simulazioni della Uil, aderendo a Quota 64, dopo 38 o 39 anni di contributi si perderebbe oltre il 18% della pensione",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/224938370-54a927de-69dc-4690-bf74-be7bef75bcdf.jpg"
+      },
+      {
+        "title": "Nannicini: “Quota 64 è solamente marketing, dubito che possa avere successo”",
+        "link": "https://www.repubblica.it/economia/2026/12/21/news/nannicini_quota_64_e_solamente_marketing_dubito_che_possa_avere_successo-425813983/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-21T00:00:00.000Z",
+        "excerpt": "L’economista: “Negli ultimi 5 anni il fiscal drag ha colpito soprattutto chi ha lasciato il lavoro. La perdita del potere d’acquisto non è stata per niente pareggiata”",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/224647985-e19f269c-cbb8-46c6-9cd9-0bbcae18194d.jpg"
+      },
+      {
+        "title": "Manovra, Leonardi: “Con questa Finanziaria ci guadagnano gli autonomi, i dipendenti pagano il conto”",
+        "link": "https://www.repubblica.it/economia/2026/12/20/news/manovra_marco_leonardi_flat_tax_irpef-425813978/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-21T00:00:00.000Z",
+        "excerpt": "Il professore di Economia alla Statale, già a palazzo Chigi con Gentiloni e Draghi: “Si sarebbe dovuta rendere permanente la rimodulazione dell’Irpef e sterilizzare il fiscal drag anche per i redditi tra 28 e 50mila euro",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/224328473-083b5b28-a661-4725-ab81-4567a2abb5e2.jpg"
+      },
+      {
+        "title": "Licchelli (Assosharing): “Costi delle polizze alle stelle, così si affossa la mobilità condivisa”",
+        "link": "https://www.repubblica.it/economia/2026/12/21/news/licchelli_assosharing_monopattini_biciclette_sharing-425813933/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-21T00:00:00.000Z",
+        "excerpt": "Il presidente dell’associazione delle imprese del settore: “Dopo la riforma del Codice della strada premi quintiplucati. I nostri mezzi sono sicuri e controllati”",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/220042900-78ef625f-ce69-4c42-8164-2b2a338894f4.jpg"
+      },
+      {
+        "title": "Il tramonto del car sharing, più bici e monopattini in strada",
+        "link": "https://www.repubblica.it/economia/2026/12/21/news/sharing_auto_monopattini_biciclette_numeri_italia-425813897/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-21T00:00:00.000Z",
+        "excerpt": "Le auto condivise arretrano, crisi iniziata con il Covid: ora in Italia ne sono rimaste poco più di 3mila. Bene i micro spostamenti a due ruote, ma le nuove regole rischiano di fermare la crescita",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/215218199-2ef0394e-32af-4c78-a849-466eafd7de63.jpg"
+      },
+      {
+        "title": "Armani non rinnega l’Italia ma il passaggio generazionale parla spesso un’altra lingua",
+        "link": "https://www.repubblica.it/rubriche/circo-massimo/2026/12/21/news/armani_sceglie_l_italia_ma_il_passaggio_generazionale_parla_spesso_un_altra_lingua-425807844/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-21T00:00:00.000Z",
+        "excerpt": "Un esempio virtuoso per il nostro capitalismo familiare che però sempre di più decide di vendere: in quattro anni 1.400 aziende sono finite all’estero",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/18/162526150-d145c915-dddc-43f3-8540-0d622870337c.jpg"
+      },
+      {
+        "title": "OpenAI ferma un modello AI sperimentale dopo che gli agenti sviluppano obiettivi propri",
+        "link": "https://it.investing.com/news/stock-market-news/openai-ferma-un-modello-ai-sperimentale-dopo-che-gli-agenti-sviluppano-obiettivi-propri-3695148",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-20T23:42:40.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEA890W0_M.jpg"
+      },
       {
         "title": "Gli Usa fanno infuriare il Made in Italy: Parmigiano, Fiano e altri diventeranno nomi comuni",
         "link": "https://www.repubblica.it/economia/2026/12/20/news/gli_usa_fanno_infuriare_il_made_in_italy_parmigiano_fiano_e_altri_diventeranno_nomi_comuni-425813971/?rss",
@@ -11,44 +91,12 @@
         "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/223807908-6c91e261-792a-4fa8-9e0a-74b503bbbf0b.jpg"
       },
       {
-        "title": "Manovra, il governo pasticcia su 7 norme: “Vanno corrette”. Le opposizioni: “È uno schifo”",
-        "link": "https://www.repubblica.it/economia/2026/12/20/news/manovra_il_governo_pasticcia_su_7_norme_le_opposizioni_e_uno_schifo-425813775/?rss",
-        "source": "Repubblica Economia",
-        "pubDate": "2026-12-20T21:28:33.000Z",
-        "excerpt": "Su alcuni articoli mancavano le coperture, altri erano riformulati male: dal commissario straordinario per l’emergenza Xylella alle autonomie di Trento e Bolzano. Dopo la correzione, l’esecutivo pone la fiducia",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/210815802-2bc1ac4d-469b-48aa-b53a-424d06b0e5a0.jpg"
-      },
-      {
         "title": "Tariffe Rsa e riabilitazione, cosa prevede la norma verso lo stralcio in manovra e perché non c’entra con la «tassa sull’Alzheimer» ",
         "link": "https://www.ilsole24ore.com/art/tariffe-rsa-e-riabilitazione-cosa-prevede-norma-lo-stralcio-manovra-e-perche-non-c-entra-la-tassa-sull-alzheimer-AJhLNVsC",
         "source": "Il Sole 24 Ore",
         "pubDate": "2026-12-20T18:11:00.000Z",
         "excerpt": "Il «problema tecnico» che ha costretto la manovra a tornare in commissione Bilancio, nel pomeriggio di domenica proprio prima della fiducia, riguarda una norma precisa: è quella introdotta dall’emendamento presentato...",
         "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/21/Immagini/Ritagli/Rsa-AdobeStock_176859937-U34407733433uAL-1440x752@IlSole24Ore-Web.jpg"
-      },
-      {
-        "title": "Tassare i ricchi: come funziona la patrimoniale fuori dall’Italia",
-        "link": "https://www.repubblica.it/economia/2026/12/20/news/tassare_i_ricchi_come_funziona_la_patrimoniale-425813354/?rss",
-        "source": "Repubblica Economia",
-        "pubDate": "2026-12-20T18:00:11.000Z",
-        "excerpt": "Dalla Spagna, alla Norvegia e fino agli Stati Uniti, ecco cosa succede nel mondo nei confronti dei grandi patrimoni",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/190000314-eafc6d4f-480a-4f14-9a8e-758a77cf287a.jpg"
-      },
-      {
-        "title": "Case condonate in zona sismica: obbligatoria la polizza assicurativa. Ecco quanto costa",
-        "link": "https://www.repubblica.it/economia/2026/12/20/news/case_condonate_in_zona_sismica_polizza_assicurativa-425813348/?rss",
-        "source": "Repubblica Economia",
-        "pubDate": "2026-12-20T17:58:34.000Z",
-        "excerpt": "Secondo le stime realizzate da Zurich, il premio annuo non sarebbe proibitivo. Ma in diversi casi l’assicurazione pagherebbe solo metà dei costi di ricostruzione",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/185822583-1f8c85e5-04ed-4ac5-a345-38f903c8c648.jpg"
-      },
-      {
-        "title": "Bff verso l’aumento da 400 milioni, entrano come soci perno i fondi Cerberus e Jc Flowers, più Amco",
-        "link": "https://www.repubblica.it/economia/2026/12/20/news/bff_cerberus_jc_flowers_amco-425813289/?rss",
-        "source": "Repubblica Economia",
-        "pubDate": "2026-12-20T17:45:03.000Z",
-        "excerpt": "Il cda dell’ex banca dei farmacisti esamina l’operazione di rafforzamento e il nuovo piano strategico, che punterà meno sul factoring e più sui servizi di pagamento e le attività di depositaria",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/184451147-c7cf4430-3f41-466a-aa10-ba5d9f323276.jpg"
       },
       {
         "title": "Fisco sempre più digitale, dalla precompilata all'Ia",
@@ -91,14 +139,6 @@
         "image": null
       },
       {
-        "title": "Dall'attacco all'Ucraina i cibi e le bevande costano il 27% in più",
-        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/20/dallattacco-allucraina-i-cibi-e-le-bevande-costano-il-27-in-piu_b3f03de0-9bdf-4944-be56-b2702921b045.html",
-        "source": "ANSA Economia",
-        "pubDate": "2026-12-20T15:47:09.000Z",
-        "excerpt": "Crc, +1.550 euro all'anno in più per il carrello della spesa",
-        "image": null
-      },
-      {
         "title": "Mattarella a sorpresa alla messa del Papa",
         "link": "https://www.ilsole24ore.com/art/mattarella-sorpresa-messa-papa-AJVlKSsC",
         "source": "Il Sole 24 Ore",
@@ -123,36 +163,12 @@
         "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/21/Immagini/Ritagli/Imagoeconomica_335066-U53767103074gtC-1440x752@IlSole24Ore-Web.jpg"
       },
       {
-        "title": "Valentina Arzilli, una porta sempre aperta e tartufi al cioccolato gluten free",
-        "link": "https://www.repubblica.it/economia/2026/12/20/news/valentina_arzilli_una_porta_sempre_aperta_e_tartufi_al_cioccolato_gluten_free-425812859/?rss",
-        "source": "Repubblica Economia",
-        "pubDate": "2026-12-20T14:36:15.000Z",
-        "excerpt": "Quella di la perla Torino è una storia di business che unisce la famiglia, la città piemontese e la nocciola “la gentile delle Langhe igp”",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/153600314-37a931b8-ed96-452b-b181-998a2fa33b6c.jpg"
-      },
-      {
         "title": "Wall Street è troppo ottimista per il 2027?",
         "link": "https://it.investing.com/news/stock-market-news/wall-street-e-troppo-ottimista-per-il-2027-3695094",
         "source": "Investing.com Italia",
         "pubDate": "2026-12-20T14:01:42.000Z",
         "excerpt": "",
         "image": "https://content-media.investing.com/news/LYNXMPEM5L0YH_1200_L.jpg"
-      },
-      {
-        "title": "La settimana finanziaria si fa cortissima tra festività e mercati chiusi",
-        "link": "https://www.repubblica.it/economia/2026/12/20/news/la_settimana_finanziaria_si_fa_cortissima_tra_festivita_e_mercati_chiusi-425812752/?rss",
-        "source": "Repubblica Economia",
-        "pubDate": "2026-12-20T13:37:54.000Z",
-        "excerpt": "Dopo i giorni di fuoco della Manovra l’economia si prende qualche giorno di pausa in Italia. Ma anche nel resto del mondo molti mercati chiusi per Natale",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/143742998-c22dc154-690f-47de-818a-38c160f87dfa.jpg"
-      },
-      {
-        "title": "Più tasse sulle eredità per abbassare l’Irpef",
-        "link": "https://www.repubblica.it/economia/2026/12/20/news/piu_tasse_sulle_eredita_per_abbassare_l_irpef-425806878/?rss",
-        "source": "Repubblica Economia",
-        "pubDate": "2026-12-20T12:00:00.000Z",
-        "excerpt": "Semplificando, se il valore dei beni posseduti cresce del 4% l’anno per sessant’anni, un’imposta di successione del 20% sul totale accumulato a lla morte equivale, come gettito complessivo, a una patrimoniale annua pari ",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/18/123358361-a93a9ebd-4e5b-4004-b59e-272eaac65ab3.jpg"
       },
       {
         "title": "Lollobrigida, su Farm Bill spiegheremo la verità anche ai consumatori Usa",
@@ -235,22 +251,6 @@
         "image": "https://content-media.investing.com/news/LYNXNPEB8E00W_M.jpg"
       },
       {
-        "title": "La tempesta perfetta della Tecnologia non è finita: perché Yorkville punta sull’AI",
-        "link": "https://it.investing.com/news/stock-market-news/la-tempesta-perfetta-della-tecnologia-non-e-finita-perche-yorkville-punta-sullai-3695008",
-        "source": "Investing.com Italia",
-        "pubDate": "2026-12-19T23:55:00.000Z",
-        "excerpt": "",
-        "image": "https://content-media.investing.com/news/LYNXNPEB670Y6_M.jpg"
-      },
-      {
-        "title": "Perché il 2027 è ciò che conta davvero per il titolo Airbus",
-        "link": "https://it.investing.com/news/stock-market-news/perche-il-2027-e-cio-che-conta-davvero-per-il-titolo-airbus-3695000",
-        "source": "Investing.com Italia",
-        "pubDate": "2026-12-19T22:40:32.000Z",
-        "excerpt": "",
-        "image": "https://content-media.investing.com/news/LYNXMPEE5L28N_M.jpg"
-      },
-      {
         "title": "Attacco hacker  allo studio legale Chiomenti: «Incidente limitato e circoscritto»",
         "link": "https://www.ilsole24ore.com/art/attacco-hacker-gruppo-2027-dataleaks-studio-legale-chiomenti-AJAtGorC",
         "source": "Il Sole 24 Ore",
@@ -325,7 +325,7 @@
         "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/19/Immagini/Ritagli/1536x864_cmsv2_6b923cbd-051e-5233-a0dd-a6286a60b688-9540470-U82744261587aZq-1440x752@IlSole24Ore-Web.jpg"
       },
       {
-        "title": "V2X nomina Ernst & Young come nuovo revisore, in sostituzione di RSM US",
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
         "link": "https://www.investing.com/news/sec-filings/v2x-appoints-ernst--young-as-new-auditor-replacing-rsm-us-93CH-5095955",
         "source": "Investing.com Eurozona",
         "pubDate": "2026-12-19T00:10:44.000Z",
@@ -333,7 +333,7 @@
         "image": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg"
       },
       {
-        "title": "Wintrust Financial proroga l'accordo sui crediti fino al 2027",
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
         "link": "https://www.investing.com/news/sec-filings/wintrust-financial-extends-receivables-agreement-through-2027-93CH-5095954",
         "source": "Investing.com Eurozona",
         "pubDate": "2026-12-19T00:06:07.000Z",
@@ -341,7 +341,7 @@
         "image": "https://content-media.investing.com/news/moved_LYNXMPEM4416N_1200_L.jpg"
       },
       {
-        "title": "Avinash Amin, amministratore di Neuronetics, si dimette dal consiglio di amministrazione con effetto immediato",
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
         "link": "https://www.investing.com/news/sec-filings/neuronetics-director-avinash-amin-resigns-from-board-with-immediate-effect-93CH-5095952",
         "source": "Investing.com Eurozona",
         "pubDate": "2026-12-19T00:02:35.000Z",
@@ -349,7 +349,7 @@
         "image": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0V4_1200_L.jpg"
       },
       {
-        "title": "Peter D. Crist, amministratore di Wintrust Financial, si dimetterà dal consiglio di amministrazione alla fine dell'anno",
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
         "link": "https://www.investing.com/news/sec-filings/wintrust-financial-director-peter-d-crist-to-resign-from-board-at-end-of-year-93CH-5095941",
         "source": "Investing.com Eurozona",
         "pubDate": "2026-12-18T23:58:48.000Z",
@@ -357,7 +357,7 @@
         "image": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg"
       },
       {
-        "title": "AppLovin completa il trasferimento della sede legale dal Delaware al Nevada",
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
         "link": "https://www.investing.com/news/sec-filings/applovin-completes-reincorporation-from-delaware-to-nevada-93CH-5095939",
         "source": "Investing.com Eurozona",
         "pubDate": "2026-12-18T23:55:01.000Z",
@@ -365,7 +365,7 @@
         "image": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg"
       },
       {
-        "title": "C.H. Robinson Worldwide concede premi azionari speciali ai dirigenti in relazione all'acquisizione di RXO",
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
         "link": "https://www.investing.com/news/sec-filings/ch-robinson-worldwide-grants-special-equity-awards-to-executives-in-connection-with-rxo-acquisition-93CH-5095937",
         "source": "Investing.com Eurozona",
         "pubDate": "2026-12-18T23:50:48.000Z",
@@ -373,7 +373,7 @@
         "image": "https://content-media.investing.com/news/moved_LYNXMPEM4416N_1200_L.jpg"
       },
       {
-        "title": "Silence Therapeutics annuncia la risoluzione dell'accordo di collaborazione con AstraZeneca",
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
         "link": "https://www.investing.com/news/sec-filings/silence-therapeutics-announces-termination-of-collaboration-agreement-with-astrazeneca-93CH-5095930",
         "source": "Investing.com Eurozona",
         "pubDate": "2026-12-18T23:47:28.000Z",
@@ -381,7 +381,7 @@
         "image": "https://content-media.investing.com/news/LYNXMPED98104_M.jpg"
       },
       {
-        "title": "Il consiglio di amministrazione di Doordash decide che Keith Yandell non è più direttore generale",
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
         "link": "https://www.investing.com/news/sec-filings/doordash-board-determines-keith-yandell-is-no-longer-executive-officer-93CH-5095921",
         "source": "Investing.com Eurozona",
         "pubDate": "2026-12-18T23:44:07.000Z",
@@ -391,6 +391,46 @@
     ],
     "usa": [],
     "mondo": [
+      {
+        "title": "Messico, i partiti di opposizione Pan e Pri si alleano per la Camera 2027",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/21/messico-i-partiti-di-opposizione-pan-e-pri-si-alleano-per-la-camera-2027_6609e83f-deee-425c-b6aa-4cc2a2dadc94.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-21T01:01:48.000Z",
+        "excerpt": "Accordo tra centrodestra e centro in 163 collegi, sfida al partito di governo Morena",
+        "image": null
+      },
+      {
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-21T00:58:26.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/Gold_800x533_L_1762261755.jpg"
+      },
+      {
+        "title": "Meloni corre ai ripari, l’incontro con i libici e il viaggio di Crosetto",
+        "link": "https://www.repubblica.it/esteri/2026/12/21/news/caso_libia_meloni_corre_ai_ripari_viaggio_di_crosetto_tripolitania-425813559/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-21T00:00:00.000Z",
+        "excerpt": "Oggi a Roma Abd Alsalam Al Zoubi, vice alla Difesa di Dbeibah. A gennaio il ministro della Difesa volerà in Tripolitania",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/200336561-6b7ed9c3-9673-495c-a488-1cf9482a28c4.jpg"
+      },
+      {
+        "title": "Migliaia in partenza dalla Libia, la vendetta di Tripoli per l'appoggio di Roma a Haftar",
+        "link": "https://www.repubblica.it/esteri/2026/12/20/news/migranti_sbarchi_vendetta_tripoli_appoggio_haftar-425813826/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-21T00:00:00.000Z",
+        "excerpt": "Il picco di arrivi si è avuto dopo la visita in Italia. È un segnale che il premier Dbeibah sta mandando al nostro governo",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/214653863-3895f1fd-035b-45bf-a5ca-7abb97dfb2f2.jpg"
+      },
+      {
+        "title": "Guerra ibrida, l’allarme dei servizi: la mano russa da Colleferro a Baric",
+        "link": "https://www.repubblica.it/esteri/2026/12/21/news/guerra_ibrida_allarme_dei_servizi_la_mano_russa_da_colleferro_a_baric-425813966/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-21T00:00:00.000Z",
+        "excerpt": "Germania, Polonia, Serbia e l’Italia: c’è il Gru dietro agli attentati degli ultimi mesi. La mappa ricostruita dalle intelligence",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/222408759-e66426c4-3a5b-4b97-a886-130c3cffbe4d.jpg"
+      },
       {
         "title": "Israele, la piazza di Netanyahu condannata dal governo Eisenkot: “Guidata da una banda di fascisti”",
         "link": "https://www.repubblica.it/esteri/2026/12/20/news/israele_piazza_netanyahu_condannata_da_governo_eisenkot_banda_di_fascisti-425813925/?rss",
@@ -438,14 +478,6 @@
         "pubDate": "2026-12-20T19:49:03.000Z",
         "excerpt": "Le fiamme hanno avvolto due auto in una strada che costeggia un complesso industriale e tecnologico",
         "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/204851390-c71cb79d-1819-422b-9210-5873a9ee890e.jpg"
-      },
-      {
-        "title": "L’Ucraina attacca ancora: colpito il ponte di Kerch. La Crimea isolata e al buio",
-        "link": "https://www.repubblica.it/esteri/2026/12/20/news/ucraina_attacca_ancora_colpito_ponte_kerch_crimea_isolata_e_al_buio-425813667/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2026-12-20T19:27:05.000Z",
-        "excerpt": "Operazione “Artigli del Grifone”: il nuovo raid blocca i tir e i treni. In crisi i rifornimenti russi destinati al fronte sud dell’invasione",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/202648963-4698ff2a-6185-4d5e-a066-bb232498d9f7.jpg"
       },
       {
         "title": "Dopo quella di Harry e Meghan, arriva la cartolina di auguri di Kate e William&nbsp;",
@@ -496,31 +528,7 @@
         "image": null
       },
       {
-        "title": "La tredicenne senza velo che entra in un campo da calcio per abbracciare il suo idolo",
-        "link": "https://www.repubblica.it/esteri/2026/12/20/news/tredicenne_senza_velo_campo_calcio-425812876/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2026-12-20T14:41:54.000Z",
-        "excerpt": "Arefeh Azimi scende dagli spalti riservati alle donne dello stadio ed entra sul terreno di gioco mentre le donne della sicurezza cercano di portarla via",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/154130485-7be7545f-ff2e-45f4-b620-4c8c4fcefbcc.jpg"
-      },
-      {
-        "title": "Record nel giacimento della Petrobras, superati gli 1,3 milioni di barili",
-        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/20/record-nel-giacimento-della-petrobras-superati-gli-13-milioni-di-barili_c357fc4e-642b-4fd3-a224-9e48464ef198.html",
-        "source": "ANSA Mondo",
-        "pubDate": "2026-12-20T14:22:30.000Z",
-        "excerpt": "Nuovo primato per la riserva di Buzios, nella Bacia de Santos",
-        "image": null
-      },
-      {
-        "title": "Pizzaballa a Gaza per la messa di Natale: “Spero in un futuro diverso”",
-        "link": "https://www.repubblica.it/esteri/2026/12/20/news/pizzaballa_gaza_messa_natale-425812704/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2026-12-20T13:33:08.000Z",
-        "excerpt": "Al terzo giorno di visita nella Striscia il patriarca di Gerusalemme ha celebrato la funzione nella parrocchia Sacra Famiglia",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/135955402-5dfdc5a2-dcc3-4478-975b-a3eb9ae64e33.jpg"
-      },
-      {
-        "title": "La Cina registra la prima spedizione di gallio negli Stati Uniti dal 2023",
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
         "link": "https://www.investing.com/news/commodities-news/china-records-first-shipment-of-gallium-to-the-us-since-2023-5096944",
         "source": "Investing.com Commodities",
         "pubDate": "2026-12-20T09:30:20.000Z",
@@ -528,7 +536,7 @@
         "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ054_L.jpg"
       },
       {
-        "title": "L'Ucraina afferma di aver colpito una raffineria di petrolio nel sud della Russia, mentre tre persone sono rimaste ferite negli attacchi dei droni",
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
         "link": "https://www.investing.com/news/commodities-news/three-injured-fire-breaks-out-at-enterprise-in-drone-attacks-on-southern-russia-authorities-say-5096341",
         "source": "Investing.com Commodities",
         "pubDate": "2026-12-19T14:12:22.000Z",
@@ -536,7 +544,7 @@
         "image": "https://content-media.investing.com/news/LYNXMPEM0L1FN_1200_L.jpg"
       },
       {
-        "title": "La Russia accusa l'Ucraina di aver provocato l'escalation nel Mar Nero",
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
         "link": "https://www.investing.com/news/commodities-news/russia-accuses-ukraine-of-black-sea-escalation-5095983",
         "source": "Investing.com Commodities",
         "pubDate": "2026-12-19T00:36:36.000Z",
@@ -544,7 +552,7 @@
         "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBI00V_L.jpg"
       },
       {
-        "title": "Il Senato degli Stati Uniti approva la legge sull'agricoltura, inviando una normativa bipartisan alla scrivania di Trump",
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
         "link": "https://www.investing.com/news/commodities-news/us-senate-passes-farm-bill-sending-bipartisan-legislation-to-trumps-desk-5095340",
         "source": "Investing.com Commodities",
         "pubDate": "2026-12-18T23:54:19.000Z",
@@ -552,7 +560,7 @@
         "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBH1KK_L.jpg"
       },
       {
-        "title": "L'amministrazione Trump mantiene il divieto di concessione in locazione di pozzi petroliferi e di gas vicino al Chaco Canyon del New Mexico",
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
         "link": "https://www.investing.com/news/commodities-news/trump-administration-maintains-oil-gas-leasing-ban-near-new-mexicos-chaco-canyon-5095842",
         "source": "Investing.com Commodities",
         "pubDate": "2026-12-18T22:42:41.000Z",
@@ -560,7 +568,7 @@
         "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBH23M_L.jpg"
       },
       {
-        "title": "Il Brent registra il miglior rialzo settimanale da settembre dopo una serie di attacchi alle petroliere",
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
         "link": "https://www.investing.com/news/commodities-news/oil-steady-after-twoday-rally-as-iran-tanker-attacks-threaten-supply-5094053",
         "source": "Investing.com Commodities",
         "pubDate": "2026-12-18T22:17:50.000Z",
@@ -568,29 +576,69 @@
         "image": "https://content-media.investing.com/news/LYNXNPEC190AN_M.jpg"
       },
       {
-        "title": "L'industria statunitense dei biocarburanti ottiene una grande vittoria con l'approvazione da parte del Senato della legge sull'agricoltura che prevede l'uso dell'E15 tutto l'anno",
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
         "link": "https://www.investing.com/news/commodities-news/us-biofuels-industry-scores-major-win-as-senate-passes-farm-bill-with-yearround-e15-5095414",
         "source": "Investing.com Commodities",
         "pubDate": "2026-12-18T21:24:19.000Z",
         "excerpt": "",
         "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBH1OF_L.jpg"
-      },
-      {
-        "title": "L'oro scende di circa il 2% nell'arco della settimana, mentre il dollaro aumenta grazie alle scommesse rafforzate sull'aumento dei tassi della Fed",
-        "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025",
-        "source": "Investing.com Commodities",
-        "pubDate": "2026-12-18T20:55:00.000Z",
-        "excerpt": "",
-        "image": "https://content-media.investing.com/news/LYNXMPED4U0TY-ORUBS_M.jpg"
       }
     ]
   },
   "attualita": [
     {
+      "title": "Migliaia in partenza dalla Libia, la vendetta di Tripoli per l'appoggio di Roma a Haftar",
+      "link": "https://www.repubblica.it/esteri/2026/12/20/news/migranti_sbarchi_vendetta_tripoli_appoggio_haftar-425813826/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-21T00:00:00.000Z",
+      "excerpt": "Il picco di arrivi si è avuto dopo la visita in Italia. È un segnale che il premier Dbeibah sta mandando al nostro governo",
+      "image": null
+    },
+    {
+      "title": "Meloni corre ai ripari, l’incontro con i libici e il viaggio di Crosetto",
+      "link": "https://www.repubblica.it/esteri/2026/12/21/news/caso_libia_meloni_corre_ai_ripari_viaggio_di_crosetto_tripolitania-425813559/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-21T00:00:00.000Z",
+      "excerpt": "Oggi a Roma Abd Alsalam Al Zoubi, vice alla Difesa di Dbeibah. A gennaio il ministro della Difesa volerà in Tripolitania",
+      "image": null
+    },
+    {
+      "title": "Pope: “Prima delle frontiere vengono i diritti umani. La remigrazione non esiste”",
+      "link": "https://www.repubblica.it/cronaca/2026/12/21/news/amy_pope_direttrice_oim_intervista_lampedusa_diritti_umani-425813786/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-21T00:00:00.000Z",
+      "excerpt": "Intervista alla direttrice generale dell’Organizzazione internazionale delle migrazioni oggi in Italia. “ Nel 2027, 234 milioni di persone avranno bisogno di assistenza umanitaria. Il nostro piano da 5 miliardi”.",
+      "image": null
+    },
+    {
+      "title": "Lazio e Inter, fuga di Natale. Il Milan spera nel mercato",
+      "link": "https://www.repubblica.it/sport/calcio/serie-a/2026/12/21/news/lazio_inter_fuga_natale_milan_mercato-425813858/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-21T00:00:00.000Z",
+      "excerpt": "La classifica si è sgranata: Roma e Como, tagliate fuori, pagano gli impegni europei. Rossoneri ancora in corsa e pronti a investire per lo scudetto",
+      "image": null
+    },
+    {
+      "title": "Christian Vieri: “I ragazzi di Chivu fortissimi e presuntuosi. Gattuso vince con le idee”",
+      "link": "https://www.repubblica.it/sport/calcio/serie-a/inter/2026/12/21/news/christian_vieri_intervista_supercoppa_inter_lazio-425813766/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-21T00:00:00.000Z",
+      "excerpt": "L’ex centravanti azzurro protagonista con Inter e Lazio, che domani si sfideranno in Supercoppa: “Sarà uno spartiacque”",
+      "image": null
+    },
+    {
+      "title": "De Laurentiis conferma Allegri in tv dall’aereo per Los Angeles. Prima un tweet contro Marin e Lang",
+      "link": "https://www.repubblica.it/sport/calcio/serie-a/napoli/2026/12/20/news/de_laurentiis_conferma_allegri_telefonata_tv_los_angeles-425814032/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-20T22:20:42.000Z",
+      "excerpt": "Il presidente del Napoli chiama Diletta Leotta in diretta su Dazn. Allegri, da Bergamo, dopo il 2-2 con l’Atalanta, commenta: “Non avevo dubbi, comunque mi fa piacere”",
+      "image": null
+    },
+    {
       "title": "La manovra in Aula per la fiducia, rush finale con pasticcio",
       "link": "https://www.ansa.it/sito/notizie/politica/2026/12/20/manovra-183-milioni-in-3-anni-a-disposizione-dei-parlamentari-anche-per-micro_c83b9b90-4d46-4904-8399-15730866616c.html",
       "source": "ANSA",
-      "pubDate": "2026-12-20T21:26:24.000Z",
+      "pubDate": "2026-12-20T22:08:35.000Z",
       "excerpt": "Ritornano in Commissione 7 correzioni, ira delle opposizioni. FdI: 'Il condono in Campania si farà'",
       "image": null
     },
@@ -608,54 +656,6 @@
       "source": "Repubblica",
       "pubDate": "2026-12-20T20:20:41.000Z",
       "excerpt": "Il 28enne D.D. verrà scarcerato da Varsavia. La procura di Roma ha aperto un’inchiesta sulle sue attività e su come è entrato nella rete dei proxy russi",
-      "image": null
-    },
-    {
-      "title": "Manovra, il governo pasticcia su 7 norme: “Vanno corrette”. Le opposizioni: “È uno schifo”",
-      "link": "https://www.repubblica.it/economia/2026/12/20/news/manovra_il_governo_pasticcia_su_7_norme_le_opposizioni_e_uno_schifo-425813775/",
-      "source": "Repubblica",
-      "pubDate": "2026-12-20T20:08:27.000Z",
-      "excerpt": "Su alcuni articoli mancavano le coperture, altri erano riformulati male: dal commissario straordinario per l’emergenza Xylella alle autonomie di Trento e Bolzano. Dopo la correzione, l’esecutivo pone la fiducia",
-      "image": null
-    },
-    {
-      "title": "Netanyahu mette a ferro e fuoco Israele e i suoi ultras lanciano la caccia all’arabo",
-      "link": "https://www.repubblica.it/esteri/2026/12/20/news/israele_proteste_violente_netanyahu_e_suoi_ultras_lanciano_caccia_all_arabo-425813771/",
-      "source": "Repubblica",
-      "pubDate": "2026-12-20T20:05:46.000Z",
-      "excerpt": "La piazza dell’ex premier spaventa lo Stato ebraico: si teme il ritorno della violenza politica. Come nel 1995, quando fu ucciso Rabin",
-      "image": null
-    },
-    {
-      "title": "Esplosione a Teheran, due morti: “Omicidio mirato di uno scienziato”. Sospetta regia israeliana",
-      "link": "https://www.repubblica.it/esteri/2026/12/20/news/esplosione_a_teheran_due_morti_omicidio_mirato_scienziato_sospetta_regia_israele-425813742/",
-      "source": "Repubblica",
-      "pubDate": "2026-12-20T19:46:56.000Z",
-      "excerpt": "Le fiamme hanno avvolto due auto in una strada che costeggia un complesso industriale e tecnologico",
-      "image": null
-    },
-    {
-      "title": "Il falco putiniano: “Nessuna concessione, sì all’atomica per sconfiggere l’Europa”",
-      "link": "https://www.repubblica.it/esteri/2026/12/20/news/intervista_rogozin_falco_putin_non_vogliamo_negoziare_pronti_a_usare_atomica_per_prendere_donbass-425813719/",
-      "source": "Repubblica",
-      "pubDate": "2026-12-20T19:39:01.000Z",
-      "excerpt": "L’ex ambasciatore presso la Nato Rogozin: “In uno scontro nucleare voi perderete, la Russia invece è grande e sopravvivrà”",
-      "image": null
-    },
-    {
-      "title": "L’Ucraina attacca ancora: colpito il ponte di Kerch. La Crimea isolata e al buio",
-      "link": "https://www.repubblica.it/esteri/2026/12/20/news/ucraina_attacca_ancora_colpito_ponte_kerch_crimea_isolata_e_al_buio-425813667/",
-      "source": "Repubblica",
-      "pubDate": "2026-12-20T19:27:05.000Z",
-      "excerpt": "Operazione “Artigli del Grifone”: il nuovo raid blocca i tir e i treni. In crisi i rifornimenti russi destinati al fronte sud dell’invasione",
-      "image": null
-    },
-    {
-      "title": "Azzolin inforca, viene smascherato dai social e ammette: “Toglietemi il 2° posto nello slalom”",
-      "link": "https://www.repubblica.it/sport/sci/2026/12/20/news/azzolin_inforca_scoperto_social_ammette_toglietemi_secondo_posto_slalom-425813586/",
-      "source": "Repubblica",
-      "pubDate": "2026-12-20T19:10:16.000Z",
-      "excerpt": "La settimana dello sci era stata dominata dal caso del francese, sul podio per la prima volta a Val d’Isere, ma col trucco: “Non auguro a nessuno di vivere dei giorni così”",
       "image": null
     },
     {
@@ -717,11 +717,43 @@
   ],
   "sport": [
     {
-      "title": "Serie A: Atalanta-Napoli termina 2-2 CRONACA e FOTO",
-      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-atalanta-napoli-termina-2-2-cronaca-e-foto_1160cd80-ce72-40e5-bcdd-6fa9430b726a.html",
+      "title": "Orsato difende gli arbitri e spiega 'non fischiamo i contatti, ma i falli'",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/orsato-difende-gli-arbitri-e-spiega-non-fischiamo-i-contatti-ma-i-falli_ca1c8b88-7b70-4f65-8a57-8707d78a70da.html",
       "source": "ANSA Sport",
-      "pubDate": "2026-12-20T21:43:33.000Z",
-      "excerpt": "A Bergamo il match valido per la 16esima giornata di campionato",
+      "pubDate": "2026-12-20T22:55:43.000Z",
+      "excerpt": "Il designatore a Sky dopo le accuse di Maignan su una condotta che causa infortuni",
+      "image": null
+    },
+    {
+      "title": "C'è solo l'Inter in scia della super Lazio. Il Napoli non vince più, ma Allegri resta",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/ce-solo-linter-in-scia-della-super-lazio.-il-napoli-non-vince-piu_6be76246-f7f5-4cee-93b3-0e23c74da9e2.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-20T22:53:19.000Z",
+      "excerpt": "Con Zaniolo leader riscossa dell'Udinese. Il Monza è in risalita. Per la Roma dicembre di crisi",
+      "image": null
+    },
+    {
+      "title": "Calcio: Sarri, 'più compatti e ordinati, ma difensivamente ancora fragili'",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/calcio-sarri-piu-compatti-e-ordinati-ma-difensivamente-ancora-fragili_c643557e-6689-4c08-81fa-dfa8ded2d7a7.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-20T22:47:40.000Z",
+      "excerpt": "\"Gli episodi ci penalizzano, ma non è sfortuna. Dovevamo attaccare più gli spazi\"",
+      "image": null
+    },
+    {
+      "title": "Il Napoli ci prova ma l'Atalanta rimonta, a Bergamo finisce 2-2",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/il-napoli-ci-prova-ma-latalanta-rimonta-a-bergamo-finisce-2-2_1160cd80-ce72-40e5-bcdd-6fa9430b726a.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-20T22:19:01.000Z",
+      "excerpt": "De Laurentiis: 'Allegri resta, ma quando si gioca in A certi errori non ammessi'",
+      "image": null
+    },
+    {
+      "title": "De Laurentiis 'Allegri resta, ma quando si gioca in A certi errori non ammessi'",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/de-laurentiis-allegri-resta-ma-quando-si-gioca-in-a-certi-errori-non-ammessi_eec2e846-1a16-4535-baed-0e55d24bde39.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-20T22:17:04.000Z",
+      "excerpt": "Il presidente del Napoli interviene in diretta su Dazn confermando la fiducia al tecnico",
       "image": null
     },
     {
@@ -746,38 +778,6 @@
       "source": "ANSA Sport",
       "pubDate": "2026-12-20T20:33:57.000Z",
       "excerpt": "Il tecnico: \"Siamo sembrati spenti. Mercato? sicuramente prenderemo un attaccante\"",
-      "image": null
-    },
-    {
-      "title": "Pallavolo: Perugia inarrestabile, quarto titolo mondiale",
-      "link": "https://www.ansa.it/sito/notizie/sport/pallavolo/2026/12/20/pallavolo-perugia-inarrestabile-quarto-titolo-mondiale_6762bcc5-0328-4bdd-b3dd-19adb5f30ca5.html",
-      "source": "ANSA Sport",
-      "pubDate": "2026-12-20T19:48:33.000Z",
-      "excerpt": "Battuti 3-0 i polacchi di Zawiercie, 39esima vittoria consecutiva per gli umbri",
-      "image": null
-    },
-    {
-      "title": "Presidente Sir, il sogno è che Perugia regna e l'Umbria regna",
-      "link": "https://www.ansa.it/sito/notizie/sport/pallavolo/2026/12/20/presidente-sir-il-sogno-e-che-perugia-regna-e-lumbria-regna_b794a324-1217-4264-a57e-9091d9196e6d.html",
-      "source": "ANSA Sport",
-      "pubDate": "2026-12-20T19:44:38.000Z",
-      "excerpt": "'Bravi, bravi, bravi' dice dopo la vittoria nel mondiale per club",
-      "image": null
-    },
-    {
-      "title": "Per la Perugia della pallavolo 21/o titolo e record di 39 partite vinte di fila",
-      "link": "https://www.ansa.it/sito/notizie/sport/pallavolo/2026/12/20/per-la-perugia-della-pallavolo-21o-titolo-e-record-di-39-partite-vinte-di-fila_10caa00c-afe1-4bd3-b457-6410681e81bd.html",
-      "source": "ANSA Sport",
-      "pubDate": "2026-12-20T19:29:00.000Z",
-      "excerpt": "Quest'anno la Sir ha già vinto la Supercoppa italiana",
-      "image": null
-    },
-    {
-      "title": "Calcio donne: Juve avanza in Coppa Italia, ai quarti c'è il Milan",
-      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/calcio-donne-juve-avanza-in-coppa-italia-ai-quarti-ce-il-milan_52c7f0ae-a38c-4856-a671-e5dd891a18fd.html",
-      "source": "ANSA Sport",
-      "pubDate": "2026-12-20T19:26:57.000Z",
-      "excerpt": "Le bianconere di Guerrero vincono in rimonta a Frosinone: finisce 2-4",
       "image": null
     }
   ]

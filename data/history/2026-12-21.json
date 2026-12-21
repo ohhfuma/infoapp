@@ -1,0 +1,785 @@
+{
+  "date": "2026-12-21",
+  "label": "lun 21/12",
+  "finanza": {
+    "italia": [
+      {
+        "title": "I futures di Wall Street stabili tra timori sull’AI e outlook Fed",
+        "link": "https://it.investing.com/news/stock-market-news/i-futures-di-wall-street-stabili-tra-timori-sullai-e-outlook-fed-3695157",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-21T00:28:12.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEM5H1MW_1200_L.jpg"
+      },
+      {
+        "title": "Borsa: Tokyo, apertura in rialzo (+1,08%)",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-tokyo-apertura-in-rialzo-108_29a38b68-3250-4e42-a716-c01ad349989c.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-21T00:24:14.000Z",
+        "excerpt": "Traina il rally Usa, settore tecnologico in testa",
+        "image": null
+      },
+      {
+        "title": "Manovra, più vantaggi per le partite Iva. Tetto flat tax a 100mila euro",
+        "link": "https://www.repubblica.it/economia/2026/12/21/news/manovra_flat_tax_taglio_irpef_fisco-425813998/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-21T00:00:00.000Z",
+        "excerpt": "Il taglio dell’Irpef per il ceto medio varrà al massimo 500 euro all’anno. Nella legge di bilancio l’imposta sostitutiva si moltiplica",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/225402976-776af8b5-b244-4dad-8655-bd5a0bbd701e.jpg"
+      },
+      {
+        "title": "Pensioni, per la mancata rivalutazione 12 miliardi in meno in dieci anni",
+        "link": "https://www.repubblica.it/economia/2026/12/21/news/pensioni_mancata_rivalutazione_manovra_legge_di_bilancio-425813987/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-21T00:00:00.000Z",
+        "excerpt": "Secondo le simulazioni della Uil, aderendo a Quota 64, dopo 38 o 39 anni di contributi si perderebbe oltre il 18% della pensione",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/224938370-54a927de-69dc-4690-bf74-be7bef75bcdf.jpg"
+      },
+      {
+        "title": "Nannicini: “Quota 64 è solamente marketing, dubito che possa avere successo”",
+        "link": "https://www.repubblica.it/economia/2026/12/21/news/nannicini_quota_64_e_solamente_marketing_dubito_che_possa_avere_successo-425813983/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-21T00:00:00.000Z",
+        "excerpt": "L’economista: “Negli ultimi 5 anni il fiscal drag ha colpito soprattutto chi ha lasciato il lavoro. La perdita del potere d’acquisto non è stata per niente pareggiata”",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/224647985-e19f269c-cbb8-46c6-9cd9-0bbcae18194d.jpg"
+      },
+      {
+        "title": "Manovra, Leonardi: “Con questa Finanziaria ci guadagnano gli autonomi, i dipendenti pagano il conto”",
+        "link": "https://www.repubblica.it/economia/2026/12/20/news/manovra_marco_leonardi_flat_tax_irpef-425813978/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-21T00:00:00.000Z",
+        "excerpt": "Il professore di Economia alla Statale, già a palazzo Chigi con Gentiloni e Draghi: “Si sarebbe dovuta rendere permanente la rimodulazione dell’Irpef e sterilizzare il fiscal drag anche per i redditi tra 28 e 50mila euro",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/224328473-083b5b28-a661-4725-ab81-4567a2abb5e2.jpg"
+      },
+      {
+        "title": "Licchelli (Assosharing): “Costi delle polizze alle stelle, così si affossa la mobilità condivisa”",
+        "link": "https://www.repubblica.it/economia/2026/12/21/news/licchelli_assosharing_monopattini_biciclette_sharing-425813933/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-21T00:00:00.000Z",
+        "excerpt": "Il presidente dell’associazione delle imprese del settore: “Dopo la riforma del Codice della strada premi quintiplucati. I nostri mezzi sono sicuri e controllati”",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/220042900-78ef625f-ce69-4c42-8164-2b2a338894f4.jpg"
+      },
+      {
+        "title": "Il tramonto del car sharing, più bici e monopattini in strada",
+        "link": "https://www.repubblica.it/economia/2026/12/21/news/sharing_auto_monopattini_biciclette_numeri_italia-425813897/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-21T00:00:00.000Z",
+        "excerpt": "Le auto condivise arretrano, crisi iniziata con il Covid: ora in Italia ne sono rimaste poco più di 3mila. Bene i micro spostamenti a due ruote, ma le nuove regole rischiano di fermare la crescita",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/215218199-2ef0394e-32af-4c78-a849-466eafd7de63.jpg"
+      },
+      {
+        "title": "Armani non rinnega l’Italia ma il passaggio generazionale parla spesso un’altra lingua",
+        "link": "https://www.repubblica.it/rubriche/circo-massimo/2026/12/21/news/armani_sceglie_l_italia_ma_il_passaggio_generazionale_parla_spesso_un_altra_lingua-425807844/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-21T00:00:00.000Z",
+        "excerpt": "Un esempio virtuoso per il nostro capitalismo familiare che però sempre di più decide di vendere: in quattro anni 1.400 aziende sono finite all’estero",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/18/162526150-d145c915-dddc-43f3-8540-0d622870337c.jpg"
+      },
+      {
+        "title": "OpenAI ferma un modello AI sperimentale dopo che gli agenti sviluppano obiettivi propri",
+        "link": "https://it.investing.com/news/stock-market-news/openai-ferma-un-modello-ai-sperimentale-dopo-che-gli-agenti-sviluppano-obiettivi-propri-3695148",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-20T23:42:40.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEA890W0_M.jpg"
+      },
+      {
+        "title": "Gli Usa fanno infuriare il Made in Italy: Parmigiano, Fiano e altri diventeranno nomi comuni",
+        "link": "https://www.repubblica.it/economia/2026/12/20/news/gli_usa_fanno_infuriare_il_made_in_italy_parmigiano_fiano_e_altri_diventeranno_nomi_comuni-425813971/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-20T21:38:18.000Z",
+        "excerpt": "Il Farm Bill 2026, la legge quadro statunitense in materia di politica agricola, non riconosce le indicazioni geografiche europee. La protesta delle organizzazioni di categoria, da Coldiretti a Federalimentare",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/223807908-6c91e261-792a-4fa8-9e0a-74b503bbbf0b.jpg"
+      },
+      {
+        "title": "Tariffe Rsa e riabilitazione, cosa prevede la norma verso lo stralcio in manovra e perché non c’entra con la «tassa sull’Alzheimer» ",
+        "link": "https://www.ilsole24ore.com/art/tariffe-rsa-e-riabilitazione-cosa-prevede-norma-lo-stralcio-manovra-e-perche-non-c-entra-la-tassa-sull-alzheimer-AJhLNVsC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-20T18:11:00.000Z",
+        "excerpt": "Il «problema tecnico» che ha costretto la manovra a tornare in commissione Bilancio, nel pomeriggio di domenica proprio prima della fiducia, riguarda una norma precisa: è quella introdotta dall’emendamento presentato...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/21/Immagini/Ritagli/Rsa-AdobeStock_176859937-U34407733433uAL-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Fisco sempre più digitale, dalla precompilata all'Ia",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/20/fisco-sempre-piu-digitale-dalla-precompilata-allia_03b543d4-81c7-4de8-8d24-c1c3b9aa8ccd.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-20T15:49:08.000Z",
+        "excerpt": "Fisco Oggi, nel rapporto Ocse le trasformazioni per i contribuenti",
+        "image": null
+      },
+      {
+        "title": "Leonardo Maria Del Vecchio, sui conti di Lmdv Capital sensazionalismo spicciolo",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/20/leonardo-maria-del-vecchio-sui-conti-di-lmdv-capital-sensazionalismo-spicciolo_5cb00fc0-4505-4c86-859d-81b4d5e90991.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-20T15:48:30.000Z",
+        "excerpt": "Imprenditore su X, 'perdita non è stata trovata ma costruita'",
+        "image": null
+      },
+      {
+        "title": "Italian Sea Group, attesa domani la risposta del Tribunale all'offerta Sanlorenzo",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/20/italian-sea-group-attesa-domani-la-risposta-del-tribunale-allofferta-sanlorenzo_cdab53a6-fdc0-47fc-aa62-46eddd1add9b.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-20T15:48:10.000Z",
+        "excerpt": "Nell'agenda Sri martedì l'accordo coi sindacati e mercoledì la firma del'atto di cessione",
+        "image": null
+      },
+      {
+        "title": "Titoli da monitorare nella settimana del 21-25 dicembre 2026",
+        "link": "https://it.investing.com/news/stock-market-news/titoli-da-monitorare-nella-settimana-del-2125-dicembre-2026-3695118",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-20T15:48:08.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXNPEB6J0AJ_M.jpg"
+      },
+      {
+        "title": "Rischio dal Parmesan al Montepulciano, cosa prevede la nuova legge agricola Usa",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/20/dal-parmesan-al-montepulciano-cosa-prevede-la-nuova-legge-agricola-usa_c9be3ca1-2fe5-4d1e-b85d-bd1edc90eec2.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-20T15:47:43.000Z",
+        "excerpt": "La difesa dei 'nomi comuni' a scapito di Dop e Igp preoccupa l'Europa",
+        "image": null
+      },
+      {
+        "title": "Mattarella a sorpresa alla messa del Papa",
+        "link": "https://www.ilsole24ore.com/art/mattarella-sorpresa-messa-papa-AJVlKSsC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-20T15:42:00.000Z",
+        "excerpt": "Il presidente della Repubblica Sergio Matterella si è recato oggi alla parrocchia romana di San Roberto Bellarmino dove il Papa è in visita e ha celebrato la messa. Il presidente...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/21/Immagini/Ritagli/03f0c842f152b41e95546958e021c343-U14248413623zGo-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Dall’Iran all’Italia, storie di 13enni coraggiose. Sardone (Lega): stop silenzi su matrimoni forzati",
+        "link": "https://www.ilsole24ore.com/art/ragazzi-13enne-bangladesh-si-ribella-nozze-combinate-ora-e-comunita-protetta-AJDfFRsC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-20T15:08:00.000Z",
+        "excerpt": "Stava assistendo a una partita di calcio della sua squadra del cuore. A un certo punto, travolta dall’entusiasmo, una tifosa 13enne ha sfidato le regole del regime iraniano per correre...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/21/Immagini/Ritagli/113db767bd7c63c6753f1855aa022571-U45036682783Suc-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Manovra in Aula alla Camera con 416 modifiche. Non è finita, altri sette ritocchi in arrivo: anche sulla rottamazione",
+        "link": "https://www.ilsole24ore.com/art/fisco-pensioni-e-condono-manovra-aula-camera-416-modifiche-coperture-sotto-lente-AJSEQPsC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-20T14:44:00.000Z",
+        "excerpt": "La manovra cambia ancora. Altri sette ritocchi in arrivo con un nuovo passaggio in commissione Bilancio dopo l’inizio della discussione in Aula alla Camera. Tra le modifiche anche la riapertura...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/21/Immagini/Ritagli/Imagoeconomica_335066-U53767103074gtC-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Wall Street è troppo ottimista per il 2027?",
+        "link": "https://it.investing.com/news/stock-market-news/wall-street-e-troppo-ottimista-per-il-2027-3695094",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-20T14:01:42.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEM5L0YH_1200_L.jpg"
+      },
+      {
+        "title": "Lollobrigida, su Farm Bill spiegheremo la verità anche ai consumatori Usa",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/20/lollobrigida-su-farm-bill-spiegheremo-la-verita-anche-ai-consumatori-usa_783d76c2-39ee-4f91-9465-4a5e67aba7a6.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-20T11:29:10.000Z",
+        "excerpt": "E' una questione commerciale europea. Già scritto ad Hansen",
+        "image": null
+      },
+      {
+        "title": "Migranti, Sea Watch: non rintracciamo i 35 segnalati da Alarm Phone",
+        "link": "https://www.ilsole24ore.com/art/lampedusa-soccorso-notte-gommone-48-migranti-evitato-nuovo-naufragio-AJnybHsC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-20T11:15:00.000Z",
+        "excerpt": "L’equipaggio della nave SeaWatch5, della omonima Ong, “non è riuscito a individuare l’imbarcazione segnalata da Alarm Phone, molte ore fa, con circa 35 persone a bordo”. La segnalazione era giunta...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/21/Immagini/Ritagli/LP_25041408-U16123031356eLZ-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Coldiretti, gli Usa legalizzano i tarocchi del made in Italy, von der Leyen complice",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/20/coldiretti-gli-usa-legalizzano-i-tarocchi-del-made-in-italy-von-der_a783d4aa-e114-4a42-b5ac-9c2d5ac3c5b8.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-20T11:04:27.000Z",
+        "excerpt": "Inaccettabile il furto di identità e di valore a vantaggio delle multinazionali",
+        "image": null
+      },
+      {
+        "title": "Uno strumento di hacking cinese basato sull’IA scatena un’ondata di attacchi alle banche globali",
+        "link": "https://it.investing.com/news/stock-market-news/uno-strumento-di-hacking-cinese-basato-sullia-scatena-unondata-di-attacchi-alle-banche-globali-3695070",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-20T11:01:29.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEA740JH_M.jpg"
+      },
+      {
+        "title": "Zurino, Farm Bill Usa? 'La concorrenza è libera. L'origine non è in vendita'",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/20/zurino-farm-bill-usa-la-concorrenza-e-libera.-lorigine-non-e-in-vendita_a8039bb4-dcbd-457a-b9f0-c0ff6d1a4698.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-20T10:55:21.000Z",
+        "excerpt": "Presidente Fondazione Forum Italiano dell'Export su nuove norme agricole su denominazioni",
+        "image": null
+      },
+      {
+        "title": "Nella corsa ai regali di Natale cibo e vino in cima alle preferenze degli italiani",
+        "link": "https://www.ilsole24ore.com/art/nella-corsa-regali-natale-cibo-e-vino-cima-preferenze-italiani-AJ1V4BsC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-20T09:06:13.000Z",
+        "excerpt": "È forse tipico dei periodi di vacche magre andare all’essenziale. E l’essenziale può essere privilegiare nei regali di Natale i prodotti enogastronomici della tradizione italiana. È quanto emerge da un’indagine...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/21/Immagini/Ritagli/AdobeStock_872739178-U54002522541OnK-1440x752@IlSole24Ore-Web.jpeg"
+      },
+      {
+        "title": "5 grandi mosse degli analisti sull’AI: Anthropic top pick, Microsoft da comprare",
+        "link": "https://it.investing.com/news/stock-market-news/5-mosse-degli-analisti-sullai-anthropic-top-pick-microsoft-da-comprare-3695058",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-20T09:00:10.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXNPEMAI141_L.jpg"
+      },
+      {
+        "title": "Imposta di soggiorno e affitti brevi, il contributo del 2% andrà anche agli host",
+        "link": "https://www.ilsole24ore.com/art/imposta-soggiorno-e-affitti-brevi-contributo-2percento-andra-anche-host-AJKh7krC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-20T07:58:38.000Z",
+        "excerpt": "La nuova trattenuta servirà a compensare le spese legate alla riscossione dell’imposta",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/20/Immagini/Ritagli/AdobeStock_52913493-U46543654132nhu-1440x752@IlSole24Ore-Web.jpeg"
+      },
+      {
+        "title": "Wall Street scommette sul rimbalzo delle azioni cinesi dopo il crollo del 2026",
+        "link": "https://it.investing.com/news/stock-market-news/wall-street-scommette-sulla-ripresa-delle-azioni-cinesi-dopo-il-crollo-del-2026-3695014",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-20T01:45:52.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXNPEB7U0BG_M.jpg"
+      },
+      {
+        "title": "Il Giappone rilancia il mercato delle opzioni: trading su singoli titoli quasi raddoppiato",
+        "link": "https://it.investing.com/news/stock-market-news/il-giappone-rilancia-il-mercato-delle-opzioni-trading-su-singoli-titoli-quasi-raddoppiato-3695012",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-20T00:56:30.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXNPEB8E00W_M.jpg"
+      },
+      {
+        "title": "Attacco hacker  allo studio legale Chiomenti: «Incidente limitato e circoscritto»",
+        "link": "https://www.ilsole24ore.com/art/attacco-hacker-gruppo-2027-dataleaks-studio-legale-chiomenti-AJAtGorC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-19T19:15:00.000Z",
+        "excerpt": "Un gruppo di hacker ha colpito lo studio legale Chiomenti. La notizia, lanciata da Bloomberg, ha fatto tremare probabilmente molti nomi noti del made in Italy: Chiomenti è infatti uno...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/20/Immagini/Ritagli/2026-12-07T013853Z_616452652_RC2JDOAZQX9U_RTRMADP_5_WOOLWORTHS-GROUP-CYBER-U40027554677IkM-1440x752@IlSole24Ore-Web.JPG"
+      }
+    ],
+    "europa": [
+      {
+        "title": "Il Senato Usa approva restrizioni all’export di chip, lunedì il voto alla Camera",
+        "link": "https://www.ilsole24ore.com/art/il-senato-usa-approva-restrizioni-all-export-chip-lunedi-voto-camera-AJRCUWsC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-20T17:37:00.000Z",
+        "excerpt": "Il Senato americano ha approvato tre disegni di legge volti a rafforzare i controlli sulle esportazioni di chip, sulla scia dello scandalo che ha coinvolto Nvidia. L’iniziativa rischia...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/21/Immagini/Ritagli/Imagoeconomica_2590230-U20185187206PPh-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Casa, coraggio e aura: le parole che raccontano l’Europa del 2026",
+        "link": "https://www.ilsole24ore.com/art/casa-coraggio-e-aura-parole-che-raccontano-l-europa-2026-AJdbU8pC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-20T13:26:37.000Z",
+        "excerpt": "Dalla crisi abitativa alle tensioni politiche, passando per l’intelligenza artificiale e il linguaggio dei giovani: le parole dell’anno scelte nei diversi Paesi europei restituiscono una fotografia delle preoccupazioni e",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/19/Immagini/Ritagli/AdobeStock_31334878-U02530166006EYv-1440x752@IlSole24Ore-Web.jpeg"
+      },
+      {
+        "title": "Salari, sorpresa Italia: il potere d’acquisto supera del 6% quello francese",
+        "link": "https://www.ilsole24ore.com/art/salari-sorpresa-italia-potere-d-acquisto-supera-6percento-quello-francese-AJ9TvCsC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-20T09:11:00.000Z",
+        "excerpt": "Tenendo conto delle differenze nel costo della vita, il salario mediano italiano supera del 6% quello francese. È quanto emerge da uno studio del gruppo Axa ripreso dal quotidiano economico...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/21/Immagini/Ritagli/Clipboard-k4Y--1440x752@IlSole24Ore-Web-U24471021827sUm-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Usa, Vance contestato da giovani  alla convention di Phoenix",
+        "link": "https://www.ilsole24ore.com/art/usa-vance-contestato-giovani-conservatori-convention-phoenix-AJkqYBsC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-20T08:24:00.000Z",
+        "excerpt": "Il vicepresidente americano JD Vance è stato accolto da fischi e contestazioni durante il suo intervento all’AmericaFest, la convention annuale dell’organizzazione conservatrice Turning Point Usa, a Phoenix, in Arizona. ",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/21/Immagini/Ritagli/2026-12-19T233705Z_367449030_RC27BPABJOH6_RTRMADP_5_USA-TURNING-POINT-U11624202173zXS-1440x752@IlSole24Ore-Web.JPG"
+      },
+      {
+        "title": "Cnn: in corso pianificazione per possibile operazione Usa a Cuba. Il leader dell’Avana: «Se attaccano, sarà l’inferno»",
+        "link": "https://www.ilsole24ore.com/art/cnn-corso-pianificazione-possibile-operazione-usa-cuba-leader-dell-avana-se-attaccano-sara-l-inferno-AJ5ZlqrC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-19T19:57:00.000Z",
+        "excerpt": "Un intervento sull’isola sarebbe stato oggetto di una riunione tra i vertici della Difesa. «Cuba? Alcuni regimi sono destinati a cadere» aveva dichiarato Trump nei giorni scorsi",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/20/Immagini/Ritagli/2026-12-17T222447Z_933186975_RC291PALBY3X_RTRMADP_5_CUBA-ASSEMBLY-U16466076356Wcp-1440x752@IlSole24Ore-Web.JPG"
+      },
+      {
+        "title": "Epstein file, Oklahoma primo stato Usa a far causa a Trump ",
+        "link": "https://www.ilsole24ore.com/art/epstein-file-oklahoma-primo-stato-usa-far-causa-trump-AJVSXorC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-19T19:05:00.000Z",
+        "excerpt": "Dal caso Epstein alla guerra in Iran, passando per lo scandalo Nvidia, per Donald Trump la fine dell’anno e l’inizio del prossimo si configurano come una stagione di nuove difficoltà...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/20/Immagini/Ritagli/imagoeconomica2849136-1797527790097-U53060025054AWk-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Graffiti illegali, l’Europa cerca la soluzione: dalle multe ai muri liberi per gli artisti",
+        "link": "https://www.ilsole24ore.com/art/graffiti-illegali-l-europa-cerca-soluzione-multe-muri-liberi-gli-artisti-AJQeJUqC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-19T15:39:00.000Z",
+        "excerpt": "Le città europee spendono continuamente risorse per ripulire facciate, stazioni, treni e monumenti dalle scritte non autorizzate. Ma spesso la pulizia non basta: i graffiti ricompaiono, i danni si accumulano...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/19/Immagini/Ritagli/AdobeStock_241267796-U16808057786Qnk-1440x752@IlSole24Ore-Web.jpeg"
+      },
+      {
+        "title": "Visti, passaporti e proprietà: l’Europa stringe le maglie per i cittadini russi",
+        "link": "https://www.ilsole24ore.com/art/visti-passaporti-e-proprieta-l-europa-stringe-maglie-i-cittadini-russi-AJnitLqC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-19T14:55:00.000Z",
+        "excerpt": "L’accesso all’Europa per i cittadini russi è diventato progressivamente più difficile. Dall’invasione su larga scala dell’Ucraina, nel febbraio 2022, l’Unione europea ha modificato le regole per il rilascio dei visti,...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/19/Immagini/Ritagli/1536x864_cmsv2_6b923cbd-051e-5233-a0dd-a6286a60b688-9540470-U82744261587aZq-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "link": "https://www.investing.com/news/sec-filings/v2x-appoints-ernst--young-as-new-auditor-replacing-rsm-us-93CH-5095955",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-19T00:10:44.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg"
+      },
+      {
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "link": "https://www.investing.com/news/sec-filings/wintrust-financial-extends-receivables-agreement-through-2027-93CH-5095954",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-19T00:06:07.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM4416N_1200_L.jpg"
+      },
+      {
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "link": "https://www.investing.com/news/sec-filings/neuronetics-director-avinash-amin-resigns-from-board-with-immediate-effect-93CH-5095952",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-19T00:02:35.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0V4_1200_L.jpg"
+      },
+      {
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "link": "https://www.investing.com/news/sec-filings/wintrust-financial-director-peter-d-crist-to-resign-from-board-at-end-of-year-93CH-5095941",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-18T23:58:48.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg"
+      },
+      {
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "link": "https://www.investing.com/news/sec-filings/applovin-completes-reincorporation-from-delaware-to-nevada-93CH-5095939",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-18T23:55:01.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg"
+      },
+      {
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "link": "https://www.investing.com/news/sec-filings/ch-robinson-worldwide-grants-special-equity-awards-to-executives-in-connection-with-rxo-acquisition-93CH-5095937",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-18T23:50:48.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM4416N_1200_L.jpg"
+      },
+      {
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "link": "https://www.investing.com/news/sec-filings/silence-therapeutics-announces-termination-of-collaboration-agreement-with-astrazeneca-93CH-5095930",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-18T23:47:28.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPED98104_M.jpg"
+      },
+      {
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "link": "https://www.investing.com/news/sec-filings/doordash-board-determines-keith-yandell-is-no-longer-executive-officer-93CH-5095921",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-18T23:44:07.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEHA90UP_L.jpg"
+      }
+    ],
+    "usa": [],
+    "mondo": [
+      {
+        "title": "Messico, i partiti di opposizione Pan e Pri si alleano per la Camera 2027",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/21/messico-i-partiti-di-opposizione-pan-e-pri-si-alleano-per-la-camera-2027_6609e83f-deee-425c-b6aa-4cc2a2dadc94.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-21T01:01:48.000Z",
+        "excerpt": "Accordo tra centrodestra e centro in 163 collegi, sfida al partito di governo Morena",
+        "image": null
+      },
+      {
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-21T00:58:26.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/Gold_800x533_L_1762261755.jpg"
+      },
+      {
+        "title": "Meloni corre ai ripari, l’incontro con i libici e il viaggio di Crosetto",
+        "link": "https://www.repubblica.it/esteri/2026/12/21/news/caso_libia_meloni_corre_ai_ripari_viaggio_di_crosetto_tripolitania-425813559/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-21T00:00:00.000Z",
+        "excerpt": "Oggi a Roma Abd Alsalam Al Zoubi, vice alla Difesa di Dbeibah. A gennaio il ministro della Difesa volerà in Tripolitania",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/200336561-6b7ed9c3-9673-495c-a488-1cf9482a28c4.jpg"
+      },
+      {
+        "title": "Migliaia in partenza dalla Libia, la vendetta di Tripoli per l'appoggio di Roma a Haftar",
+        "link": "https://www.repubblica.it/esteri/2026/12/20/news/migranti_sbarchi_vendetta_tripoli_appoggio_haftar-425813826/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-21T00:00:00.000Z",
+        "excerpt": "Il picco di arrivi si è avuto dopo la visita in Italia. È un segnale che il premier Dbeibah sta mandando al nostro governo",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/214653863-3895f1fd-035b-45bf-a5ca-7abb97dfb2f2.jpg"
+      },
+      {
+        "title": "Guerra ibrida, l’allarme dei servizi: la mano russa da Colleferro a Baric",
+        "link": "https://www.repubblica.it/esteri/2026/12/21/news/guerra_ibrida_allarme_dei_servizi_la_mano_russa_da_colleferro_a_baric-425813966/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-21T00:00:00.000Z",
+        "excerpt": "Germania, Polonia, Serbia e l’Italia: c’è il Gru dietro agli attentati degli ultimi mesi. La mappa ricostruita dalle intelligence",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/222408759-e66426c4-3a5b-4b97-a886-130c3cffbe4d.jpg"
+      },
+      {
+        "title": "Israele, la piazza di Netanyahu condannata dal governo Eisenkot: “Guidata da una banda di fascisti”",
+        "link": "https://www.repubblica.it/esteri/2026/12/20/news/israele_piazza_netanyahu_condannata_da_governo_eisenkot_banda_di_fascisti-425813925/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-20T21:15:34.000Z",
+        "excerpt": "Il ministro dell’Interno Golan denuncia i cortei dell’estrema destra e accusa l’ex premier di volere “un’intifada interna”. 51 arrestati",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/215836972-5a30442b-6c21-4ee7-8958-1c61e760c980.jpg"
+      },
+      {
+        "title": "Il dilemma del governo: cosa fare del sabotatore arrestato in Polonia quando tornerà in Italia",
+        "link": "https://www.repubblica.it/esteri/2026/12/20/news/sabotatore_ucraino_arrestato_in_polonia_dilemma_governo_italiano_espulsione-425813803/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-20T20:23:17.000Z",
+        "excerpt": "Il 28enne D.D. verrà scarcerato da Varsavia, impossibile rimandarlo in Ucraina. La procura di Roma ha aperto un’inchiesta sulle sue attività e su come è entrato nella rete dei proxy russi",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/212031169-1e722061-c46f-465e-92aa-91fea31721a2.jpg"
+      },
+      {
+        "title": "Il falco putiniano: “Nessuna concessione, sì all’atomica per sconfiggere l’Europa”",
+        "link": "https://www.repubblica.it/esteri/2026/12/20/news/intervista_rogozin_falco_putin_non_vogliamo_negoziare_pronti_a_usare_atomica_per_prendere_donbass-425813719/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-20T20:17:34.000Z",
+        "excerpt": "L’ex ambasciatore presso la Nato Rogozin: “In uno scontro nucleare voi perderete, la Russia invece è grande e sopravvivrà”",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/203849731-e95eb450-16ef-4abf-979d-67ff63a8319f.jpg"
+      },
+      {
+        "title": "Netanyahu mette a ferro e fuoco Israele e i suoi ultras lanciano la caccia all’arabo",
+        "link": "https://www.repubblica.it/esteri/2026/12/20/news/israele_proteste_violente_netanyahu_e_suoi_ultras_lanciano_caccia_all_arabo-425813771/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-20T20:05:46.000Z",
+        "excerpt": "La piazza dell’ex premier spaventa lo Stato ebraico: si teme il ritorno della violenza politica. Come nel 1995, quando fu ucciso Rabin",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/210536145-dd2d4c20-14c0-4dd0-bee1-c249e5aaced3.jpg"
+      },
+      {
+        "title": "Violente proteste a Tel Aviv. Golan, 'No all'Intifada di Bibi'",
+        "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/violente-proteste-a-tel-aviv.-golan-no-allintifada-di-bibi_f37d0afe-f610-45a6-b45e-8b20b89fa2c7.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-20T19:50:29.000Z",
+        "excerpt": "Il governo avvia l'iter sulla leva degli ultraortodossi. Bennett: accordo marcio. Eisenkot vola da Trump",
+        "image": null
+      },
+      {
+        "title": "Esplosione a Teheran, due morti: “Omicidio mirato di uno scienziato”. Sospetta regia israeliana",
+        "link": "https://www.repubblica.it/esteri/2026/12/20/news/esplosione_a_teheran_due_morti_omicidio_mirato_scienziato_sospetta_regia_israele-425813742/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-20T19:49:03.000Z",
+        "excerpt": "Le fiamme hanno avvolto due auto in una strada che costeggia un complesso industriale e tecnologico",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/20/204851390-c71cb79d-1819-422b-9210-5873a9ee890e.jpg"
+      },
+      {
+        "title": "Dopo quella di Harry e Meghan, arriva la cartolina di auguri di Kate e William&nbsp;",
+        "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/20/dopo-quella-di-harry-e-meghan-arriva-la-cartolina-di-auguri-di-kate-e-williamnbsp_e9733931-f519-4d5c-936d-8b165723c867.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-20T18:33:01.000Z",
+        "excerpt": "Postata oggi sui profili social: con loro i tre figli e i loro due cani",
+        "image": null
+      },
+      {
+        "title": "Brasile, Lula annuncia Audo Faleiro nuovo ministro degli Esteri",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/20/brasile-lula-annuncia-audo-faleiro-nuovo-ministro-degli-esteri_e2f1ae1a-1047-4721-b2ac-042ea5e5d2a1.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-20T16:27:45.000Z",
+        "excerpt": "Prenderà il posto di Mauro Vieira nel quarto mandato del presidente brasiliano",
+        "image": null
+      },
+      {
+        "title": "Buffon, Bonucci e Chiellini a Buenos Aires per l'addio di Tévez",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/20/buffon-bonucci-e-chiellini-a-buenos-aires-per-laddio-di-tevez_9b8bb3cb-b57d-4beb-a0fb-49961f14eee1.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-20T16:03:31.000Z",
+        "excerpt": "Gli ex juventini alla Bombonera per la festa dell'Apache, in campo anche Messi e Rooney",
+        "image": null
+      },
+      {
+        "title": "Perù, sale a 22 il bilancio delle vittime della frana a Huancavelica",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/20/peru-sale-a-22-il-bilancio-delle-vittime-della-frana-a-huancavelica_8521ccb3-e42c-4cf2-bd3b-8b408615a505.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-20T15:43:31.000Z",
+        "excerpt": "Distrutte 34 abitazioni, 65 quelle danneggiate. Proseguono le ricerche dei dispersi",
+        "image": null
+      },
+      {
+        "title": "Strage nel Risaralda in Colombia, 8 morti e 7 feriti in attacco armato",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/20/strage-nel-risaralda-in-colombia-8-morti-e-7-feriti-in-attacco-armato_f4876118-6dc6-43c4-8227-79bd206263bb.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-20T15:33:42.000Z",
+        "excerpt": "Le vittime sarebbero giovani tra i 18 e i 23 anni. Indagini in corso",
+        "image": null
+      },
+      {
+        "title": "Media, 'almeno un morto e 4 feriti durante proteste a Beirut'",
+        "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/media-almeno-un-morto-e-4-feriti-durante-proteste-a-beirut_48f8ea00-014d-4f7d-a02e-82b573dcbd12.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-20T14:57:06.000Z",
+        "excerpt": "'La vittima era un sostenitore di Hezbollah'",
+        "image": null
+      },
+      {
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "link": "https://www.investing.com/news/commodities-news/china-records-first-shipment-of-gallium-to-the-us-since-2023-5096944",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-20T09:30:20.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ054_L.jpg"
+      },
+      {
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "link": "https://www.investing.com/news/commodities-news/three-injured-fire-breaks-out-at-enterprise-in-drone-attacks-on-southern-russia-authorities-say-5096341",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-19T14:12:22.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEM0L1FN_1200_L.jpg"
+      },
+      {
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "link": "https://www.investing.com/news/commodities-news/russia-accuses-ukraine-of-black-sea-escalation-5095983",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-19T00:36:36.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBI00V_L.jpg"
+      },
+      {
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "link": "https://www.investing.com/news/commodities-news/us-senate-passes-farm-bill-sending-bipartisan-legislation-to-trumps-desk-5095340",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-18T23:54:19.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBH1KK_L.jpg"
+      },
+      {
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "link": "https://www.investing.com/news/commodities-news/trump-administration-maintains-oil-gas-leasing-ban-near-new-mexicos-chaco-canyon-5095842",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-18T22:42:41.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBH23M_L.jpg"
+      },
+      {
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "link": "https://www.investing.com/news/commodities-news/oil-steady-after-twoday-rally-as-iran-tanker-attacks-threaten-supply-5094053",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-18T22:17:50.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXNPEC190AN_M.jpg"
+      },
+      {
+        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "link": "https://www.investing.com/news/commodities-news/us-biofuels-industry-scores-major-win-as-senate-passes-farm-bill-with-yearround-e15-5095414",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-18T21:24:19.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBH1OF_L.jpg"
+      }
+    ]
+  },
+  "attualita": [
+    {
+      "title": "Migliaia in partenza dalla Libia, la vendetta di Tripoli per l'appoggio di Roma a Haftar",
+      "link": "https://www.repubblica.it/esteri/2026/12/20/news/migranti_sbarchi_vendetta_tripoli_appoggio_haftar-425813826/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-21T00:00:00.000Z",
+      "excerpt": "Il picco di arrivi si è avuto dopo la visita in Italia. È un segnale che il premier Dbeibah sta mandando al nostro governo",
+      "image": null
+    },
+    {
+      "title": "Meloni corre ai ripari, l’incontro con i libici e il viaggio di Crosetto",
+      "link": "https://www.repubblica.it/esteri/2026/12/21/news/caso_libia_meloni_corre_ai_ripari_viaggio_di_crosetto_tripolitania-425813559/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-21T00:00:00.000Z",
+      "excerpt": "Oggi a Roma Abd Alsalam Al Zoubi, vice alla Difesa di Dbeibah. A gennaio il ministro della Difesa volerà in Tripolitania",
+      "image": null
+    },
+    {
+      "title": "Pope: “Prima delle frontiere vengono i diritti umani. La remigrazione non esiste”",
+      "link": "https://www.repubblica.it/cronaca/2026/12/21/news/amy_pope_direttrice_oim_intervista_lampedusa_diritti_umani-425813786/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-21T00:00:00.000Z",
+      "excerpt": "Intervista alla direttrice generale dell’Organizzazione internazionale delle migrazioni oggi in Italia. “ Nel 2027, 234 milioni di persone avranno bisogno di assistenza umanitaria. Il nostro piano da 5 miliardi”.",
+      "image": null
+    },
+    {
+      "title": "Lazio e Inter, fuga di Natale. Il Milan spera nel mercato",
+      "link": "https://www.repubblica.it/sport/calcio/serie-a/2026/12/21/news/lazio_inter_fuga_natale_milan_mercato-425813858/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-21T00:00:00.000Z",
+      "excerpt": "La classifica si è sgranata: Roma e Como, tagliate fuori, pagano gli impegni europei. Rossoneri ancora in corsa e pronti a investire per lo scudetto",
+      "image": null
+    },
+    {
+      "title": "Christian Vieri: “I ragazzi di Chivu fortissimi e presuntuosi. Gattuso vince con le idee”",
+      "link": "https://www.repubblica.it/sport/calcio/serie-a/inter/2026/12/21/news/christian_vieri_intervista_supercoppa_inter_lazio-425813766/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-21T00:00:00.000Z",
+      "excerpt": "L’ex centravanti azzurro protagonista con Inter e Lazio, che domani si sfideranno in Supercoppa: “Sarà uno spartiacque”",
+      "image": null
+    },
+    {
+      "title": "De Laurentiis conferma Allegri in tv dall’aereo per Los Angeles. Prima un tweet contro Marin e Lang",
+      "link": "https://www.repubblica.it/sport/calcio/serie-a/napoli/2026/12/20/news/de_laurentiis_conferma_allegri_telefonata_tv_los_angeles-425814032/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-20T22:20:42.000Z",
+      "excerpt": "Il presidente del Napoli chiama Diletta Leotta in diretta su Dazn. Allegri, da Bergamo, dopo il 2-2 con l’Atalanta, commenta: “Non avevo dubbi, comunque mi fa piacere”",
+      "image": null
+    },
+    {
+      "title": "La manovra in Aula per la fiducia, rush finale con pasticcio",
+      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/20/manovra-183-milioni-in-3-anni-a-disposizione-dei-parlamentari-anche-per-micro_c83b9b90-4d46-4904-8399-15730866616c.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-20T22:08:35.000Z",
+      "excerpt": "Ritornano in Commissione 7 correzioni, ira delle opposizioni. FdI: 'Il condono in Campania si farà'",
+      "image": null
+    },
+    {
+      "title": "Israele, la piazza di Netanyahu condannata dal governo Eisenkot: “Guidata da una banda di fascisti”",
+      "link": "https://www.repubblica.it/esteri/2026/12/20/news/israele_piazza_netanyahu_condannata_da_governo_eisenkot_banda_di_fascisti-425813925/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-20T20:59:02.000Z",
+      "excerpt": "Il ministro dell’Interno Golan denuncia i cortei dell’estrema destra e accusa l’ex premier di volere “un’intifada interna”. 51 arrestati",
+      "image": null
+    },
+    {
+      "title": "Il dilemma del governo italiano sul sabotatore arrestato in Polonia: se espulso, non può tornare in Ucraina",
+      "link": "https://www.repubblica.it/esteri/2026/12/20/news/sabotatore_ucraino_arrestato_in_polonia_dilemma_governo_italiano_espulsione-425813803/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-20T20:20:41.000Z",
+      "excerpt": "Il 28enne D.D. verrà scarcerato da Varsavia. La procura di Roma ha aperto un’inchiesta sulle sue attività e su come è entrato nella rete dei proxy russi",
+      "image": null
+    },
+    {
+      "title": "Giocattoli con l'IA, gift card e auguri virtuali: a Natale occhio alla privacy",
+      "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/20/ansagiocattoli-con-lia-gift-card-e-auguri-virtuali-a-natale-occhio-alla_98904c37-ac28-477d-8b14-ccfda6e26483.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-20T17:36:15.000Z",
+      "excerpt": "Garante: non fornire dati personali e non cliccare d'istinto ma riflettere",
+      "image": null
+    },
+    {
+      "title": "Ballando con le stelle, trionfo di Noemi Bocchi e Giovanni Pernice. Le foto della finale",
+      "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/20/ballando-con-le-stelle-trionfo-di-noemi-bocchi-e-giovanni-pernice_583c5631-32a3-467c-afbe-66b8e025b12f.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-20T16:54:00.000Z",
+      "excerpt": "Le foto della serata finale",
+      "image": null
+    },
+    {
+      "title": "Mimit, cala ancora prezzo medio, self benzina a 1,868 euro, gasolio a 2,129",
+      "link": "https://www.ansa.it/canale_motori/notizie/mondo_motori/2026/12/20/mimit-cala-ancora-prezzo-medio-self-benzina-a-1868-euro-gasolio_a8de3be4-2b17-4209-ac49-ef94be41c48c.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-20T10:13:51.000Z",
+      "excerpt": "",
+      "image": null
+    },
+    {
+      "title": "Trovati 16 nuovi coronavirus in pipistrelli conservati nei musei",
+      "link": "https://www.ansa.it/canale_scienza/notizie/natura/2026/12/20/trovati-16-nuovi-coronavirus-in-pipistrelli-conservati-nei-musei_2c7bd574-7260-4411-951c-4e89ba3f4b39.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-20T07:57:32.000Z",
+      "excerpt": "Le collezioni museali sono un archivio inesplorato chiave per prevenire future pandemie",
+      "image": null
+    },
+    {
+      "title": "Capodanno con Monet, a tavola con le ricette della sua famiglia",
+      "link": "https://www.ansa.it/canale_lifestyle/notizie/food/2026/12/19/capodanno-con-monet-a-tavola-con-le-ricette-della-sua-famiglia_80c6ec46-499c-4aae-ab76-494644efe5e7.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-19T21:45:52.000Z",
+      "excerpt": "A Le Carré Français a Roma si celebra il centenario con i suoi piatti",
+      "image": null
+    },
+    {
+      "title": "Il latte, madeleine degli italiani",
+      "link": "https://www.ansa.it/canale_lifestyle/notizie/food/2026/12/17/il-latte-madeleine-degli-italiani_53864ae4-2399-479f-b054-310c90e1f9b2.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-17T22:08:02.000Z",
+      "excerpt": "Comfort food amato, due ricette che profumano di casa",
+      "image": null
+    },
+    {
+      "title": "Sulla neve italiana più bella tra novità e risparmi online",
+      "link": "https://www.ansa.it/canale_viaggi/notizie/mare_monti/2026/12/16/sulla-neve-italiana-piu-bella-tra-novita-e-risparmi-online_85559af3-501b-4d97-92d1-14c6ef1369e4.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-17T17:42:43.000Z",
+      "excerpt": "Da Courmayeur a Cortina, da Livigno a Selva Val Gardena",
+      "image": null
+    }
+  ],
+  "sport": [
+    {
+      "title": "Orsato difende gli arbitri e spiega 'non fischiamo i contatti, ma i falli'",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/orsato-difende-gli-arbitri-e-spiega-non-fischiamo-i-contatti-ma-i-falli_ca1c8b88-7b70-4f65-8a57-8707d78a70da.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-20T22:55:43.000Z",
+      "excerpt": "Il designatore a Sky dopo le accuse di Maignan su una condotta che causa infortuni",
+      "image": null
+    },
+    {
+      "title": "C'è solo l'Inter in scia della super Lazio. Il Napoli non vince più, ma Allegri resta",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/ce-solo-linter-in-scia-della-super-lazio.-il-napoli-non-vince-piu_6be76246-f7f5-4cee-93b3-0e23c74da9e2.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-20T22:53:19.000Z",
+      "excerpt": "Con Zaniolo leader riscossa dell'Udinese. Il Monza è in risalita. Per la Roma dicembre di crisi",
+      "image": null
+    },
+    {
+      "title": "Calcio: Sarri, 'più compatti e ordinati, ma difensivamente ancora fragili'",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/calcio-sarri-piu-compatti-e-ordinati-ma-difensivamente-ancora-fragili_c643557e-6689-4c08-81fa-dfa8ded2d7a7.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-20T22:47:40.000Z",
+      "excerpt": "\"Gli episodi ci penalizzano, ma non è sfortuna. Dovevamo attaccare più gli spazi\"",
+      "image": null
+    },
+    {
+      "title": "Il Napoli ci prova ma l'Atalanta rimonta, a Bergamo finisce 2-2",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/il-napoli-ci-prova-ma-latalanta-rimonta-a-bergamo-finisce-2-2_1160cd80-ce72-40e5-bcdd-6fa9430b726a.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-20T22:19:01.000Z",
+      "excerpt": "De Laurentiis: 'Allegri resta, ma quando si gioca in A certi errori non ammessi'",
+      "image": null
+    },
+    {
+      "title": "De Laurentiis 'Allegri resta, ma quando si gioca in A certi errori non ammessi'",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/de-laurentiis-allegri-resta-ma-quando-si-gioca-in-a-certi-errori-non-ammessi_eec2e846-1a16-4535-baed-0e55d24bde39.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-20T22:17:04.000Z",
+      "excerpt": "Il presidente del Napoli interviene in diretta su Dazn confermando la fiducia al tecnico",
+      "image": null
+    },
+    {
+      "title": "Serie A: l'Atalanta rimonta due volte, il Napoli pareggia a Bergamo",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-latalanta-rimonta-due-volte-il-napoli-pareggia-a-bergamo_12d31115-ca87-4aaa-90d7-277ed385e7ad.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-20T21:42:03.000Z",
+      "excerpt": "Kessié e Krstovic riprendono le reti di Hojlund e McTominay",
+      "image": null
+    },
+    {
+      "title": "Serie A: Zanetti elogia l'Udinese, 'mattoncino importante per il futuro'",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-zanetti-elogia-ludinese-mattoncino-importante-per-il-futuro_7eb9dbb0-16f9-4577-97bf-824e9d36db64.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-20T20:53:58.000Z",
+      "excerpt": "Il tecnico: \"Tutti promossi da Palma a Kabasele, vittoria merito di tutti\"",
+      "image": null
+    },
+    {
+      "title": "Genoa: De Rossi, 'oggi la gara peggiore tra le ultime giocate'",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/genoa-de-rossi-oggi-la-gara-peggiore-tra-le-ultime-giocate_b3e5eee0-7e77-4312-9130-c9329ec15f18.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-20T20:33:57.000Z",
+      "excerpt": "Il tecnico: \"Siamo sembrati spenti. Mercato? sicuramente prenderemo un attaccante\"",
+      "image": null
+    }
+  ]
+}
