@@ -1,7 +1,55 @@
 {
-  "lastUpdated": "2026-12-26T13:35:05.072Z",
+  "lastUpdated": "2026-12-26T18:36:48.831Z",
   "finanza": {
     "italia": [
+      {
+        "title": "Campo Felice, un uomo muore investito da uno spazzaneve in manovra",
+        "link": "https://www.ilsole24ore.com/art/campo-felice-uomo-muore-investito-uno-spazzaneve-manovra-AJs6iexC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-26T17:15:19.000Z",
+        "excerpt": "Un uomo è morto questa mattina, sabato 26 dicembre, poco dopo le 9.30, travolto da uno spazzaneve sulla piana di Campo Felice, in provincia dell’Aquila. L’incidente è avvenuto lungo la...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/27/Immagini/Ritagli/ilsolematera_20261226181216384_cfc117af5a1583f8a37194c80761d152-U27611567608vlh-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Italiani sempre più proprietari di casa, ai massimi dal 2004 ",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/26/in-italia-771-cittadini-vive-in-casa-di-proprieta-quasi-5-punti-in-piu-dal_63e9de15-d19e-4ab9-bca0-be2543591033.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-26T17:02:18.000Z",
+        "excerpt": "Il 77% possiede quella in cui vive. Da gennaio obbligo telelettura riscaldamento",
+        "image": null
+      },
+      {
+        "title": "Renault avverte i proprietari di Alpine A390 di non guidare per un difetto all’invertitore",
+        "link": "https://it.investing.com/news/stock-market-news/renault-avverte-i-proprietari-di-alpine-a390-di-non-guidare-per-un-difetto-allinvertitore-3698991",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-26T15:46:22.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXNPEE9L14S_M.jpg"
+      },
+      {
+        "title": "Ansaldo Energia conferma negoziato per acquisizione Franco Tosi",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/26/ansaldo-energia-conferma-negoziato-per-acquisizione-franco-tosi_c2e9357b-73c8-460c-9653-b24ca2658a62.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-26T15:19:15.000Z",
+        "excerpt": "Operazione 'strategia per industria meccanica italiana'",
+        "image": null
+      },
+      {
+        "title": "Il 2027 delle quattro ruote. Una patente europea per l’auto di Pechino",
+        "link": "https://www.repubblica.it/economia/2026/12/28/news/patente_ue_auto_cina_produzione_europa-425821674/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-26T14:00:00.000Z",
+        "excerpt": "L’industria cinese sfrutta le difficoltà dei costruttori europei per aprire nuovi stabilimenti e riaccendere linee produttive. Il caso più eclatante è quello di Byd in Ungheria",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/23/151242250-c025a17e-59f9-4a10-a203-fb664e078d80.jpg"
+      },
+      {
+        "title": "Trovato morto Jonatan Bartoletti detto Scompiglio, fantino del Palio di Siena",
+        "link": "https://www.ilsole24ore.com/art/trovato-morto-jonatan-bartoletti-detto-scompiglio-fantino-palio-siena-AJEBJVxC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-26T13:44:51.000Z",
+        "excerpt": "L’uomo, 45 anni, era uno dei protagonisti più conosciuti del Palio di Siena: aveva conquistato cinque vittorie su 34 partecipazioni.",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/27/Immagini/Ritagli/il-fantino-jonatan-bartoletti-U78554532203wcy-1440x752@IlSole24Ore-Web.jpg"
+      },
       {
         "title": "Fringe benefits, da gennaio si cambia. Ecco come funzionano",
         "link": "https://www.ilsole24ore.com/art/fringe-benefits-gennaio-si-cambia-ecco-come-funzionano-AJDkASxC",
@@ -24,14 +72,6 @@
         "source": "ANSA Economia",
         "pubDate": "2026-12-26T11:09:54.000Z",
         "excerpt": "Norma punta a maggiore trasparenza e risparmi, previste eccezioni",
-        "image": null
-      },
-      {
-        "title": "In Italia 77,1% cittadini vive in casa di proprietà, quasi 5 punti in più dal 2019",
-        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/26/in-italia-771-cittadini-vive-in-casa-di-proprieta-quasi-5-punti-in-piu-dal_63e9de15-d19e-4ab9-bca0-be2543591033.html",
-        "source": "ANSA Economia",
-        "pubDate": "2026-12-26T11:09:54.000Z",
-        "excerpt": "Eurostat, Italia unico paese nel quale i prezzi delle case sono diminuiti dal 2010",
         "image": null
       },
       {
@@ -136,7 +176,7 @@
         "source": "Investing.com Italia",
         "pubDate": "2026-12-26T08:14:01.000Z",
         "excerpt": "",
-        "image": "https://content-media.investing.com/news/LYNXNPEE4D04B_L.jpg"
+        "image": "https://content-media.investing.com/news/LYNXNPEE4D04B_M.jpg"
       },
       {
         "title": "Sms truffa, la stretta sugli operatori che li veicolano agli utenti",
@@ -171,38 +211,6 @@
         "image": "https://www.repstatic.it/content/nazionale/img/2026/12/25/174940404-b5e95132-0870-4b96-a565-8239ce62b425.jpg"
       },
       {
-        "title": "Lotteria Italia 2027: vendite in calo sotto i 9 milioni di biglietti, dopo il picco del 2025",
-        "link": "https://www.ilsole24ore.com/art/lotteria-italia-2027-vendite-calo-sotto-9-milioni-biglietti-il-picco-2025-AJFcf6wC",
-        "source": "Il Sole 24 Ore",
-        "pubDate": "2026-12-25T19:30:00.000Z",
-        "excerpt": "Sono in calo le vendite di biglietti della Lotteria Italia, anche quest’anno un appuntamento immancabile delle feste. Le prime proiezioni raccolte da Agipronews - e rese note il 23 dicembre...",
-        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/26/Immagini/Ritagli/3e47cd1fafa13b94df1ee82a5d989bfd-U84410835441dSI-1440x752@IlSole24Ore-Web.jpg"
-      },
-      {
-        "title": "Garlasco, Giada Bocellari: sentenza Stasi mise in discussione mio ideale giustizia",
-        "link": "https://www.ilsole24ore.com/art/giada-bocellari-sentenza-stasi-mise-discussione-mio-ideale-giustizia-AJv2Y5wC",
-        "source": "Il Sole 24 Ore",
-        "pubDate": "2026-12-25T18:38:00.000Z",
-        "excerpt": "“Su Garlasco non mi sono mai arresa. A volte è più difficile difendere un innocente che un colpevole”. Giada Bocellari, storica legale di Alberto Stasi, ripercorre la battaglia per la...",
-        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/26/Immagini/Ritagli/a31b9556b5cc4dc66f3ba5337afbbbdf-U07773380042Aaj-1440x752@IlSole24Ore-Web.jpg"
-      },
-      {
-        "title": "Nexi: 'L'incidente informatico ha coinvolto solo 42 mila transazioni'",
-        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni_797472c8-1a9d-4844-9305-7cc389a38bea.html",
-        "source": "ANSA Economia",
-        "pubDate": "2026-12-25T17:20:45.000Z",
-        "excerpt": "'Già informati tutti i clienti interessati dalla vicenda'",
-        "image": null
-      },
-      {
-        "title": "Nexi, attacco informatico: rubati dati delle carte relativi a 42 mila transazioni",
-        "link": "https://www.repubblica.it/economia/2026/12/25/news/nexi_attacco_informatico_rubati_dati_carte_codici_sicurezza-425825621/?rss",
-        "source": "Repubblica Economia",
-        "pubDate": "2026-12-25T17:09:46.000Z",
-        "excerpt": "Sottratti anche codici di sicurezza e recapiti dei clienti. L’intrusione scoperta il 10 dicembre, resa nota undici giorni dopo. La società assicura di aver informato tutti i clienti coinvolti",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/25/154002865-3fcd9c14-9461-4148-a276-2f7322d36da1.jpg"
-      },
-      {
         "title": "Irpef, il taglio premia nove dirigenti su dieci e un operaio su cento. Sconto anche ai milionari",
         "link": "https://www.repubblica.it/economia/dossier/manovra-finanziaria-legge-di-bilancio/2026/12/25/news/manovra_taglio_irpef_premia_dirigenti_e_pure_milionari-425825719/?rss",
         "source": "Repubblica Economia",
@@ -232,7 +240,7 @@
         "source": "Investing.com Italia",
         "pubDate": "2026-12-25T05:33:21.000Z",
         "excerpt": "",
-        "image": "https://content-media.investing.com/news/LYNXNPEC0D0AP_M.jpg"
+        "image": "https://content-media.investing.com/news/LYNXNPEC0D0AP_L.jpg"
       },
       {
         "title": "Perché il titolo Toyo Engineering è in forte rialzo oggi?",
@@ -249,14 +257,6 @@
         "pubDate": "2026-12-25T04:24:49.000Z",
         "excerpt": "",
         "image": "https://content-media.investing.com/news/LYNXMPEB59082_M.jpg"
-      },
-      {
-        "title": "Softbank mette in pausa i piani di IPO per i data center AI",
-        "link": "https://it.investing.com/news/stock-market-news/softbank-mette-in-pausa-i-piani-di-ipo-per-i-data-center-ai-3698926",
-        "source": "Investing.com Italia",
-        "pubDate": "2026-12-25T03:52:05.000Z",
-        "excerpt": "",
-        "image": "https://content-media.investing.com/news/LYNXMPEA720CV_M.jpg"
       }
     ],
     "europa": [
@@ -269,7 +269,7 @@
         "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/27/Immagini/Ritagli/11a38faaf1e84e332bfd4b7c572a73e9b0b7c4ac-92597200-U13611126773fdT-1440x752@IlSole24Ore-Web.jpg"
       },
       {
-        "title": "Nave da guerra Usa al largo delle coste di Cuba. Il monito di Bannon",
+        "title": "Nave da guerra Usa al largo delle coste di Cuba. No dei Maga: «Visti già abbastanza conflitti»",
         "link": "https://www.ilsole24ore.com/art/nave-guerra-usa-largo-coste-cuba-AJl17JxC",
         "source": "Il Sole 24 Ore Mondo",
         "pubDate": "2026-12-26T06:49:00.000Z",
@@ -381,7 +381,7 @@
         "image": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg"
       },
       {
-        "title": "Algorhythm Holdings riceve un avviso di radiazione dal Nasdaq a seguito della mancata conformità del prezzo di offerta",
+        "title": "Algorhythm Holdings riceve un avviso di radiazione dal Nasdaq a seguito della mancata conformità al prezzo di offerta",
         "link": "https://www.investing.com/news/sec-filings/algorhythm-holdings-receives-nasdaq-delisting-notice-after-bid-price-noncompliance-93CH-5103253",
         "source": "Investing.com Eurozona",
         "pubDate": "2026-12-23T22:58:49.000Z",
@@ -392,7 +392,135 @@
     "usa": [],
     "mondo": [
       {
-        "title": "Secondo fonti mediche, sette persone sono rimaste uccise in un attacco a una scuola nella città yemenita di Taiz",
+        "title": "Il nuovo decreto di Putin per la leva obbligatoria: 286mila coscritti chiamati alle armi nel 2027",
+        "link": "https://www.repubblica.it/esteri/2026/12/26/news/nuovo_decreto_putin_leva_obbligatoria_286mila_coscritti_chiamati_armi_2027-425827146/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-26T17:51:13.000Z",
+        "excerpt": "Mosca aumenta ancora il numero dei giovani russi arruolati nell’esercito. Si tratta di una cifra superiore del 10% all’obiettivo di quest’anno (261 mila uomini) e della più alta dell’ultimo decennio, ad eccezione del 202",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/26/185040992-2767f62f-a22e-4287-8e39-295ba95ff966.jpg"
+      },
+      {
+        "title": "Oltre 7mila morti per l'epidemia di Ebola nella Repubblica Democratica del Congo",
+        "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/26/oltre-7mila-morti-per-lepidemia-di-ebola-nella-repubblica-democratica-del_6389d066-2954-4fb5-a782-6f470fea49f6.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-26T17:31:35.000Z",
+        "excerpt": "Focolaio esploso a maggio. Il conflitto nell'est del Paese ostacola i soccorsi",
+        "image": null
+      },
+      {
+        "title": "L'Iraq mette le forze di sicurezza in massima allerta dopo la minaccia delle milizie",
+        "link": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-26T17:12:19.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBP05T_L.jpg"
+      },
+      {
+        "title": "Lula annuncia che tornerà al Wef di Davos dopo 20 anni di assenza",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/lula-annuncia-che-tornera-al-wef-di-davos-dopo-20-anni-di-assenza_11ad220c-9dbe-4f78-a586-074a5ca1dae5.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-26T16:36:12.000Z",
+        "excerpt": "'Vado al vertice dei ricconi per parlare della situazione mondiale'",
+        "image": null
+      },
+      {
+        "title": "Sorpresa a Rio, una russa tra le concorrenti a regina del Carnevale",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/sorpresa-a-rio-una-russa-tra-le-concorrenti-a-regina-del-carnevale_227671bb-6fe7-4e7c-9fbf-cebb1878c5dd.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-26T16:27:39.000Z",
+        "excerpt": "I suoi video mentre balla la samba sono subito diventati virali sui social",
+        "image": null
+      },
+      {
+        "title": "Cuba, sulla nave da guerra Usa a 12 chilometri dalla costa gli elicotteri del blitz per Maduro",
+        "link": "https://www.repubblica.it/esteri/2026/12/26/news/cuba_sulla_nave_guerra_usa_elicotteri_blitz_maduro_arresto_venezuela-425826974/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-26T16:17:16.000Z",
+        "excerpt": "Sulla Uss Hershel “Woody” Williams i cavalli di battaglia della Delta Force, da sempre incaricata delle spedizioni più rischiose, che lo scorso anno si sono occupati del raid in Venezuela che ha portato all’arresto del p",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/26/171658656-e50dcd75-fbf3-4599-9379-34d2d5b94d01.jpg"
+      },
+      {
+        "title": "Missile russo sulla Finlandia, Ue e Nato certe: “Atto intenzionale per destabilizzare l’Europa”",
+        "link": "https://www.repubblica.it/esteri/2026/12/26/news/missile_russo_putin_finlandia_abbattuto_ue_nato_europa_intenzionale_elezioni-425826954/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-26T16:09:43.000Z",
+        "excerpt": "Il retroscena: i vertici dell’Unione e dell’Alleanza atlantica studiano l’episodio del 23 dicembre. Gli scenari: Mosca voleva dare un avvertimento a Helsinki e ai Baltici, punta a influenzare le elezioni nel continente. ",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/26/170736543-42f05677-2f6d-4a29-8019-23a2d63f3149.jpg"
+      },
+      {
+        "title": "Bloomberg riferisce che le navi metaniere russe si affrettano a raggiungere i porti dell'UE prima del divieto del 1° gennaio",
+        "link": "https://www.investing.com/news/commodities-news/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban-bloomberg-reports-5104159",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-26T16:04:27.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPED9C1EL_M.jpg"
+      },
+      {
+        "title": "È morto Kazuo Odachi, “l’ultimo kamikaze”: il pilota giapponese sopravvisse a 8 missioni suicide",
+        "link": "https://www.repubblica.it/esteri/2026/12/26/news/kazuo_odachi_morto_ultimo_kamikaze_pilota_sopravvisse_8_missioni_suicide_seconda_guerra_mondiale_giappone_usa-425826882/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-26T15:19:51.000Z",
+        "excerpt": "E’ deceduto a Tokyo a 99 anni a causa di una polmonite. Durante la Seconda Guerra Mondiale si iscrisse come volontario alle unità speciali d'attacco, incaricate di colpire le navi statunitensi attraverso lo schianto volo",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/26/161542881-a6190aa7-582f-4c27-87e4-f2ed543da231.jpg"
+      },
+      {
+        "title": "Brasile, il legale del figlio di Lula sarà ministro della Giustizia",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/brasile-il-legale-del-figlio-di-lula-sara-ministro-della-giustizia_35d30c8e-d3e5-4bde-9f7e-43184a61daa8.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-26T15:09:16.000Z",
+        "excerpt": "Marco Aurélio de Carvalho scelto dal presidente per il suo quarto mandato",
+        "image": null
+      },
+      {
+        "title": "Brasile, il legale del figlio di Lula sarà ministro della Giustizia",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/brasile-il-legale-del-figlio-di-lula-sara-ministro-della-giustizia_cc482972-1150-4235-bbbc-bcbfaa9a46f5.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-26T14:54:00.000Z",
+        "excerpt": "Marco Aurélio de Carvalho scelto dal presidente per il suo quarto mandato",
+        "image": null
+      },
+      {
+        "title": "Autorità saudite, 2 morti e 24 feriti a Riad dopo intercettazione missile Houthi",
+        "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/autorita-saudite-2-morti-e-24-feriti-a-riad-dopo-intercettazione-missile-houthi_ef419d7a-72cb-4c9a-a18a-c61aae5562c9.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-26T14:44:59.000Z",
+        "excerpt": "",
+        "image": null
+      },
+      {
+        "title": "Cuba, nave da guerra Usa avvistata al largo delle coste. Il presidente:“Se attaccano sarà l’inferno”",
+        "link": "https://www.repubblica.it/esteri/2026/12/26/news/cuba_nave_guerra_usa-425826176/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-26T14:41:54.000Z",
+        "excerpt": "L’agenzia Reuters ha pubblicato un video della Hershel 'Woody' Williams a 12 chilometri dalla Playa Covarrubias. Díaz-Canel chiede di intensificare le attività militari difensive",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/26/033149643-9617a44d-1452-49f6-b806-32bd39c72a7c.jpg"
+      },
+      {
+        "title": "Esercito Yemen, 7 morti e 60 feriti in raid Houthi su scuola con sfollati a Taiz",
+        "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/esercito-yemen-7-morti-e-60-feriti-in-raid-houthi-su-scuola-con-sfollati-a-taiz_f02aeab0-b933-4150-bccd-cca6abccb6fd.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-26T14:41:16.000Z",
+        "excerpt": "",
+        "image": null
+      },
+      {
+        "title": "Cosa sta succedendo a Cuba: tutto quello che c’è da sapere",
+        "link": "https://www.repubblica.it/esteri/2026/12/26/news/cuba_usa_cosa_sta_succedendo_attacco-425826805/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-26T14:32:11.000Z",
+        "excerpt": "I piani riservati, le accuse alla leadership dell’isola e le divisioni interne all’amministrazione americana",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/26/153157217-09418ff6-83f3-4eca-9e66-72a14351d074.jpg"
+      },
+      {
+        "title": "Disarmo ed elezioni: su cosa trattano Hamas e Israele con la mediazione americana",
+        "link": "https://www.repubblica.it/esteri/2026/12/26/news/hamas_israele_cessate_il_fuoco_cosa_serve-425826784/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-26T14:18:36.000Z",
+        "excerpt": "Eisenkot ha fatto arrivare un ultimatum al movimento islamista: disarmo entro 4 mesi o affrontare una nuova guerra",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/26/151824998-2e6fa2be-c6e5-4b21-8261-68c415738ad7.jpg"
+      },
+      {
+        "title": "Sette morti nell'attacco a una scuola a Taiz, nello Yemen, secondo fonti mediche",
         "link": "https://www.investing.com/news/commodities-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-5104148",
         "source": "Investing.com Commodities",
         "pubDate": "2026-12-26T13:18:04.000Z",
@@ -416,84 +544,12 @@
         "image": "https://www.repstatic.it/content/nazionale/img/2026/12/26/031052947-77e434ce-b652-4572-b33d-85d755318d05.jpg"
       },
       {
-        "title": "La milizia irachena intima ai residenti vicino all'ambasciata statunitense di allontanarsi; rafforzate le misure di sicurezza a Baghdad",
-        "link": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146",
-        "source": "Investing.com Commodities",
-        "pubDate": "2026-12-26T13:00:21.000Z",
-        "excerpt": "",
-        "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBP05T_L.jpg"
-      },
-      {
-        "title": "Cuba, nave da guerra Usa avvistata al largo delle coste. Il presidente:“Se attaccano sarà l’inferno”",
-        "link": "https://www.repubblica.it/esteri/2026/12/26/news/cuba_nave_guerra_usa-425826176/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2026-12-26T12:58:57.000Z",
-        "excerpt": "L’agenzia Reuters ha pubblicato un video della Hershel 'Woody' Williams a 12 chilometri dalla Playa Covarrubias. Díaz-Canel chiede di intensificare le attività militari difensive",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/26/033149643-9617a44d-1452-49f6-b806-32bd39c72a7c.jpg"
-      },
-      {
-        "title": "Díaz-Canel: \"Se qualcuno fa un passo falso con Cuba troverà l'inferno\"",
-        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html",
-        "source": "ANSA Mondo",
-        "pubDate": "2026-12-26T11:43:43.000Z",
-        "excerpt": "La popolazione è invitata a \"restare in allerta\" anche durante le festività",
-        "image": null
-      },
-      {
-        "title": "Brasile, San Paolo registra il suo Natale più caldo di sempre",
-        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/brasile-san-paolo-registra-il-suo-natale-piu-caldo-di-sempre_f1e59b6c-0758-4134-a728-f29314c886b5.html",
-        "source": "ANSA Mondo",
-        "pubDate": "2026-12-26T10:55:19.000Z",
-        "excerpt": "Segnati 36,6 gradi, record degli ultimi 83 anni. Allerta afa anche a Rio",
-        "image": null
-      },
-      {
-        "title": "++ Díaz-Canel, 'se qualcuno fa un passo falso con Cuba troverà l'inferno' ++",
-        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_80e26886-06b2-4902-9735-8a3b90dd4e9e.html",
-        "source": "ANSA Mondo",
-        "pubDate": "2026-12-26T10:12:46.000Z",
-        "excerpt": "Popolazione invitata a 'restare in allerta' anche durante le festività",
-        "image": null
-      },
-      {
-        "title": "Mosca, operazione speciale militare continua dopo la scadenza della tregua",
-        "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/mosca-operazione-speciale-militare-continua-dopo-la-scadenza-della-tregua_94ede4e6-83eb-45a1-9871-c5c469d23bcc.html",
-        "source": "ANSA Mondo",
-        "pubDate": "2026-12-26T09:58:32.000Z",
-        "excerpt": "Lo afferma il ministero della Difesa",
-        "image": null
-      },
-      {
-        "title": "Media, 'un morto e 13 feriti dopo i raid russi su Kiev'",
-        "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/media-un-morto-e-13-feriti-dopo-i-raid-russi-su-kiev_e49f0bf7-3835-4f9f-8329-0c70b49e7ee8.html",
-        "source": "ANSA Mondo",
-        "pubDate": "2026-12-26T08:32:54.000Z",
-        "excerpt": "Lo riferisce il Servizio statale per le emergenze",
-        "image": null
-      },
-      {
-        "title": "La Corea del Sud inizierà i lavori per la costruzione di un sottomarino a propulsione nucleare e chiede il combustibile agli Stati Uniti",
+        "title": "La Corea del Sud avvia i lavori per un sottomarino a propulsione nucleare e cerca combustibile dagli Stati Uniti",
         "link": "https://www.investing.com/news/commodities-news/south-korea-to-begin-work-on-nuclearpowered-submarine-seeks-us-fuel-5104130",
         "source": "Investing.com Commodities",
         "pubDate": "2026-12-26T04:24:23.000Z",
         "excerpt": "",
         "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBP01N_L.jpg"
-      },
-      {
-        "title": "Raid russi su Kiev, mezza città senz'acqua e almeno 11 feriti",
-        "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/raid-russi-su-kiev-mezza-citta-senzacqua-e-almeno-11-feriti_5847ee64-986e-4fd3-a912-844754583c89.html",
-        "source": "ANSA Mondo",
-        "pubDate": "2026-12-26T03:24:18.000Z",
-        "excerpt": "Sindaco, 'rubinetti a secco sulla riva sinistra e in parte della riva destra'",
-        "image": null
-      },
-      {
-        "title": "Reuters, 'nave da guerra Usa al largo delle coste di Cuba'",
-        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/reuters-nave-da-guerra-usa-al-largo-delle-coste-di-cuba_d594d40d-c673-4b55-b151-24b87a562054.html",
-        "source": "ANSA Mondo",
-        "pubDate": "2026-12-26T02:19:15.000Z",
-        "excerpt": "A 12 km dalle spiagge e a 10 ore dall'Avana. A bordo anche elicotteri",
-        "image": null
       },
       {
         "title": "La milizia irachena sostenuta dall'Iran afferma di aver attaccato una base statunitense in Kuwait",
@@ -504,60 +560,12 @@
         "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBO0HC_L.jpg"
       },
       {
-        "title": "Russia, aumentano le morti causate dall’orso bruno: i cacciatori sono al fronte contro l’Ucraina",
-        "link": "https://www.repubblica.it/esteri/2026/12/26/news/russia_aumentano_le_morti_causate_dall_orso_bruno_i_cacciatori_sono_al_fronte_contro_l_ucraina-425825981/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2026-12-25T23:01:00.000Z",
-        "excerpt": "L’animale finora gestibile è diventato pericoloso. Anche Putin si interessa alla questione",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/25/185813929-1615dd22-c434-400b-a170-2564dfd511b7.jpg"
-      },
-      {
-        "title": "Israele: disarmo di Hamas entro il 15 aprile",
-        "link": "https://www.repubblica.it/esteri/2026/12/25/news/israele_disarmo_di_hamas_entro_il_15_aprile-425826106/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2026-12-25T19:35:27.000Z",
-        "excerpt": "La data è stata stabilita da Eisenkot e Lieberman. In caso contrario, dopo quella data, l’Idf potrebbe tornare all’offensiva",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/25/203517217-7f0c5359-6376-4376-8b35-961a34a2cc21.jpg"
-      },
-      {
-        "title": "Londra, il discorso di Natale di Carlo III: “La tecnologia non eclissi la luce della nostra umanità”",
-        "link": "https://www.repubblica.it/esteri/2026/12/25/news/il_discorso_di_natale_di_carlo_iii_la_tecnologia_non_eclissi_la_luce_della_nostra_umanita-425825813/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2026-12-25T17:38:23.000Z",
-        "excerpt": "Il sovrano britannico, pur senza nominare direttamente l’Ia, ha messo in guardia dallo strapotere della tecnologia. “Ci sono valori che non possono essere scritti con un codice informatico”",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/25/183638528-b25ea056-da89-4242-a9d9-65a94cfabfd5.jpg"
-      },
-      {
         "title": "L'esercito statunitense afferma che non sono stati segnalati attacchi importanti a lungo raggio durante il cessate il fuoco in Ucraina",
         "link": "https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
         "source": "Investing.com Commodities",
         "pubDate": "2026-12-25T17:18:43.000Z",
         "excerpt": "",
         "image": "https://content-media.investing.com/news/LYNXMPEM580RJ_1200_L.jpg"
-      },
-      {
-        "title": "Da Altman a Thiel, la corsa ai bunker dei signori della Silicon Valley: “Si preparano all’Apocalisse”",
-        "link": "https://www.repubblica.it/esteri/2026/12/25/news/altman_thiel_bunker_corsa_silicon_valley-425825537/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2026-12-25T13:33:38.000Z",
-        "excerpt": "Nuova Zelanda, Hawaii e Napa Valley: i super ricchi hanno accettato l’idea che collasso climatico, sociale e geopolitico sono dietro l’angolo. E vogliono sopravvivere alla fine dell’umanità che le loro stesse aziende pot",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/25/143328449-9a49f756-a0e4-40bc-a6ba-41fcd24a9961.jpg"
-      },
-      {
-        "title": "Il Natale triste di Gaza: “Una volta musulmani e cristiani festeggiavano insieme, ora è solo dolore”",
-        "link": "https://www.repubblica.it/esteri/2026/12/25/news/il_natale_triste_di_gaza_una_volta_musulmani_e_cristiani_festeggiavano_insieme_ora_e_solo_dolore-425825288/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2026-12-25T10:15:48.000Z",
-        "excerpt": "Il dolore per la morte degli amici, la vita nelle terndopoli tra le macerie che ancora non è tornata alla normalità e il dolore per non potersi riunire con i cari a Betlemme",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/25/111513276-4fa52f3e-56d6-412c-a527-31b4ec4a4feb.jpg"
-      },
-      {
-        "title": "Alta tensione su Cuba, Cina e Russia ammoniscono Trump: “Ci saranno conseguenze a un attacco Usa”",
-        "link": "https://www.repubblica.it/esteri/2026/12/25/news/alta_tensione_su_cuba_cina_e_russia_ammoniscono_trump_ci_saranno_conseguenze_a_un_attacco_usa-425825089/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2026-12-25T09:24:17.000Z",
-        "excerpt": "Mosca e Pechino mettono in guardia Washington: “Nessun azzardo a L’Avana”. Il capo della Casa Bianca annuncia una decisione entro “due settimane” e i dem lo frenano: nessun raid senza il consenso del Congresso. Ma si tem",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/25/094914961-7c2e912a-fe4c-47ab-b088-cd595e9669f8.jpg"
       },
       {
         "title": "I prezzi dell'oro aumentano con il calo del dollaro, gli investitori valutano le prospettive di inflazione negli Stati Uniti",
@@ -574,80 +582,72 @@
         "pubDate": "2026-12-24T20:06:18.000Z",
         "excerpt": "",
         "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBN02S_L.jpg"
-      },
-      {
-        "title": "I senatori statunitensi chiedono all'EPA di riassegnare i volumi di biocarburanti persi a causa delle deroghe alle raffinerie",
-        "link": "https://www.investing.com/news/commodities-news/us-senators-press-epa-to-reallocate-biofuel-volumes-lost-to-refinery-waivers-5103979",
-        "source": "Investing.com Commodities",
-        "pubDate": "2026-12-24T19:30:37.000Z",
-        "excerpt": "",
-        "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBN0XF_L.jpg"
       }
     ]
   },
   "attualita": [
     {
-      "title": "Maxi rissa nel cuore della movida di corso Como: grave ventiduenne investito dall’auto dei “rivali”",
-      "link": "https://milano.repubblica.it/cronaca/2026/12/26/news/maxi_rissa_movida_corso_como_milano_grave_ventiduenne_investito-425826746/",
+      "title": "Bisio e Siani, i trionfatori di Natale: “Altro che Avengers, ci siamo svegliati ed eravamo Zalone”",
+      "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/26/news/claudio_bisio_alessandro_siani_bentornati_al_sud_film_natale-425827154/",
       "source": "Repubblica",
-      "pubDate": "2026-12-26T12:58:28.000Z",
-      "excerpt": "Violenta lite all’alba tra sette giovani tra i 20 e i 27 anni, arrivati dalle province di Novara e Varese: la vittima è stata travolta da una Opel guidata da un ragazzo che cercava di scappare dopo lo scontro fisico",
+      "pubDate": "2026-12-26T17:57:11.000Z",
+      "excerpt": "“Bentornati al Sud” il 25 dicembre ha battuto tutti i concorrenti. Qui i due mattatori del film commentano il risultato. E svelano la formula della comicità: “I nostri modelli? Dario Fo e Jerry Lewis”",
       "image": null
     },
     {
-      "title": "Pistoia, trovato morto in casa Jonatan Bartoletti, il fantino “Scompiglio” del Palio di Siena",
-      "link": "https://firenze.repubblica.it/cronaca/2026/12/26/news/palio_siena_morto_jonatan_bartoletti_scompiglio-425826668/",
+      "title": "Il nuovo decreto di Putin per la leva obbligatoria: 286mila coscritti chiamati alle armi nel 2027",
+      "link": "https://www.repubblica.it/esteri/2026/12/26/news/nuovo_decreto_putin_leva_obbligatoria_286mila_coscritti_chiamati_armi_2027-425827146/",
       "source": "Repubblica",
-      "pubDate": "2026-12-26T11:46:19.000Z",
-      "excerpt": "Aveva 45 anni. Ancora da chiarire le cause del decesso. Cinque volte vincitore, nel 2016 aveva firmato il doppio successo consecutivo con la Lupa",
+      "pubDate": "2026-12-26T17:51:13.000Z",
+      "excerpt": "Mosca aumenta ancora il numero dei giovani russi arruolati nell’esercito. Si tratta di una cifra superiore del 10% all’obiettivo di quest’anno (261 mila uomini) e della più alta dell’ultimo decennio, ad eccezione del 202",
       "image": null
     },
     {
-      "title": "A Natale Siani e Bisio trionfano sugli Avengers. E Jumanji si prende il secondo posto",
-      "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/26/news/cinema_natale_boxoffice_benvenuti_al_sud_avengers_doomsday_jumanji-425826663/",
+      "title": "Galloppa: “Gattuso è un’ispirazione. Il mio Modena sembra un romanzo, così ho superato il dolore”",
+      "link": "https://www.repubblica.it/sport/calcio/2026/12/26/news/galloppa_intervista_modena_palermo_gattuso-425826996/",
       "source": "Repubblica",
-      "pubDate": "2026-12-26T11:44:20.000Z",
-      "excerpt": "La classifica al cinema premia “Bentornati al Sud”, quarto è Milani con “Salute!” e quinto il film di Ozpetek",
+      "pubDate": "2026-12-26T16:25:11.000Z",
+      "excerpt": "Intervista al tecnico dei canarini, protagonisti di una grande prima parte di stagione: “Non potevo immaginare un esordio migliore”. Domenica lo scontro diretto con il Palermo per il titolo di campione d'inverno in Serie",
       "image": null
     },
     {
-      "title": "Aggredito e rapinato dal branco davanti alla stazione Termini: ricoverato in codice rosso",
-      "link": "https://roma.repubblica.it/cronaca/2026/12/26/news/aggressione_rapina_davanti_stazione_termini_grave_studente_palestinese-425826579/",
+      "title": "Cuba, sulla nave da guerra Usa a 12 chilometri dalla costa gli elicotteri del blitz per Maduro",
+      "link": "https://www.repubblica.it/esteri/2026/12/26/news/cuba_sulla_nave_guerra_usa_elicotteri_blitz_maduro_arresto_venezuela-425826974/",
       "source": "Repubblica",
-      "pubDate": "2026-12-26T11:04:37.000Z",
-      "excerpt": "Caccia a un gruppo di giovani probabilmente di nazionalità nordafricana. Con la vittima, un 19enne di nazionalità palestinese, c’era anche la fidanzata che non è stata colpita",
+      "pubDate": "2026-12-26T16:17:16.000Z",
+      "excerpt": "Sulla Uss Hershel “Woody” Williams i cavalli di battaglia della Delta Force, da sempre incaricata delle spedizioni più rischiose, che lo scorso anno si sono occupati del raid in Venezuela che ha portato all’arresto del p",
       "image": null
     },
     {
-      "title": "Premier League, è il Boxing Day: sette partite, dove vederle e la storia della tradizione inglese",
-      "link": "https://www.repubblica.it/sport/calcio/2026/12/26/news/boxing_day_premier_league_dove_vedere_tv-425826529/",
+      "title": "Missile russo sulla Finlandia, Ue e Nato certe: “Atto intenzionale per destabilizzare l’Europa”",
+      "link": "https://www.repubblica.it/esteri/2026/12/26/news/missile_russo_putin_finlandia_abbattuto_ue_nato_europa_intenzionale_elezioni-425826954/",
       "source": "Repubblica",
-      "pubDate": "2026-12-26T10:33:35.000Z",
-      "excerpt": "Il calcio inglese non si ferma per le feste. Liverpool e Manchester City protagonisti di una giornata di calcio in diretta tv. Le origini della ricorrenza e il leggendario 26 dicembre 1963, quando in dieci partite furono",
+      "pubDate": "2026-12-26T16:08:17.000Z",
+      "excerpt": "Il retroscena: i vertici dell’Unione e dell’Alleanza atlantica studiano l’episodio del 23 dicembre. Gli scenari: Mosca voleva dare un avvertimento a Helsinki e ai Baltici, punta a influenzare le elezioni. Nel mirino fors",
       "image": null
     },
     {
-      "title": "Trovato con una pistola spara-silicone nella testa: uomo di 51 anni è in coma al Niguarda",
-      "link": "https://milano.repubblica.it/cronaca/2026/12/26/news/ferito_pistola_spara_silicone_niguarda-425826514/",
+      "title": "L’accoltellamento a Termini, la vittima: “Volevano solo farmi del male, non andrò via dall’Italia”",
+      "link": "https://roma.repubblica.it/cronaca/2026/12/26/news/roma_accoltellato_termini_studente_palestinese-425826916/",
       "source": "Repubblica",
-      "pubDate": "2026-12-26T10:16:39.000Z",
-      "excerpt": "Il ferito soccorso ieri sera in via Saccardo, al quartiere Lambrate: è stato operato d’urgenza, indaga la polizia",
+      "pubDate": "2026-12-26T15:39:28.000Z",
+      "excerpt": "“Erano in 12, uno mi ha spinto e ho reagito. Da quel momento mi hanno aggredito e ferito”. Uno di loro l’aveva visto in strada poco prima",
       "image": null
     },
     {
-      "title": "Il costo troppo alto degli “idioti” sul lavoro: si perdono 2,7 miliardi al giorno per inciviltà",
-      "link": "https://www.repubblica.it/economia/2026/12/26/news/il_costo_troppo_alto_degli_idioti_sul_lavoro_si_perdono_27_miliardi_al_giorno_per_incivilta-425826502/",
+      "title": "Nel nuovo presepe laico, il profugo è il quarto dei Re Magi in arrivo dall’Oriente",
+      "link": "https://www.repubblica.it/cultura/2026/12/26/news/il_nuovo_presepe_viola_ardone_il_quarto_re_profugo-425826873/",
       "source": "Repubblica",
-      "pubDate": "2026-12-26T10:03:27.000Z",
-      "excerpt": "Una ricerca dimostra come evitare un dipendente problematico, in particolare un arrogante in ruoli apicali, vale il doppio rispetto al guadagno ottenibile assumendo una superstar",
+      "pubDate": "2026-12-26T15:15:02.000Z",
+      "excerpt": "L’esule è il protagonista della seconda puntata della serie che la scrittrice dedica alle figure degli umili e degli ultimi, lasciati ai margini del racconto nella nostra contemporaneità",
       "image": null
     },
     {
-      "title": "Anpi, malumore nell'associazione partigiani per la riconferma di Pagliarulo presidente",
-      "link": "https://www.repubblica.it/politica/2026/12/26/news/anpi_pagliarulo_presidente_malumore_associazione_partigiani-425826476/",
+      "title": "La strage di Cicciano, quando Carmela De Stefano sterminò la famiglia col diserbante: “Mi odiavano”",
+      "link": "https://www.repubblica.it/cronaca/2026/12/26/news/delitti_veleno_cicciano_diserbante_carmela_de_stefano-425826852/",
       "source": "Repubblica",
-      "pubDate": "2026-12-26T09:46:05.000Z",
-      "excerpt": "Alla guida dal 2020, ora deve fare i conti con contestazioni di natura diversa, sia sul piano della linea politica sia su quello della democrazia interna",
+      "pubDate": "2026-12-26T15:07:22.000Z",
+      "excerpt": "Pasqua 1989, in un paese del napoletano una decina di persone, tutti parenti, vengono ricoverati dopo essere stati avvelenati con il paraquat. Psicosi tra i cittadini prima di scoprire un unico disegno criminale",
       "image": null
     },
     {
@@ -717,67 +717,67 @@
   ],
   "sport": [
     {
-      "title": "Sci: Cdm; caldo a Bormio, prova libera dimezzata con Franzoni terzo",
-      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/26/sci-cdm-caldo-a-bormio-prova-libera-dimezzata-con-franzoni-terzo_daca9fd5-6c51-4793-b02e-aee3203c3657.html",
+      "title": "Calciomercato: da Sancho a Icardi, gli svincolati in cerca di una maglia",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/ansa-focus-da-sancho-a-icardi-gli-svincolati-in-cerca-di-una-maglia_219b868d-a5aa-4e81-bf7d-b04fef841fd5.html",
       "source": "ANSA Sport",
-      "pubDate": "2026-12-26T12:38:58.000Z",
-      "excerpt": "Il piu' veloce e' stato il quotatissimo svizzero Franjio von Allmen",
+      "pubDate": "2026-12-26T17:55:13.000Z",
+      "excerpt": "Nella lista dei giocatori senza contratto anche Pogba, Benzema e Sterling",
       "image": null
     },
     {
-      "title": "Tennis: The Six, Andreeva ferma Swiatek e va in finale con Sabalenka",
-      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/26/tennis-the-six-andreeva-ferma-swiatek-e-va-in-finale-con-sabalenka_561403e5-9ec7-4c04-a9d6-a2b297051324.html",
+      "title": "Premier League: il Tottenham di De Zerbi torna a vincere dopo quasi un mese",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/premier-il-tottenham-di-de-zerbi-torna-a-vincere-dopo-quasi-un-mese_ac5819af-c8df-442b-954f-c8429ffa07bb.html",
       "source": "ANSA Sport",
-      "pubDate": "2026-12-26T12:16:28.000Z",
-      "excerpt": "Russa vince in due set 6-4 6-3",
+      "pubDate": "2026-12-26T17:44:19.000Z",
+      "excerpt": "Il Brighton ne fa 4 al Fulham e sale momentaneamente al secondo posto",
       "image": null
     },
     {
-      "title": "Tennis: niente Australian Open per Draper",
-      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/26/tennis-niente-australian-open-per-draper_96bc71b1-12d5-47fe-b327-03e9433777b2.html",
+      "title": "Premier League: Aston Villa-Leeds 2-0, autogol surreale di Gruev da 30 metri",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/calcio-aston-villa-leeds-2-0-autogol-surreale-di-gruev-da-30-metri_3e8bace3-24a2-4504-88a0-ef47a1b869cb.html",
       "source": "ANSA Sport",
-      "pubDate": "2026-12-26T11:50:51.000Z",
-      "excerpt": "Britannico non parteciperà a qualificazioni che scattano l'11 gennaio a Melbourne Park",
+      "pubDate": "2026-12-26T17:34:07.000Z",
+      "excerpt": "Nelle sfide delle 15, vittoria del Tottenham (1-0 sul Bournemouth) e successi in trasferta del Sunderland (2-0 in casa dell'Everton) e del Brighton (4-0 al Fulham). 0-0 tra Ipswich e Brentford",
       "image": null
     },
     {
-      "title": "Walter Mazzarri esonerato dall'Iraklis in Grecia",
-      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/walter-mazzarri-esonerato-dalliraklis-in-grecia_ba059e64-4bc7-46b6-8587-9dbd5af751ef.html",
+      "title": "Lecce: ufficiale l'arrivo in panchina di Calabro",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/lecce-ufficiale-larrivo-in-panchina-di-calabro_c65efbd4-ac50-4797-9505-0fbb8dbc97d6.html",
       "source": "ANSA Sport",
-      "pubDate": "2026-12-26T11:50:16.000Z",
-      "excerpt": "Fatali per l'allenatore italiano le ultime tre sconfitte consecutive",
+      "pubDate": "2026-12-26T17:25:15.000Z",
+      "excerpt": "Contratto sino a giugno 2028 per il nuovo tecnico, Del Rosso il vice",
       "image": null
     },
     {
-      "title": "Serie B: il derby campano Avellino-Juve Stabia apre il 19mo turno",
-      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/serie-b-il-derby-campano-avellino-juve-stabia-apre-il-19mo-turno_ad0d44f0-a065-44f4-ac80-e4c31b846e42.html",
+      "title": "Pranzi di Natale una trappola per i colossi Nfl, multa per ogni chilo di troppo",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/26/pranzi-di-natale-una-trappola-per-i-colossi-nfl-multa-per-ogni_80055097-454b-4e75-83e5-1ca6ad58e9bc.html",
       "source": "ANSA Sport",
-      "pubDate": "2026-12-26T10:28:57.000Z",
-      "excerpt": "Scontro al vertice domenica alle 12.30 tra Modena e Palermo",
+      "pubDate": "2026-12-26T17:19:21.000Z",
+      "excerpt": "Regole precise nella lega di football per rispettare il peso forma anche durante le feste",
       "image": null
     },
     {
-      "title": "La Premier League in campo per il Boxing Day",
-      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/la-premier-league-in-campo-per-il-boxing-day_7a8d2a4d-e0a8-48d3-8e42-a0c1cab93ac1.html",
+      "title": "Ciclocross: Casasola non si ferma più, a Gavere la 5/a vittoria di fila in cdm",
+      "link": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/26/ciclocross-casasola-non-si-ferma-piu-a-gavere-la-5a-vittoria-di-fila-in-cdm_5fcc2dce-4ccb-48c7-a101-0c2e18c5f4f8.html",
       "source": "ANSA Sport",
-      "pubDate": "2026-12-26T10:17:41.000Z",
-      "excerpt": "Apre il 17mo turno Aston Villa-Leeds, la capolista Arsenal chiude domenica sera in casa del Crystal Palace",
+      "pubDate": "2026-12-26T16:10:13.000Z",
+      "excerpt": "La friulana allunga in testa alla classifica. Tra gli uomini si impone van der Poel",
       "image": null
     },
     {
-      "title": "Basket: Nba, LeBron torna in casa dei Lakers da avversario e tifosi lo fischiano",
-      "link": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/26/basket-nba-lebron-torna-in-casa-dei-lakers-da-avversario-e-tifosi-lo-fischiano_983d50fe-57f3-40d4-984a-a146252270ce.html",
+      "title": "Serie A: Antonio Calabro nuovo tecnico Lecce, si attende l'ufficialità da parte club",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/calcio-antonio-calabro-nuovo-tecnico-lecce-si-attende-lufficialita-da-parte-club_aa32962a-3c6f-4df6-bf36-55c9b33d5438.html",
       "source": "ANSA Sport",
-      "pubDate": "2026-12-26T10:04:24.000Z",
-      "excerpt": "L'ex Los Angeles è protagonista della vittoria dei suoi Sixers con una prova da 24 punti",
+      "pubDate": "2026-12-26T15:39:15.000Z",
+      "excerpt": "Pronto un contratto sino a giugno 2028. Del Rosso vice",
       "image": null
     },
     {
-      "title": "Tennis: The Six, Sabalenka rimonta Rybakina e va in finale",
-      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/26/tennis-the-six-sabalenka-rimonta-rybakina-e-va-in-finale_c1a5a915-800c-4a63-8a11-dcb5766e5b24.html",
+      "title": "Tennis: Six Kings Slam, si parte con Musetti-Medvedev e Zverev-Ruud",
+      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/26/tennis-six-kings-slam-si-parte-con-musetti-medvedev-e-zverev-ruud_1d460978-e71c-4841-9ead-cf00968a0f5c.html",
       "source": "ANSA Sport",
-      "pubDate": "2026-12-26T09:33:12.000Z",
-      "excerpt": "Il montepremi annunciato è di 1,1 milioni di dollari",
+      "pubDate": "2026-12-26T15:13:14.000Z",
+      "excerpt": "L'azzurro sfida il russo, già battuto negli ottavi a Roma lo scorso anno",
       "image": null
     }
   ]
