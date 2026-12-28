@@ -1,0 +1,777 @@
+{
+  "date": "2026-12-28",
+  "label": "lun 28/12",
+  "finanza": {
+    "italia": [
+      {
+        "title": "Addio ad Alessandro Falciai, ex presidente del Monte Paschi di Siena",
+        "link": "https://www.repubblica.it/economia/2026/12/27/news/morto_alessandro_falciai_mps_mediaset-425829451/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-28T00:26:56.000Z",
+        "excerpt": "Il manager trovato senza vita nel box della sua casa romana. Tra le ipotesi, c’è quella del suicidio. La Procura nomina un consulente per ricostruire l’accaduto. La sua carriera tra Mediaset e le banche",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/27/235732631-40e75642-8f4f-4739-8bb3-394a1404e71f.jpg"
+      },
+      {
+        "title": "SMFG del Giappone acquisirà Yes Bank India per 8,1 mld di dollari",
+        "link": "https://it.investing.com/news/stock-market-news/smfg-del-giappone-acquisira-yes-bank-india-per-81-mld-di-dollari-3699037",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-28T00:18:16.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXNPEB6R0AQ_M.jpg"
+      },
+      {
+        "title": "Filosofi, storici e linguisti: ecco chi sono i precari che addestrano l’intelligenza artificiale",
+        "link": "https://milano.repubblica.it/cronaca/2026/12/28/news/addestratori_intelligenza_artificiale_chi_sono_precari_professionisti-425829397/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-28T00:00:00.000Z",
+        "excerpt": "Fino a 100 euro all’ora per i professionisti che insegnano agli agenti a trattare con gli umani: “Il colloquio lo fa il chatbot”. In prima fila professori e ricercatori",
+        "image": "https://www.repstatic.it/content/localirep/img/rep-milano/2026/12/27/221144502-707d0ef0-6625-49da-b49b-ac36a195aad7.jpg"
+      },
+      {
+        "title": "Manovra, il Senato va di corsa: inutili 1200 emendamenti",
+        "link": "https://www.repubblica.it/economia/2026/12/28/news/manovra_senato_emendamenti_fiducia-425829266/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-28T00:00:00.000Z",
+        "excerpt": "Un giorno in commissione Bilancio: impossibile esaminare le proposte di modifica. Borghi (Lega) critica la procedura accelerata: “Bisogna tornare alla terza lettura”. Il governo porrà la fiducia",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/27/211903893-9cce54f4-726c-4b28-a6dd-8fe5672de24b.jpg"
+      },
+      {
+        "title": "Manovra, conto da 26 miliardi. Giovani, famiglie, casa: tutte le misure 2027",
+        "link": "https://www.repubblica.it/economia/2026/12/28/news/manovra_legge_bilancio_misure-425829235/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-28T00:00:00.000Z",
+        "excerpt": "L’ultima legge di Bilancio del governo Meloni tra nuove imposte e risparmi fiscali. Il carico dell’inflazione su redditi e pensioni",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/27/205708596-5ff13cb7-0c1c-4766-8075-58cb003b8634.jpg"
+      },
+      {
+        "title": "Contratti scaduti, mini aumento. Beffati i lavoratori della sanità per fare un favore a Angelucci",
+        "link": "https://www.repubblica.it/economia/2026/12/28/news/contratti_scaduti_mini_scatto_inflazione_esclusa_sanita_privata-425829148/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-28T00:00:00.000Z",
+        "excerpt": "Ai settori senza rinnovo restituita metà inflazione, non ai sociosanitari. E le Regioni chiedono al governo di eliminare gli accrediti",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/27/201951683-95496d02-aa90-435c-9b70-a62b0333a85a.jpg"
+      },
+      {
+        "title": "I futures USA scendono mentre Trump lascia passare la legge sui chip AI per la Cina",
+        "link": "https://it.investing.com/news/stock-market-news/i-futures-usa-scendono-mentre-trump-lascia-passare-la-legge-sui-chip-ai-per-la-cina-3699034",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-27T23:42:02.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEM531LT_1200_L.jpg"
+      },
+      {
+        "title": "E' morto Alessandro Falciai, l'ex presidente di Mps si è tolto la vita a Roma",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/27/e-morto-alessandro-falciai-lex-presidente-di-mps-si-e-tolto-la-vita-a-roma_e487069a-0392-48e0-af11-ed324b1d5847.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-27T23:16:56.000Z",
+        "excerpt": "Manager 65enne aveva guidato la banca dal novembre 2016 a fine 2017",
+        "image": null
+      },
+      {
+        "title": "Titoli di Stato, per il 2027 domina la cautela",
+        "link": "https://www.repubblica.it/economia/2026/12/28/news/titoli_stato_previsioni_2027_usa_europa-425818771/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-27T23:00:00.000Z",
+        "excerpt": "In un quadro nel quale prevale l’incertezza, gli esperti si dividono sulle obbligazioni pubbliche europee e statunitensi. Ma tutti descrivono la Francia come osservata speciale nell’anno delle elezioni",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/22/175232894-74e118a0-2992-4313-a593-5a3015f30074.jpg"
+      },
+      {
+        "title": "Google introduce protezioni per Gemini contro i rischi di crittografia",
+        "link": "https://it.investing.com/news/stock-market-news/google-introduce-protezioni-per-gemini-contro-i-rischi-di-crittografia-3699031",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-27T22:30:09.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXNPEB6208D_M.jpg"
+      },
+      {
+        "title": "Trump non firmerà il disegno di legge sui chip cinesi, ma lo lascerà diventare legge",
+        "link": "https://it.investing.com/news/stock-market-news/trump-non-firmera-il-disegno-di-legge-sui-chip-per-la-cina-ma-lo-lascera-diventare-legge-3699029",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-27T22:16:04.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXNPEMAP0XO_1200_L.jpg"
+      },
+      {
+        "title": "La manovra approda al Senato, voto finale entro martedì In commissione ",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-27T20:15:40.000Z",
+        "excerpt": "1.200 emendamenti delle opposizioni. Pd: 'È la legge della resa'",
+        "image": null
+      },
+      {
+        "title": "Dompé: “Giovani e tech gli investimenti obbligati. L’Europa ha potenzialità”",
+        "link": "https://www.repubblica.it/economia/2026/12/27/news/dompe_intervista-425829222/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-27T19:52:39.000Z",
+        "excerpt": "L’imprenditore farmaceutico: “L’intelligenza artificiale nella ricerca è un’opportunità. Gli italiani si distinguono per capacità e passione”",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/27/205227346-0e7e61c0-6eeb-43a7-86dd-55aeaab87957.jpg"
+      },
+      {
+        "title": "Election day off-limits per i fuorisede, correzione in arrivo",
+        "link": "https://www.ilsole24ore.com/art/election-day-off-limits-i-fuorisede-correzione-arrivo-AJtVLNyC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-27T19:08:26.000Z",
+        "excerpt": "A pochi giorni dalla scadenza per iscriversi alle apposite liste, un ordine del giorno di Fdi collegato alla manovra impegna il governo a introdurre nel primo provvedimento utile una finestra per la “revoca”",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/28/Immagini/Ritagli/Imagoeconomica_1802187-U08744003770RpI-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Tornare e poi partire, senza mai lasciare l’isola. La parabola del sassofonista Enzo Favata",
+        "link": "https://www.ilsole24ore.com/art/tornare-e-poi-partire-senza-mai-lasciare-l-isola-parabola-sassofonista-enzo-favata-AJ5ASXjC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-27T17:46:44.000Z",
+        "excerpt": "Tornare e poi ripartire. Senza mai spezzare quel filo che unisce alla terra e a quel senso di appartenenza che si trasforma in una perenne fonte di ispirazione. Enzo Favata,...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/11/Immagini/Ritagli/qqq-U50206043476vOw-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "BofA individua 5 opportunità di mercato con i cambiamenti demografici USA",
+        "link": "https://it.investing.com/news/stock-market-news/bofa-individua-5-opportunita-di-mercato-con-i-cambiamenti-demografici-usa-3699026",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-27T17:34:52.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEB0M0CA_M.jpg"
+      },
+      {
+        "title": "Singapore mette all’asta la refurtiva di lusso: incassi milionari da borse Hermès e gioielli Bulgari",
+        "link": "https://www.repubblica.it/economia/2026/12/27/news/singapore_mette_all_asta_la_refurtiva_di_lusso_incassi_milionari_da_borse_hermes_e_gioielli_bulgari-425828711/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-27T16:48:50.000Z",
+        "excerpt": "Il governo – che due anni fa ha sventato una maxiorganizzazione criminale cinese di gioco d’azzardo – adesso valorizza i 3 miliardi di beni sequestrati a favore di tutti i cittadini",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/27/174633041-197ca551-9272-4bfa-8aa4-e5a411bfde35.jpg"
+      },
+      {
+        "title": "Perché Piper Sandler prevede una sorpresa nel mercato immobiliare nel 2027",
+        "link": "https://it.investing.com/news/stock-market-news/perche-piper-sandler-prevede-una-sorpresa-nel-mercato-immobiliare-nel-2027-3699025",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-27T16:35:15.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEB4J0G2_M.jpg"
+      },
+      {
+        "title": "Dalla carta d’identità agli e-book, tutte le proroghe di fine anno",
+        "link": "https://www.ilsole24ore.com/art/dalla-carta-d-identita-e-book-tutte-proroghe-fine-anno-AJcyi5xC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-27T16:28:32.000Z",
+        "excerpt": "Nel testo anche multe stradali bloccate, scudo penale per medici e sanitari e rinvio a fine anno per gli adeguamenti degli stipendi dei magistrati. Novità inoltre per contratti a termine e imprese.",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/28/Immagini/Ritagli/ilsolematera_20261227111731158_8cba7df0d2aa5bbc89d20d5e6909d616-U33561030278EbR-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Bank of America sceglie i migliori titoli dei Beni di consumo di base USA per il 2027",
+        "link": "https://it.investing.com/news/stock-market-news/bank-of-america-sceglie-i-migliori-titoli-dei-beni-di-consumo-di-base-usa-per-il-2027-3699023",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-27T16:26:26.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEB0Q0L6_M.jpg"
+      },
+      {
+        "title": "Famiglie, imprese, lavoro e sanità: ecco la manovra",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/27/famiglie-imprese-lavoro-e-sanita-ecco-la-manovra_9b86ec09-cb1a-47d5-8964-2de060d5ad94.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-27T15:41:54.000Z",
+        "excerpt": "Dal bollo auto al credito d'imposta per l'Ia, dal bonus Maroni ai fondi per l'Alzheimer",
+        "image": null
+      },
+      {
+        "title": "Fondazione Fincantieri pubblica secondo volume della Storia della navalmeccanica",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/27/fondazione-fincantieri-pubblica-secondo-volume-della-storia-della-navalmeccanica_f06ec93f-ede4-42b8-830a-0edf7a4c3416.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-27T15:35:52.000Z",
+        "excerpt": "Dal primo conflitto mondiale alla crisi del '29 (1914-1932), edito da Laterza",
+        "image": null
+      },
+      {
+        "title": "Piantedosi: «Con governo Meloni sbarchi crollati dell’80%»",
+        "link": "https://www.ilsole24ore.com/art/piantedosi-con-governo-meloni-sbarchi-crollati-dell-80percento-AJNOpDyC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-27T13:50:31.000Z",
+        "excerpt": "Il ministro dell’Interno ha detto anche che sono stati rimpatriati oltre 9mila soggetti pericolosi. Nel 2026 reati calati del 6,3% rispetto all’anno scorso.",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/28/Immagini/Ritagli/ca5eeb826ba125768410824925fc3f7e-U60041551038VUE-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Codacons: \"I saldi invernali rischiano il flop, pesano inflazione e vendite online\"",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/27/codacons-i-saldi-invernali-rischiano-il-flop-pesano-inflazione-e-vendite-online_5efe6b5a-d666-493b-b60c-c1df5aa7119e.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-27T12:41:42.000Z",
+        "excerpt": "Giro d'affari sotto i 4,6 miliardi del 2026",
+        "image": null
+      },
+      {
+        "title": "Ex Ilva salva la fornitura di gas e stipula un nuovo contratto con Eni",
+        "link": "https://www.ilsole24ore.com/art/ex-ilva-salva-fornitura-gas-e-stipula-nuovo-contratto-eni-AJtLbAyC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-27T12:35:00.000Z",
+        "excerpt": "Dopo che il Consiglio di Stato ha respinto il ricorso dell’azienda e accolto le tesi di Arera, il siderurgico era a un passo dall’interruzione del flusso da parte di Snam Rete Gas. Scongiurato il blocco del treno nastri ",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/28/Immagini/Ritagli/AdobeStock_732637434-U03133707163Eho-1440x752@IlSole24Ore-Web-U75143056056DId-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Tot, da costituzione società a conto aziendale in un unico percorso",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/27/tot-da-costituzione-societa-a-conto-aziendale-in-un-unico-percorso_28ab0d30-4708-4018-b5cd-7386f8385353.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-27T12:26:09.000Z",
+        "excerpt": "Fintech lancia servizio online per semplificare apertura Srl o società",
+        "image": null
+      },
+      {
+        "title": "Fismo-Confesercenti, caos pre-saldi, online e sui social si aggirano i divieti",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/27/fismo-confesercenti-caos-pre-saldi-online-e-sui-social-si-aggirano-i-divieti_23df6eb2-1a52-418a-874f-1f1b4353bf9a.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-27T10:39:16.000Z",
+        "excerpt": "Sottratte vendite fino a 500 milioo di euro",
+        "image": null
+      },
+      {
+        "title": "Addio a Ernesto Colnago, con le sue bici hanno vinto i più grandi",
+        "link": "https://www.ilsole24ore.com/art/addio-ernesto-colnago-le-sue-bici-hanno-vinto-piu-grandi-AJ5ft5xC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-27T09:34:00.000Z",
+        "excerpt": "È morto a 94 l’artigiano e imprenditore che ha cambiato il modo di fare le biciclette d’alta gamma",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/28/Immagini/Ritagli/Imagoeconomica_1693746-U47227537230gSf-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Premi di produttività per 6,2 milioni di lavoratori ",
+        "link": "https://www.ilsole24ore.com/art/premi-produttivita-62-milioni-lavoratori-AJbSG4xC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-27T08:58:50.000Z",
+        "excerpt": "Spinta dal fisco light: tra ottobre e dicembre un milione di addetti in più (24%). Premio medio di 1.647,40 euro. In crescita (+16%) gli accordi di welfare. Calderone: «Risultati concreti».",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/28/Immagini/Ritagli/AdobeStock_60464103-U84226578277mJQ-1440x752@IlSole24Ore-Web.jpeg"
+      },
+      {
+        "title": "UBS individua i migliori titoli biotech small e mid-cap per il 2027",
+        "link": "https://it.investing.com/news/stock-market-news/ubs-individua-i-migliori-titoli-biotech-small-e-midcap-per-il-2027-3699015",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-27T08:04:11.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/BioNTech_800x533_L_1622636705.jpg"
+      },
+      {
+        "title": "Kiev: decreto sì, armi forse. Imbarazzo del Pd sul voto",
+        "link": "https://www.ilsole24ore.com/art/kiev-decreto-si-armi-forse-imbarazzo-pd-voto-AJbhmkxC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-26T19:42:38.000Z",
+        "excerpt": "Il decreto sì, le armi ni. Martedì 29 dicembre è atteso in Consiglio dei ministri, l’ultimo dell’anno e ultima fatica del governo Meloni prima di qualche giorno di pausa, il...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/27/Immagini/Ritagli/ilsolematera_20261226203414109_699406495c498b43295bd1566fbd27ed-U18030226722SIs-1440x752@IlSole24Ore-Web.jpg"
+      }
+    ],
+    "europa": [
+      {
+        "title": "Casa Bianca: con stretta a export chip inevitabile un attacco della Cina a Taiwan",
+        "link": "https://www.ilsole24ore.com/art/casa-bianca-stretta-export-chip-inevitabile-attacco-cina-taiwan-AJwroOyC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-27T20:02:15.000Z",
+        "excerpt": "La Casa Bianca ha avvertito i repubblicani del Congresso che le norme che limitano l’esportazioni di chip rendono “inevitabile” un attacco della Cina contro Taiwan. Lo...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/28/Immagini/Ritagli/2026-12-27T101259Z_1199040957_RC2I8PA9TDFW_RTRMADP_5_CHINA-USA-TRADE-U48654140624Kgx-1440x752@IlSole24Ore-Web.JPG"
+      },
+      {
+        "title": "A Parigi chiudono gli storici grandi magazzini Bhv",
+        "link": "https://www.ilsole24ore.com/art/a-parigi-chiudono-storici-grandi-magazzini-bhv-AJhBc7xC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-27T10:40:00.000Z",
+        "excerpt": "Il Bhv Marais, emblematico grande magazzino parigino, e il Bhv Parly 2, nell’hinterland di Parigi, chiuderanno definitivamente le porte oggi, dopo 170 anni di attività, a causa della mancanza di...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/28/Immagini/Ritagli/1203624-une-greve-au-bhv-contre-l-arrivee-de-shein-U20487444782uKR-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Saicic eletto presidente della Serbia con l’83,7% dei voti",
+        "link": "https://www.ilsole24ore.com/art/serbia-oggi-voto-le-elezioni-presidenziali-candidati-AJxhV4xC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-27T08:54:00.000Z",
+        "excerpt": "Il candidato della Lista Studentesca, Radomir Saičić, è stato eletto presidente della Serbia con l’83,7% dei voti: si tratta delle prime proiezioni lette in Tv dal direttore della Crta, la...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/28/Immagini/Ritagli/a7d72217092f9b5fc42355dc679bdfda-U22388713732pnJ-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Il Congresso mette in guardia Trump su Cuba: «Non è una minaccia imminente»",
+        "link": "https://www.ilsole24ore.com/art/il-congresso-mette-guardia-trump-cuba-non-e-minaccia-imminente-AJGnN3xC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-27T08:18:00.000Z",
+        "excerpt": "«Un raid preventivo deve essere approvato dal Congresso a meno che non ci sia un’imminente minaccia contro gli Stati Uniti», ha avvertito il senatore repubblicano Bill Cassidy",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/28/Immagini/Ritagli/2026-12-26T055813Z_1807321151_RC2BFPACF8Z6_RTRMADP_5_USA-DEFENCE-CUBA-U82133126876BBR-1440x752@IlSole24Ore-Web.JPG"
+      },
+      {
+        "title": "Russia, aumentano gli attacchi degli orsi: «I cacciatori sono al fronte in Ucraina»",
+        "link": "https://www.ilsole24ore.com/art/russia-aumentano-attacchi-orsi-i-cacciatori-sono-fronte-ucraina-AJae8PxC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-26T10:40:55.000Z",
+        "excerpt": "In Russia cresce il numero degli attacchi mortali degli orsi. Dalla primavera a oggi si registrano 35 vittime, almeno il doppio rispetto alla media annuale. Tra le cause individuate dagli...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/27/Immagini/Ritagli/11a38faaf1e84e332bfd4b7c572a73e9b0b7c4ac-92597200-U13611126773fdT-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Nave da guerra Usa al largo delle coste di Cuba. No dei Maga: «Visti già abbastanza conflitti»",
+        "link": "https://www.ilsole24ore.com/art/nave-guerra-usa-largo-coste-cuba-AJl17JxC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-26T06:49:00.000Z",
+        "excerpt": "Un video girato il 24 dicembre mostra l’unità navale a 12 chilometri da Playa Covarrubias, a circa 10 ore di viaggio da L’Avana",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/27/Immagini/Ritagli/2026-12-26T055813Z_1807321151_RC2BFPACF8Z6_RTRMADP_5_USA-DEFENCE-CUBA-U32046731768Pgy-1440x752@IlSole24Ore-Web.JPG"
+      },
+      {
+        "title": "Nissan e Honda valutano alleanza di capitale mentre Nissan avvia colloqui con Toyota per motori ibridi",
+        "link": "https://www.ilsole24ore.com/art/auto-l-industria-giapponese-si-preparara-riassetto-AJVqSwwC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-25T13:27:00.000Z",
+        "excerpt": "Nissan e Honda valutano un rafforzamento dei rapporti che potrebbe sfociare in un’alleanza di capitale. Nissan e Toyota in collaborazione sui motori",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/26/Immagini/Ritagli/815a22d97922c03d4ba38ae1bbed1b76-U26645803066gCo-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Giappone approva bilancio storico da 876 miliardi di euro con 77 miliardi per la difesa (+48%) e aumento del contributo alle truppe Usa",
+        "link": "https://www.ilsole24ore.com/art/il-giappone-approva-bilancio-record-77-miliardi-euro-difesa-AJWwPtwC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-25T11:39:00.000Z",
+        "excerpt": "Approvato un progetto di bilancio record da 151.700 miliardi di yen (circa 876 miliardi di euro): il più alto budget nella storia del Paese, con un aumento di quasi 30.000 miliardi di yen (169 miliardi di euro)",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/26/Immagini/Ritagli/2026-12-22T074329Z_906130259_RC2VCPAKJVL9_RTRMADP_5_JAPAN-DEFENCE-NAVY-U66417676212xFO-1440x752@IlSole24Ore-Web.JPG"
+      },
+      {
+        "title": "Cadre Holdings estende la remunerazione del CFO ad interim e concede un bonus di fidelizzazione",
+        "link": "https://www.investing.com/news/sec-filings/cadre-holdings-extends-interim-cfo-compensation-and-awards-retention-bonus-93CH-5103329",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-23T23:25:58.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg"
+      },
+      {
+        "title": "Aterian annuncia il secondo pagamento in contanti dei diritti al valore contingente ai titolari",
+        "link": "https://www.investing.com/news/sec-filings/aterian-announces-second-contingent-value-rights-cash-payment-to-holders-93CH-5103327",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-23T23:22:25.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM3S10Z_1200_L.jpg"
+      },
+      {
+        "title": "Pasithea Therapeutics effettuerà un raggruppamento azionario di 1 azione ogni 20 il 29 dicembre",
+        "link": "https://www.investing.com/news/sec-filings/pasithea-therapeutics-to-implement-1for20-reverse-stock-split-on-december-29-93CH-5103319",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-23T23:18:39.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0V4_1200_L.jpg"
+      },
+      {
+        "title": "NMP Acquisition proroga il termine per l'aggregazione aziendale a luglio 2027 dopo il voto degli azionisti",
+        "link": "https://www.investing.com/news/sec-filings/nmp-acquisition-extends-business-combination-deadline-to-july-2027-after-shareholder-vote-93CH-5103293",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-23T23:14:15.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg"
+      },
+      {
+        "title": "NerdWallet cambierà il revisore indipendente a seguito della decisione del comitato di revisione",
+        "link": "https://www.investing.com/news/sec-filings/nerdwallet-to-change-independent-auditor-following-audit-committee-decision-93CH-5103290",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-23T23:10:19.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg"
+      },
+      {
+        "title": "Drugs Made in America Acquisition aggiorna i termini della fusione con Power Analytics",
+        "link": "https://www.investing.com/news/sec-filings/drugs-made-in-america-acquisition-updates-merger-terms-with-power-analytics-93CH-5103288",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-23T23:06:27.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM450ND_1200_L.jpg"
+      },
+      {
+        "title": "AmpliTech Group emette 418.218 azioni per completare il pagamento dell'acquisto di attività",
+        "link": "https://www.investing.com/news/sec-filings/amplitech-group-issues-418218-shares-to-complete-asset-purchase-payment-93CH-5103278",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-23T23:02:44.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg"
+      },
+      {
+        "title": "Algorhythm Holdings riceve un avviso di radiazione dal Nasdaq a seguito della mancata conformità al prezzo di offerta",
+        "link": "https://www.investing.com/news/sec-filings/algorhythm-holdings-receives-nasdaq-delisting-notice-after-bid-price-noncompliance-93CH-5103253",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-23T22:58:49.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg"
+      }
+    ],
+    "usa": [],
+    "mondo": [
+      {
+        "title": "Putin e Trump, la vignetta di Ellekappa",
+        "link": "https://www.repubblica.it/esteri/2026/12/28/news/putin_e_trump_la_vignetta_di_ellekappa-425829256/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-27T23:01:00.000Z",
+        "excerpt": "",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/27/211117940-ac186fad-45e1-4fe6-bb79-7b3822ed7c8f.jpg"
+      },
+      {
+        "title": "Trump, 'non firmo la stretta sui controlli ai chip, danneggia i rapporti con la Cina'",
+        "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/trump-non-firmo-la-stretta-sui-controlli-ai-chip-danneggia-i-rapporti-con_785eeba0-67d3-42e4-a0b8-42585c3cd799.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-27T21:48:25.000Z",
+        "excerpt": "'Consento però a questa sconsiderata legge di procedere'",
+        "image": null
+      },
+      {
+        "title": "Trump, 'Cuba sta costruendo droni e missili, non sono contento'",
+        "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/trump-cuba-sta-costruendo-droni-e-missili-non-sono-contento_04a5e3dc-fb69-47a1-a78a-d0be45cffb14.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-27T20:51:32.000Z",
+        "excerpt": "'Gli Usa hanno l'occasione di liberare l'isola'",
+        "image": null
+      },
+      {
+        "title": "Saicic della Lista Studentesca eletto trionfalmente presidente della Serbia",
+        "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-della-lista-studenti-eletto-presidente-della-serbia_efc03cf3-a479-485f-94a2-f02ca0d136f9.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-27T20:39:45.000Z",
+        "excerpt": "Ottiene l'83,7%. Ma il boicottaggio di Vucic fa crollare l'affluenza",
+        "image": null
+      },
+      {
+        "title": "La Serbia a Saicic: vincono gli Studenti ma crolla l’affluenza",
+        "link": "https://www.repubblica.it/esteri/2026/12/27/news/serbia_nuovo_presidente_radomir_saicic_vincono_gli_studenti_crolla_affluenza-425829309/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-27T20:39:38.000Z",
+        "excerpt": "L’ombra di Mosca sull’esplosione di Baric ha dominato il dibattito. A casa due elettori su tre",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/27/213920757-944e737d-99d9-4639-a29f-4d8613a2ab2c.jpg"
+      },
+      {
+        "title": "Saičić eletto presidente della Serbia con l'83,7% dei voti",
+        "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-eletto-presidente-della-serbia-con-l837-dei-voti_714fcd0e-ea76-450c-9b86-c0420e45e30c.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-27T20:10:23.000Z",
+        "excerpt": "Lo afferma la missione di osservatori Crta",
+        "image": null
+      },
+      {
+        "title": "Nella metro di New York 11 persone uccise nel 2026, polemiche su Mamdani",
+        "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/nella-metro-di-new-york-11-persone-uccise-nel-2026-polemiche-su-mamdani_3212125e-075d-4b05-97e1-b55666d9688f.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-27T19:59:50.000Z",
+        "excerpt": "Il sindaco ha varato iniziative, polemiche sull'alleanza della polizia con l'Fbi",
+        "image": null
+      },
+      {
+        "title": "Eisenkot colpisce in Libano, ucciso il comandante militare di Hezbollah",
+        "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-27T19:41:39.000Z",
+        "excerpt": "Altri due morti nel raid, miliziani promettono vendetta. Lieberman: 'Nessuna pietà'",
+        "image": null
+      },
+      {
+        "title": "Chiusi i seggi per le presidenziali in Serbia, affluenza solo al 31,8% alle 19",
+        "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/chiusi-i-seggi-per-le-presidenziali-in-serbia-affluenza-solo-al-318-alle-19_e3b16e78-dfb2-42f1-a392-19d2767443e2.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-27T19:16:53.000Z",
+        "excerpt": "Facorito dai sondaggi Saičić della Lista Studentesca",
+        "image": null
+      },
+      {
+        "title": "'Casa Bianca, con stretta a export chip inevitabile un attacco della Cina a Taiwan'",
+        "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/27/casa-bianca-con-stretta-a-export-chip-inevitabile-un-attacco-della-cina_97f7b8ba-ca84-44cc-95dd-058fb2339cad.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-27T18:48:42.000Z",
+        "excerpt": "Axios: 'Trump sollecita una riunione d'emergenza con i membri di Camera e Senato'",
+        "image": null
+      },
+      {
+        "title": "Il nuovo bluff di Putin: “Pronti a parlare con L’Europa, pace subito”. E adula Trump: “C’è sintonia”",
+        "link": "https://www.repubblica.it/esteri/2026/12/27/news/putin_a_europa_pronti_a_ripristinare_rapporti_sintonia_con_trump-425828853/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-27T18:41:01.000Z",
+        "excerpt": "Nell’intervista con il giornalista amico Pavel Zarubin, lo zar afferma di voler chiudere il conflitto: “Prima è, meglio è”. Parla ai russi che secondo gli ultimi sondaggi vogliono la fine della guerra. Ma non non c’è nes",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/27/184135794-eb5ed399-6161-4f72-ae83-b349468324f3.jpg"
+      },
+      {
+        "title": "Corea del Nord, la figlia di Kim scia sotto lo sguardo orgoglioso del padre. Inaugurato resort per attirare turisti",
+        "link": "https://www.repubblica.it/esteri/2026/12/27/news/corea_del_nord_figlia_kim_jong_un_scia_inaugurato_resort_turismo-425828720/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-27T16:49:11.000Z",
+        "excerpt": "Il leader nodcoreano punta molto sull’arrivo di visitatori russi e cinesi come traino per l’economia del Paese",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/27/174824039-54cf09c4-2951-4571-96fb-2066ec57e19a.jpg"
+      },
+      {
+        "title": "Israele lancia un'ondata di attacchi nel Libano orientale, dopo aver ucciso il comandante militare di Hezbollah",
+        "link": "https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-27T16:30:23.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ05P_L.jpg"
+      },
+      {
+        "title": "Morto l’ostacolista ucraino Viktor Solianov: è stato ucciso dai russi in prima linea al fronte. Aveva 29 anni",
+        "link": "https://www.repubblica.it/esteri/2026/12/27/news/morto_viktor_solianov_atleta_ostacolista_ucraino_29_anni_ucciso_al_fronte-425828655/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-27T16:12:21.000Z",
+        "excerpt": "Aveva vinto tre volte il campionato ucraino: nei 110 metri ostacoli e per due anni consecutivi nei 60 metri indoor. La Federazione di atletica leggera: “Eterno rispetto al nostro eroe per il coraggio e la dedizione dimos",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/27/171201013-fb7cd280-fb2d-4432-a93b-d27bfef28210.jpg"
+      },
+      {
+        "title": "I generali, i Castro e soprattutto il conglomerato militare Gaesa: chi ha in mano Cuba",
+        "link": "https://www.repubblica.it/esteri/2026/12/27/news/castro_gaesa_militari_chi_governa_cuba-425828638/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-27T15:50:17.000Z",
+        "excerpt": "Chi governa l’isola? A tenere i cordoni dell’isola è la struttura il cui ruolo fu rafforzato da Raúl Castro nel 2008",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/27/165005845-790bd803-c4fb-4a34-94fc-5cc2640c3441.jpg"
+      },
+      {
+        "title": "Le auto volanti dei Jetsons e l’IA di “2001: Odissea nello spazio”, la fantascienza è già realtà",
+        "link": "https://www.repubblica.it/esteri/2026/12/27/news/studio_redstone_tecnologia_libri_film_fantascienza_gia_realta-425828537/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-27T14:34:17.000Z",
+        "excerpt": "Uno studio della società di investimenti tedesca Redstone su 270 film e romanzi rivela che il 47% delle apparecchiature immaginate in passato da scrittori e registi sono oggi parte della nostra vita quotidiana",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/27/153401917-69805c6f-d413-46aa-9388-805d43c59cb6.jpg"
+      },
+      {
+        "title": "Serbia al voto per le presidenziali. Favoriti gli Studenti, ma la vera sfida sarà l’affluenza",
+        "link": "https://www.repubblica.it/esteri/2026/12/27/news/serbia_voto_presidenziali_studenti_affluenza_sfida_vucic_boicotta_urne-425828333/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-27T11:22:51.000Z",
+        "excerpt": "Radomir Saicic è dato tra il 67 e il 76 per cento. Il Sns dell’ex presidente Vucic boicotta le urne e si prepara ad approfittare del prevedibile calo dell’affluenza",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/27/122231589-ea4c2be5-fe85-495e-a4e9-7aa11488f985.jpg"
+      },
+      {
+        "title": "L'Iraq mette le forze di sicurezza in massima allerta dopo la minaccia delle milizie",
+        "link": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-27T00:00:18.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBP05T_L.jpg"
+      },
+      {
+        "title": "Bloomberg riferisce che le navi cisterna russe per il trasporto di GNL si affrettano a raggiungere i porti dell'UE prima del divieto del 1° gennaio",
+        "link": "https://www.investing.com/news/commodities-news/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban-bloomberg-reports-5104159",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-26T16:04:27.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPED9C1EL_M.jpg"
+      },
+      {
+        "title": "Secondo fonti mediche, sette persone sono rimaste uccise in un attacco a una scuola a Taiz, nello Yemen",
+        "link": "https://www.investing.com/news/commodities-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-5104148",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-26T13:18:04.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEM4B0T4_1200_L.jpg"
+      },
+      {
+        "title": "La Corea del Sud inizierà i lavori per la costruzione di un sottomarino a propulsione nucleare e cerca combustibile dagli Stati Uniti",
+        "link": "https://www.investing.com/news/commodities-news/south-korea-to-begin-work-on-nuclearpowered-submarine-seeks-us-fuel-5104130",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-26T04:24:23.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBP01N_L.jpg"
+      },
+      {
+        "title": "La milizia irachena sostenuta dall'Iran afferma di aver attaccato una base statunitense in Kuwait",
+        "link": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-26T00:36:21.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBO0HC_L.jpg"
+      },
+      {
+        "title": "L'esercito statunitense afferma che non sono stati segnalati attacchi importanti a lungo raggio durante il cessate il fuoco in Ucraina",
+        "link": "https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-25T17:18:43.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEM580RJ_1200_L.jpg"
+      },
+      {
+        "title": "I prezzi dell'oro aumentano con il calo del dollaro, gli investitori valutano le prospettive di inflazione negli Stati Uniti",
+        "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-24T22:21:47.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXNPEB8N174_M.jpg"
+      }
+    ]
+  },
+  "attualita": [
+    {
+      "title": "Trump, la minaccia a Cuba: “Produce droni e missili”. Ma i repubblicani lo frenano",
+      "link": "https://www.repubblica.it/esteri/2026/12/28/news/trump_minaccia_cuba_repubblicani_lo_frenano_pentagono_finisce_fondi-425829263/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-28T00:00:00.000Z",
+      "excerpt": "Il presidente: “Occasione per liberarla”. Diaz-Canel: “Aggressione illegittima”. I repubblicani cercano di frenare il tycoon e il Pentagono sta finendo i fondi",
+      "image": null
+    },
+    {
+      "title": "Addio ad Alessandro Falciai, ex presidente del Monte Paschi di Siena",
+      "link": "https://www.repubblica.it/economia/2026/12/27/news/morto_alessandro_falciai_mps_mediaset-425829451/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-27T22:57:38.000Z",
+      "excerpt": "Il manager trovato senza vita nel box della sua casa romana. Tra le ipotesi, c’è quella del suicidio. La Procura nomina un consulente per ricostruire l’accaduto. La sua carriera tra Mediaset e le banche",
+      "image": null
+    },
+    {
+      "title": "Uccide la moglie a coltellate a Torino, arrestato",
+      "link": "https://torino.repubblica.it/cronaca/2026/12/27/news/uccide_moglie_coltellate_torino_arrestato_corso_sebastopoli-425829324/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-27T20:45:16.000Z",
+      "excerpt": "I fatti in corso Sebastopoli nel quartiere Santa Rita",
+      "image": null
+    },
+    {
+      "title": "La Serbia a Saicic: vincono gli Studenti ma crolla l’affluenza",
+      "link": "https://www.repubblica.it/esteri/2026/12/27/news/serbia_nuovo_presidente_radomir_saicic_vincono_gli_studenti_crolla_affluenza-425829309/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-27T20:39:38.000Z",
+      "excerpt": "L’ombra di Mosca sull’esplosione di Baric ha dominato il dibattito. A casa due elettori su tre",
+      "image": null
+    },
+    {
+      "title": "Musetti show, batte Medvedev al Six Kings Slam. Ora sfida Alcaraz: “Ero arrivato a odiare il tennis”",
+      "link": "https://www.repubblica.it/sport/tennis/2026/12/27/news/musetti_medvedev_alcaraz_six_kings_slam-425829244/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-27T20:02:24.000Z",
+      "excerpt": "A Riad Lorenzo sconfigge 7-5, 6-3 il n. 5 al mondo e racconta i momenti bui dopo l’infortunio. In semifinale incontrerà lo spagnolo",
+      "image": null
+    },
+    {
+      "title": "Il super yacht sotto sequestro dell’oligarca russo lascia Trieste dopo quattro anni e mezzo",
+      "link": "https://www.repubblica.it/cronaca/2026/12/27/news/yacht_lusso_lascia_trieste_oligarca_russo-425829211/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-27T19:48:10.000Z",
+      "excerpt": "“A”, questo il nome che campeggia sulla fiancata, raggiungerà Genova con una tappa intermedia a Ancona. Lungo 142 metri, al suo interno custodisce otto tele di Monet",
+      "image": null
+    },
+    {
+      "title": "Cinque ragazzi tedeschi sorpresi dal buio sull’Appennino reggiano. I soccorritori: sono senza torce",
+      "link": "https://bologna.repubblica.it/cronaca/2026/12/27/news/ragazzi_tedeschi_dispersi_appennino_reggiano_soccorsi-425829160/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-27T19:27:48.000Z",
+      "excerpt": "Nel gruppo, disperso in zona passo del Cerreto, ci sono tre minorenni. In quota vento forte e nebbia",
+      "image": null
+    },
+    {
+      "title": "Sondaggi, quanto pesa il no alle armi. “La scommessa di Conte non sposta gli equilibri alle primarie”",
+      "link": "https://www.repubblica.it/politica/2026/12/27/news/sondaggi_quanto_pesa_no_alle_armi_kiev_conte-425829145/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-27T19:19:41.000Z",
+      "excerpt": "Secondo le rilevazioni la strategia del leader dei 5S non cambierà la scelta degli elettori. “Si vota per un progetto complessivo su sanità, lavoro e tasse”. La variabile dell’affluenza",
+      "image": null
+    },
+    {
+      "title": "Progetto dedicato ad Andrea Pazienza, nuovo ciclo di videomapping a Bologna",
+      "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/27/progetto-dedicato-ad-andrea-pazienza-nuovo-ciclo-di-videomapping-a-bologna_0e79cd9e-b8eb-45b5-a5bc-20ed6bbfe6e5.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-27T11:14:20.000Z",
+      "excerpt": "'Amati riflessi' in piazza Verdi dal 28 dicembre con Zanardi e i suoi amici",
+      "image": null
+    },
+    {
+      "title": "L'esperto: \"Nel 2027 potremmo iniziare a perdere fiducia nel digitale\"",
+      "link": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/26/cybersicurezza-nel-2027-inizieremo-a-perdere-fiducia-nel-digitale_93539ab8-552f-412f-a932-ccc7e14d84c7.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-27T09:18:11.000Z",
+      "excerpt": "Curioni: \"Con l'IA ci viene chiesto di accordare alle tecnologie affidamento senza precedenti\"",
+      "image": null
+    },
+    {
+      "title": "Sorpresa a Rio, una russa tra le concorrenti a regina del Carnevale",
+      "link": "https://www.ansa.it/canale_lifestyle/notizie/people/2026/12/26/sorpresa-a-rio-una-russa-tra-le-concorrenti-a-regina-del-carnevale_b334e33c-6596-489c-ad48-3067e4ede4fb.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-26T20:30:16.000Z",
+      "excerpt": "I suoi video mentre balla la samba sono subito diventati virali sui social",
+      "image": null
+    },
+    {
+      "title": "'Lo sguardo racconta', studenti e detenuti si esprimono nel cortometraggio",
+      "link": "https://www.ansa.it/canale_legalita_scuola/notizie/tavoli_legalita/regione/abruzzo/2026/12/22/lo-sguardo-racconta-studenti-e-detenuti-si-esprimono-nel-cortometraggio_c971c523-b108-4394-aa2e-24ddc1398b2d.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-26T19:37:21.000Z",
+      "excerpt": "A scuola di cinema con un progetto dell'Istituto Tecnico Aterno-Manthonè di Pescara",
+      "image": null
+    },
+    {
+      "title": "Arte e rugby in carrozzina per abbattere le barriere, Fridas fa tappa a Zagabria",
+      "link": "https://www.ansa.it/responsabilmente/notizie/oltre_il_traguardo/2026/12/26/arte-e-rugby-in-carrozzina-per-abbattere-le-barriere-fridas-fa-tappa-a-zagabria_62ee63b5-f6ec-40ff-a503-fdfb1422fc23.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-26T19:22:54.000Z",
+      "excerpt": "Il programma Erasmus+ Sport dell'Ue riunisce giovani tra 11 e 17 anni da 5 Paesi",
+      "image": null
+    },
+    {
+      "title": "'Un lapsus di Marc Bloch', esce postumo l'ultimo scritto di Carlo Ginzburg",
+      "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/26/un-lapsus-di-marc-bloch-esce-postumo-lultimo-scritto-di-carlo-ginzburg_a69da11d-3820-4ed0-8988-43777054cac6.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-26T19:07:10.000Z",
+      "excerpt": "Una conferenza che lo storico, morto a giugno 2026, doveva tenere l'1 aprile 2026 a Parigi",
+      "image": null
+    },
+    {
+      "title": "Greg, \"il mio Poirot umano, oggi troppa ipocrisia e cancel culture\"",
+      "link": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/26/greg-il-mio-poirot-umano-oggi-troppa-ipocrisia-e-cancel-culture_41a0c74a-118b-4169-abf0-0e95a7fd3ecd.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-26T19:04:14.000Z",
+      "excerpt": "In scena fino al 10 gennaio al Teatro Brancaccio di Roma",
+      "image": null
+    },
+    {
+      "title": "Addio a Luciana Arrighi, regina della scenografia storica",
+      "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/26/addio-a-luciana-arrighi-regina-della-scenografia-storica_4d7c565a-e202-4ffc-8217-28c9ff38244f.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-26T14:10:12.000Z",
+      "excerpt": "Di origine italiana, tre candidature e un Oscar per Casa Howard",
+      "image": null
+    }
+  ],
+  "sport": [
+    {
+      "title": "Six Kings Slam: Zverev batte Ruud, in semifinale trova Djokovic",
+      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/27/six-kings-slam-zverev-batte-ruud-in-semifinale-trova-djokovic_fa71a680-4f0a-4d22-9d52-bbeff5043ce6.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-27T21:57:31.000Z",
+      "excerpt": "Il norvegese sconfitto in due set dal numero 1 Atp",
+      "image": null
+    },
+    {
+      "title": "In Premier League Manchester City e Brighton avvicinano l'Arsenal",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/premier-league-il-manchester-united-vince-ed-esce-dalla-zona-retrocessione_ab0c1ab8-5696-40dc-8136-df8f0946cd52.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-27T21:32:29.000Z",
+      "excerpt": "Frenati sull'1-1 dal Crystal Palace i Gunners perdono 2 punti sugli inseguitori. Il Manchester United vince ed esce dalla zona retrocessione",
+      "image": null
+    },
+    {
+      "title": "In Premier League Manchester City e Brighton avvicinano l'Arsenal",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/in-premier-league-manchester-city-e-brighton-avvicinano-larsenal_4fd6e739-e813-4e7a-8102-916c692e9561.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-27T21:28:40.000Z",
+      "excerpt": "Frenati sull'1-1 dal Crystal Palace i Gunners perdono 2 punti sugli inseguitori",
+      "image": null
+    },
+    {
+      "title": "Tennis: Musetti é tornato, batte Medvedev a Riad e ora c'é Alcaraz ",
+      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/27/tennis-six-kings-slam-musetti-batte-medvedev-e-va-in-semifinale-con-alcaraz_160daab4-73d8-443d-8607-385b828ba633.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-27T19:33:06.000Z",
+      "excerpt": "Azzurro ok al Six Kings Slam: 'Ho odiato il tennis quando ero fermo, ora rientro in top 10'",
+      "image": null
+    },
+    {
+      "title": "Calciomercato: da Dorgu a Varela, da domani tutti a caccia del colpo",
+      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/27/calciomercato-da-dorgu-a-varela-da-domani-tutti-a-caccia-del-colpo_f8574ff0-531d-4e61-b1dd-129203990bf4.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-27T19:13:49.000Z",
+      "excerpt": "Al via la finestra invernale: la Juve pensa a Taylor, Napoli su Zirkzee",
+      "image": null
+    },
+    {
+      "title": "Calcio, Galliani: 'Mancini? scintilla non ancora scattata, scatterà'",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/calcio-galliani-mancini-scintilla-non-ancora-scattata-scattera_22aea332-c086-4c40-bc8b-69fdc86ebdc0.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-27T19:10:54.000Z",
+      "excerpt": "Presidente Figc: 'Dobbiamo ribaltare la nazionale, lo chiamo tre volte al giorno'",
+      "image": null
+    },
+    {
+      "title": "Colnago: Abodi, innovatore che ha portato eccellenza italiana nel mondo",
+      "link": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/27/colnago-abodi-innovatore-che-ha-portato-eccellenza-italiana-nel-mondo_36747eb0-c524-4fbe-a3e7-03bfbe963a16.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-27T17:42:16.000Z",
+      "excerpt": "'Ha fatto della bici strumento di passione, liberta' e condivisione'",
+      "image": null
+    },
+    {
+      "title": "Colnago: la Ferrari, 'pagina della nostra storia, sempre in cerca del nuovo'",
+      "link": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/27/colnago-la-ferrari-pagina-della-nostra-storia-sempre-in-cerca-del-nuovo_4e87f637-7f7f-42fc-8da2-82a88d33a797.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-27T17:20:50.000Z",
+      "excerpt": "L'omaggio di Maranello al costruttore di biciclette: 'comune passione per le competizioni'",
+      "image": null
+    }
+  ]
+}
