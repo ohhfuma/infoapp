@@ -1,0 +1,785 @@
+{
+  "date": "2026-12-29",
+  "label": "mar 29/12",
+  "finanza": {
+    "italia": [
+      {
+        "title": "Standard Chartered colpita da un secondo blackout bancario in Asia questo mese",
+        "link": "https://it.investing.com/news/stock-market-news/standard-chartered-colpita-da-un-secondo-blackout-bancario-in-asia-questo-mese-3699702",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-29T01:51:47.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEB230DM_M.jpg"
+      },
+      {
+        "title": "NEXTDC respinge il piano di Goodman e Digital Realty per timori sul controllo",
+        "link": "https://it.investing.com/news/stock-market-news/nextdc-respinge-il-piano-di-goodman-e-digital-realty-per-timori-sul-controllo-3699697",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-29T01:39:19.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEA890W0_M.jpg"
+      },
+      {
+        "title": "Perché il titolo di Janus Electric crolla oggi?",
+        "link": "https://it.investing.com/news/stock-market-news/perche-il-titolo-di-janus-electric-crolla-oggi-93CH-3699694",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-29T01:23:12.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXNPEC0Q0MJ_M.jpg"
+      },
+      {
+        "title": "I futures USA frenati da attacchi a Cuba e restrizioni sui chip AI",
+        "link": "https://it.investing.com/news/stock-market-news/i-futures-usa-frenati-da-attacchi-a-cuba-e-restrizioni-sui-chip-ai-3699674",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-29T00:42:11.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEM4J1W2_1200_L.jpg"
+      },
+      {
+        "title": "Borsa: Tokyo, apertura in rialzo (+0,77%)",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-tokyo-apertura-in-rialzo-077_74ebd2d0-bf63-457b-b638-f0c49bf8b424.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-29T00:33:30.000Z",
+        "excerpt": "Tecnologia in recupero e yen debole sostengono il listino",
+        "image": null
+      },
+      {
+        "title": "El-Erian: “Dall’IA tanti rischi. L’inflazione si può ridurre se Trump lavora con la Fed”",
+        "link": "https://www.repubblica.it/economia/2026/12/29/news/el_erian_ia_rischi_inflazione_si_puo_ridurre_se_trump_lavora_fed-425831842/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-29T00:00:00.000Z",
+        "excerpt": "Gli strumenti di gestione delle crisi che abbiamo sono poco adatti a contrastare i fenomeni attuali. Serve uno sforzo che parta dal livello nazionale.",
+        "image": null
+      },
+      {
+        "title": "Idroelettrico, possibile lo stop Ue",
+        "link": "https://www.repubblica.it/economia/2026/12/29/news/idroelettrico_possibile_stop_ue_lega_manovra-425831779/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-29T00:00:00.000Z",
+        "excerpt": "Lega, Regioni e operatori chiedono che l’obbligo di vendita a prezzi calmierati non parta mai. I Comuni montani: “Riaprire il tavolo”",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/28/221427860-da02318e-bd19-4c1a-be05-41b4519f6b83.jpg"
+      },
+      {
+        "title": "Da Illycaffè a Golden Goose tra le aziende c’è voglia di Borsa",
+        "link": "https://www.repubblica.it/economia/2026/12/29/news/da_illycaffe_a_golden_goose_tra_le_aziende_c_e_voglia_di_borsa-425831773/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-29T00:00:00.000Z",
+        "excerpt": "Pronte a riaprire il dossier molte società che avevano rinunciato come Vianova e Alpitour",
+        "image": null
+      },
+      {
+        "title": "La manovra vede il traguardo. Mef: il rischio è l’inflazione",
+        "link": "https://www.repubblica.it/economia/2026/12/29/news/manovra_legge_bilancio_senato_fiducia_inflazione-425831764/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-29T00:00:00.000Z",
+        "excerpt": "Il governo pone la fiducia. Oggi approvazione finale al Senato della legge di Bilancio. Il ministero dell’Economia avverte: “I prezzi dell’energia possono frenare il potere d’acquisto delle famiglie e i consumi”",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/28/215550810-604b4c64-92b8-4f77-abea-d3c790d4e50b.jpg"
+      },
+      {
+        "title": "Viesti sul Pnrr: “Senza altri investimenti quei progetti non partiranno”",
+        "link": "https://www.repubblica.it/economia/2026/12/29/news/viesti_intervista_investimenti_pnrr-425831673/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-29T00:00:00.000Z",
+        "excerpt": "La Commissione europea ha versato a Roma i 28,4 miliardi della decima e ultima rata del Piano. Il docente di Economia all’Università di Bari: “Le case di comunità hanno bisogno di medici e infermieri, gli asili di maestr",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/28/212623750-cfa7073d-d61f-435d-9a50-d536b467c34d.jpg"
+      },
+      {
+        "title": "Under Armour sale dopo che Fairfax Financial rivela acquisti azionari per $23,3M",
+        "link": "https://it.investing.com/news/stock-market-news/under-armour-sale-dopo-che-fairfax-financial-rivela-acquisti-azionari-per-233m-3699636",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-28T22:56:37.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPED9U0XK_M.jpg"
+      },
+      {
+        "title": "Perché il titolo IONQ sta salendo oggi?",
+        "link": "https://it.investing.com/news/stock-market-news/perche-il-titolo-ionq-sta-salendo-oggi-93CH-3699630",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-28T22:40:37.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXNPEC0E0NI_M.jpg"
+      },
+      {
+        "title": "Axiom Solutions entra nell’S&P 500, IonQ nel MidCap 400",
+        "link": "https://it.investing.com/news/stock-market-news/axiom-solutions-entra-nellsp-500-ionq-nel-midcap-400-3699628",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-28T22:32:32.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEB59082_M.jpg"
+      },
+      {
+        "title": "Amazon e Nvidia: prestito da 80 miliardi per i chip AI",
+        "link": "https://it.investing.com/news/stock-market-news/amazon-e-nvidia-prestito-da-80-miliardi-per-i-chip-ai-3699612",
+        "source": "Investing.com Italia",
+        "pubDate": "2026-12-28T22:12:32.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXNPEB6J0AJ_M.jpg"
+      },
+      {
+        "title": "Attacco a Cuba, mobilitazioni in tutta Italia a difesa dell’isola",
+        "link": "https://www.ilsole24ore.com/art/attacco-cuba-mobilitazioni-tutta-italia-difesa-dell-isola-AJ7icEzC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-28T19:02:00.000Z",
+        "excerpt": "«L’attacco di precisione» sferrato dagli Stati Uniti contro Cuba ha scatenato aspre critiche da parte della comunità internazionale e numerosi Paesi, dalla Russia alla Cina, passando per Messico...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/29/Immagini/Ritagli/LP_25059096-U35353350404DYu-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "L'attacco a Cuba non spaventa i mercati, sale il gas con il rischio droni ",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/28/lattacco-a-cuba-non-spaventa-i-mercati-sale-il-gas-con-il-rischio-droni_73b0bfa8-aeaf-47b4-b0ba-db847fb41c92.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-28T18:55:37.000Z",
+        "excerpt": "Possibile reazione nello Stretto della Florida. Bene le Borse europee, debole Wall street",
+        "image": null
+      },
+      {
+        "title": "Il prezzo del gas conferma corsa sopra i 66 euro al megawattora",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/28/il-prezzo-del-gas-conferma-corsa-sopra-i-66-euro-al-megawattora_1dd66680-751e-434b-967d-c94a5c7d36fd.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-28T18:23:11.000Z",
+        "excerpt": "Ad Amsterdam i contratti Ttf segnano un +4,3%",
+        "image": null
+      },
+      {
+        "title": "Bucci, 'primo treno sul Terzo Valico tra fine 2028 e inizio 2029'",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/28/bucci-primo-treno-sul-terzo-valico-tra-fine-2028-e-inizio_1243f213-a32d-44c6-ad52-871d7c0a8cb4.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-28T18:19:58.000Z",
+        "excerpt": "'I cantieri ripartiranno il 4 gennaio 2027'",
+        "image": null
+      },
+      {
+        "title": "Ferrovie, inaugurazione nodo di Genova sestuplicato a fine gennaio",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/28/ferrovie-inaugurazione-nodo-di-genova-sestuplicato-a-fine-gennaio_03dabcaf-5339-4070-8360-6d964b89f0ff.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-28T18:08:50.000Z",
+        "excerpt": "Lo ha annunciato il presidente della Regione Liguria, Marco Bucci",
+        "image": null
+      },
+      {
+        "title": "Incendio in una nave in costruzione a Porto Marghera. Fincantieri: grazie ai vigili del fuoco",
+        "link": "https://www.ilsole24ore.com/art/incendio-una-nave-costruzione-porto-marghera-fincantieri-grazie-vigili-fuoco-AJ3CA7yC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-28T17:22:00.000Z",
+        "excerpt": "Un incendio è divampato la scorsa notte a bordo di una nave in costruzione all’interno dello stabilimento Fincantieri di Porto Marghera (Venezia), causando l’intossicazione di due addetti alla sicurezza. Sul...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/29/Immagini/Ritagli/my7046gcfjwv09irjn-U57210158577Kqy-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Lo spread tra Btp e Bund chiude stabile a 105,8 punti base",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/28/lo-spread-tra-btp-e-bund-chiude-stabile-a-1058-punti-base_efac50a6-0fe8-478a-801a-885819d58750.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-28T17:09:30.000Z",
+        "excerpt": "Il rendimento del decennale italiano in calo al 4,31 per cento",
+        "image": null
+      },
+      {
+        "title": "Borsa: Cuba non pesa sull'Europa, i listini chiudono in positivo",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-cuba-non-pesa-sulleuropa-i-listini-chiudono-in-positivo_595825f8-6098-4f02-8ac5-9acb5f5e98a0.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-28T16:56:10.000Z",
+        "excerpt": "Parigi +0,23%, Francoforte +0,57%",
+        "image": null
+      },
+      {
+        "title": "Mef, inflazione principale fattore di rischio, caro energia può frenare consumi",
+        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/28/mef-inflazione-principale-fattore-di-rischio-caro-energia-puo-frenare-consumi_d2622d33-5b1d-404b-b59b-2759485da002.html",
+        "source": "ANSA Economia",
+        "pubDate": "2026-12-28T16:55:53.000Z",
+        "excerpt": "Trascinamento del 2026 migliora le prospettive 2027 ma resta incertezza",
+        "image": null
+      },
+      {
+        "title": "Pnrr, l’Italia incassa la decima e ultima rata da 28,4 miliardi",
+        "link": "https://www.repubblica.it/economia/2026/12/28/news/pnrr_italia_incassa_decima_ultima_rata_284_miliardi-425830680/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-28T16:34:41.000Z",
+        "excerpt": "Il commissario Fitto: “Giornata importante per l’Italia e l’Europa”",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/28/150125682-5f5800f9-0533-420a-ab51-1e83a0840470.jpg"
+      },
+      {
+        "title": "Gdo italiana in frenata, da nord a sud: -2,91% tra il 14 e il 20 dicembre",
+        "link": "https://www.repubblica.it/economia/rapporti/osserva-italia/rilevazione-settimanale/2026/12/28/news/gdo_italiana_in_frenata_da_nord_a_sud_-291_tra_il_14_e_il_20_dicembre-425830556/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-28T13:01:38.000Z",
+        "excerpt": "A guidare l'andamento negativo è la macro-area del Meridione, che ha chiuso la settimana con un -4,04%. I dati di NielsenIQ sul trend dei fatturati",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/28/140124823-a6dda141-3b83-4258-b6d1-e6f97f44bbcf.jpg"
+      },
+      {
+        "title": "La vacanza con più destinazioni attira un viaggiatore su due",
+        "link": "https://www.repubblica.it/economia/rapporti/osserva-italia/osserva-viaggi/2026/12/28/news/la_vacanza_con_piu_destinazioni_attira_un_viaggiatore_su_due-425830531/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2026-12-28T12:38:23.000Z",
+        "excerpt": "I dati dello studio di Omio. Tra le località italiane che registrano il maggior tasso di crescita di interesse negli ultimi 12 mesi ci sono Pizzo, Albenga e Bardonecchia",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/28/133818210-f99b8ae6-6c8d-4277-ba3c-df3a4c55bdc0.jpg"
+      },
+      {
+        "title": "Sardegna, tra rincari e prezzo del latte ovino riparte la mobilitazione dei pastori",
+        "link": "https://www.ilsole24ore.com/art/sardegna-rincari-e-prezzo-latte-aumentare-riparte-mobilitazione-pastori-AJiEDpyC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-28T12:31:00.000Z",
+        "excerpt": "Dal caro gasolio a quello dei mangimi, passando per l’energia elettrica e il prezzo del latte ovino che non viene adeguato. Riparte la mobilitazione dei pastori che lavorano in Sardegna. ...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/28/Immagini/Ritagli/Italy_Photo_Press_855377-U82402747642eeF-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "All’Italia l’ultima rata del Pnrr. Fitto: «Un percorso importante per il Paese». Foti: «Risultato storico»",
+        "link": "https://www.ilsole24ore.com/art/all-italia-l-ultima-rata-pnrr-fitto-un-percorso-importante-il-paese-foti-risultato-storico-AJKjbmyC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-28T11:23:17.000Z",
+        "excerpt": "La Commissione europea ha erogato all’Italia 28,4 miliardi di euro, corrispondenti alla decima e ultima richiesta di pagamento nell’ambito del Piano nazionale di ripresa e resilienza. Con il versamento dell’ultima rata l",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/29/Immagini/Ritagli/AdobeStock_431235361-U56026438243dJp-1440x752@IlSole24Ore-Web.jpeg"
+      },
+      {
+        "title": "Cuba, Palazzo Chigi: «Meloni in contatto con Tajani, si evitino ulteriori azioni militari»",
+        "link": "https://www.ilsole24ore.com/art/cuba-tajani-chiediamo-usa-cessare-attacchi-e-posizione-governo-AJ9iRjyC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-28T10:02:00.000Z",
+        "excerpt": "Al ministero riunione del ministro con gli ambasciatori d’area e i dirigenti del dicastero innanzitutto per fare il punto sulla nuova condizione politica nella regione e verificare le necessità di assistenza ai connazion",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/29/Immagini/Ritagli/16d30c23fd9ab716f32001cd73fbc9eb-U45344332618RSo-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Morto Alessandro Falciai, l’ex presidente Mps si è tolto la vita nella sua casa a Roma",
+        "link": "https://www.ilsole24ore.com/art/morto-alessandro-falciai-l-ex-presidente-mps-si-e-tolto-vita-sua-casa-roma-AJJS1cyC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-28T06:44:00.000Z",
+        "excerpt": "E’ morto Alessandro Falciai, ex presidente di Banca Monte dei Paschi di Siena. L’imprenditore, 65enne, si è tolto la vita sparandosi con il fucile all’interno dell’auto dentro al box della...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/29/Immagini/Ritagli/90a97f701460026aec61dc4b97d7bd7a-U67714085714uFP-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Election day off-limits per i fuorisede, correzione in arrivo",
+        "link": "https://www.ilsole24ore.com/art/election-day-off-limits-i-fuorisede-correzione-arrivo-AJtVLNyC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-27T19:08:26.000Z",
+        "excerpt": "A pochi giorni dalla scadenza per iscriversi alle apposite liste, un ordine del giorno di Fdi collegato alla manovra impegna il governo a introdurre nel primo provvedimento utile una finestra per la “revoca”",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/28/Immagini/Ritagli/Imagoeconomica_1802187-U08744003770RpI-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Tornare e poi partire, senza mai lasciare l’isola. La parabola del sassofonista Enzo Favata",
+        "link": "https://www.ilsole24ore.com/art/tornare-e-poi-partire-senza-mai-lasciare-l-isola-parabola-sassofonista-enzo-favata-AJ5ASXjC",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2026-12-27T17:46:44.000Z",
+        "excerpt": "Tornare e poi ripartire. Senza mai spezzare quel filo che unisce alla terra e a quel senso di appartenenza che si trasforma in una perenne fonte di ispirazione. Enzo Favata,...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/11/Immagini/Ritagli/qqq-U50206043476vOw-1440x752@IlSole24Ore-Web.jpg"
+      }
+    ],
+    "europa": [
+      {
+        "title": "Cogent Communications nomina due amministratori indipendenti nel consiglio di amministrazione",
+        "link": "https://www.investing.com/news/sec-filings/cogent-communications-appoints-two-independent-directors-to-board-93CH-5105400",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-28T23:14:19.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg"
+      },
+      {
+        "title": "Sanara MedTech completa la fusione con MiMedx Group e viene radiata dal Nasdaq",
+        "link": "https://www.investing.com/news/sec-filings/sanara-medtech-completes-merger-with-mimedx-group-and-delists-from-nasdaq-93CH-5105399",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-28T23:10:25.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg"
+      },
+      {
+        "title": "Optimum Communications affronta una causa legale per il rimborso delle quote privilegiate",
+        "link": "https://www.investing.com/news/sec-filings/optimum-communications-faces-lawsuit-over-preferred-unit-redemption-93CH-5105397",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-28T23:06:38.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg"
+      },
+      {
+        "title": "Southland Holdings cede i proventi derivanti da controversie a Zurich nell'ambito di un accordo transattivo",
+        "link": "https://www.investing.com/news/sec-filings/southland-holdings-assigns-litigation-proceeds-to-zurich-in-settlement-agreement-93CH-5105393",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-28T23:02:12.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg"
+      },
+      {
+        "title": "McCormick annuncia cambiamenti a livello dirigenziale in relazione all'imminente acquisizione di Unilever Foods",
+        "link": "https://www.investing.com/news/sec-filings/mccormick-announces-executive-changes-in-connection-with-pending-unilever-foods-deal-93CH-5105377",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-28T22:57:20.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg"
+      },
+      {
+        "title": "Swarmer proroga il termine per l'acquisizione di Ratel Robotics e rinuncia ad alcune pretese",
+        "link": "https://www.investing.com/news/sec-filings/swarmer-extends-acquisition-deadline-for-ratel-robotics-and-waives-certain-claims-93CH-5105375",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-28T22:53:32.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM40318_1200_L.jpg"
+      },
+      {
+        "title": "Kairos Pharma completa il raggruppamento azionario di una azione per dieci presso il NYSE American",
+        "link": "https://www.investing.com/news/sec-filings/kairos-pharma-completes-oneforten-reverse-stock-split-on-nyse-american-93CH-5105374",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-28T22:50:17.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM4416N_1200_L.jpg"
+      },
+      {
+        "title": "Gli azionisti di Dawson Geophysical approvano tutte le proposte all'assemblea annuale",
+        "link": "https://www.investing.com/news/sec-filings/dawson-geophysical-shareholders-approve-all-proposals-at-annual-meeting-93CH-5105371",
+        "source": "Investing.com Eurozona",
+        "pubDate": "2026-12-28T22:46:42.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg"
+      },
+      {
+        "title": "Violenze in Mozambico, decapitati 34 cristiani",
+        "link": "https://www.ilsole24ore.com/art/violenze-mozambico-decapitati-34-cristiani-AJBNwnyC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-28T11:43:14.000Z",
+        "excerpt": "È successo nella diocesi di Lichinga, nella provincia di Niassa. I corpi delle vittime sono stati rinvenuti nei giorni scorsi",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/24/Immagini/Ritagli/caricamenti_982_180520783619_126-U22175568732shF-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Usa-Cina, stretta sui chip dal 1° gennaio: Trump non firma la legge ma non pone il veto",
+        "link": "https://www.ilsole24ore.com/art/trump-non-firma-stretta-chip-ci-danneggia-la-cina-AJdLumyC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-28T11:17:00.000Z",
+        "excerpt": "Donald Trump ci ripensa. Il presidente annuncia che non firmerà la legge sui controlli alle esportazioni di chip perché danneggia i rapporti con gli Stati Uniti ma non la bloccherà e le consentirà di entrare in vigore.",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/29/Immagini/Ritagli/2026-12-22T094844Z_1886596834_RC2IEGASDPHO_RTRMADP_5_INTEL-CHINA-U28673465841vxP-1440x752@IlSole24Ore-Web.JPG"
+      },
+      {
+        "title": "Singapore, indagine su Megaspeed: avrebbe aiutato società cinesi su chip Nvidia",
+        "link": "https://www.ilsole24ore.com/art/singapore-indagine-megaspeed-avrebbe-aiutato-societa-cinesi-chip-nvidia-AJ3HvlyC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-28T10:59:00.000Z",
+        "excerpt": "Megaspeed International è sospettata di aver aiutato imprese cinesi a eludere le restrizioni all’esportazione imposte dagli Stati Uniti su chip avanzati di Nvidia, destinati all’intelligenza artificiale",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/29/Immagini/Ritagli/af2edb5e5b9ee468ee5150811b01b69f-U02764665015BKT-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Che cosa si intende per «attacco di precisione»",
+        "link": "https://www.ilsole24ore.com/art/che-cosa-si-intende-attacco-precisione-AJgEZeyC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-28T07:52:05.000Z",
+        "excerpt": "Le parole del presidente Usa Donald Trump",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/29/Immagini/Ritagli/2026-12-28T004552Z_2023003221_RC2JGPAXVHVN_RTRMADP_5_CUBA-CRISIS-MEXICO-REACTION-U12046805136yVG-1440x752@IlSole24Ore-Web.JPG"
+      },
+      {
+        "title": "Casa Bianca: con stretta a export chip inevitabile un attacco della Cina a Taiwan",
+        "link": "https://www.ilsole24ore.com/art/casa-bianca-stretta-export-chip-inevitabile-attacco-cina-taiwan-AJwroOyC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-27T20:02:15.000Z",
+        "excerpt": "La Casa Bianca ha avvertito i repubblicani del Congresso che le norme che limitano l’esportazioni di chip rendono “inevitabile” un attacco della Cina contro Taiwan. Lo...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/28/Immagini/Ritagli/2026-12-27T101259Z_1199040957_RC2I8PA9TDFW_RTRMADP_5_CHINA-USA-TRADE-U48654140624Kgx-1440x752@IlSole24Ore-Web.JPG"
+      },
+      {
+        "title": "A Parigi chiudono gli storici grandi magazzini Bhv",
+        "link": "https://www.ilsole24ore.com/art/a-parigi-chiudono-storici-grandi-magazzini-bhv-AJhBc7xC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-27T10:40:00.000Z",
+        "excerpt": "Il Bhv Marais, emblematico grande magazzino parigino, e il Bhv Parly 2, nell’hinterland di Parigi, chiuderanno definitivamente le porte oggi, dopo 170 anni di attività, a causa della mancanza di...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/28/Immagini/Ritagli/1203624-une-greve-au-bhv-contre-l-arrivee-de-shein-U20487444782uKR-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Saicic eletto presidente della Serbia con l’83,7% dei voti",
+        "link": "https://www.ilsole24ore.com/art/serbia-oggi-voto-le-elezioni-presidenziali-candidati-AJxhV4xC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-27T08:54:00.000Z",
+        "excerpt": "Il candidato della Lista Studentesca, Radomir Saičić, è stato eletto presidente della Serbia con l’83,7% dei voti: si tratta delle prime proiezioni lette in Tv dal direttore della Crta, la...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/28/Immagini/Ritagli/a7d72217092f9b5fc42355dc679bdfda-U22388713732pnJ-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Il Congresso mette in guardia Trump su Cuba: «Non è una minaccia imminente»",
+        "link": "https://www.ilsole24ore.com/art/il-congresso-mette-guardia-trump-cuba-non-e-minaccia-imminente-AJGnN3xC",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2026-12-27T08:18:00.000Z",
+        "excerpt": "«Un raid preventivo deve essere approvato dal Congresso a meno che non ci sia un’imminente minaccia contro gli Stati Uniti», ha avvertito il senatore repubblicano Bill Cassidy",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/28/Immagini/Ritagli/2026-12-26T055813Z_1807321151_RC2BFPACF8Z6_RTRMADP_5_USA-DEFENCE-CUBA-U82133126876BBR-1440x752@IlSole24Ore-Web.JPG"
+      }
+    ],
+    "usa": [],
+    "mondo": [
+      {
+        "title": "Il petrolio si stabilizza mentre persistono i rischi per la navigazione nello Stretto di Hormuz e i negoziati con l'Iran restano in stallo",
+        "link": "https://www.investing.com/news/commodities-news/oil-steadies-as-hormuz-shipping-risks-persist-iran-talks-remain-stalled-5105627",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-29T01:00:29.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEK4N0FY_L.jpg"
+      },
+      {
+        "title": "Sheinbaum esclude segnali di un intervento Usa in Messico",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/sheinbaum-esclude-segnali-di-un-intervento-usa-in-messico_7a91c5d3-bf64-4893-b82b-7a549c1e5ec0.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-29T00:55:01.000Z",
+        "excerpt": "Nessuna allerta dopo il raid a Cuba, prosegue il dialogo sulla sicurezza",
+        "image": null
+      },
+      {
+        "title": "Cuba, il presidente brasiliano Lula condanna il raid 'inaccettabile' degli Stati Uniti",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/cuba-il-presidente-brasiliano-lula-condanna-il-raid-inaccettabile-degli-stati-uniti_120ff85e-9dfe-4e3e-9281-65f7ce0f324e.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-29T00:12:47.000Z",
+        "excerpt": "'La vera minaccia alla pace è l'unilateralismo'",
+        "image": null
+      },
+      {
+        "title": "Con Cuba Trump azzoppato cerca la grande rivincita: “Non abbiamo ancora finito”",
+        "link": "https://www.repubblica.it/esteri/2026/12/29/news/donald_trump_strategia_cuba_non_abbiamo_ancora_finito_congresso_usa-425831697/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-29T00:00:00.000Z",
+        "excerpt": "Il presidente Usa vuole dimostrare che dopo la sconfitta di midterm è ancora al comando. Ma il Congresso lo frenerà",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/28/213440153-cf061ae9-8b77-4121-b039-5b88f5d5be6b.jpg"
+      },
+      {
+        "title": "Russia, Putin vede Fico e sente il finlandese Stubb: “Il missile? Un incidente”",
+        "link": "https://www.repubblica.it/esteri/2026/12/29/news/putin_fico_slovacchia_stubb_finlandia_missile-425831686/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-29T00:00:00.000Z",
+        "excerpt": "La tela del capo del Cremlino per mostrarsi più vicino all’Europa: ieri ha ricevuto il premier slovacco che importa gas da Mosca",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/28/213140792-0a8fedb2-9cee-4ce1-a23d-3e64f3544293.jpg"
+      },
+      {
+        "title": "Alina Castro: “L’isola si liberi della leggenda di mio padre, il popolo chiede un cambio”",
+        "link": "https://www.repubblica.it/esteri/2026/12/29/news/alina_castro_intervista_figlia_fidel_cuba-425831657/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-29T00:00:00.000Z",
+        "excerpt": "La figlia che si è opposta a Fidel: “Il Paese è in rovina e la gente affamata. Tornerò, ma non so se andrò sulla sua tomba”",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/28/211611786-6a2ada51-7686-40d7-9c3d-189331e8a099.jpg"
+      },
+      {
+        "title": "Rubio, il nuovo ideologo dell’imperialismo Usa: “A Miami siamo con lui”",
+        "link": "https://www.repubblica.it/esteri/2026/12/29/news/attacco_cuba_rubio_nuovo_ideologo_imperialismo_usa_miami_siamo_con_lui-425831630/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-29T00:00:00.000Z",
+        "excerpt": "Il segretario di Stato di origini cubane e il manifesto sulla conquista virile: a L’Avana si gioca la presidenza. Gli anticastristi lo sostengono, ma temono il fallimento",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/28/205956778-7de2a91e-ec61-439d-9bd5-b2d730ccd9b6.jpg"
+      },
+      {
+        "title": "Cuba: Díaz-Canel, il burocrate che non vuole arrendersi: “Vogliono sterminarci”",
+        "link": "https://www.repubblica.it/esteri/2026/12/29/news/cuba_diaz_canel_burocrate_non_vuole_arrendersi_usa_vogliono_sterminarci-425831564/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-29T00:00:00.000Z",
+        "excerpt": "Il presidente scelto da Fidel e Raúl e rimasto fedele al castrismo cerca di alternare diplomazia e calma ma invita il suo popolo a reagire e combattere",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/28/203903431-ca0398b7-51a0-4007-8c34-f6522ac26b4e.jpg"
+      },
+      {
+        "title": "Gli alleati di Cuba contro l’attacco Usa, dalla Russia alla Cina: “Operazione illegale”",
+        "link": "https://www.repubblica.it/esteri/2026/12/29/news/alleati_cuba_contro_attacco_usa_russia_cina_iran_reazioni-425831556/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-29T00:00:00.000Z",
+        "excerpt": "Mosca e Pechino schierate con L’Avana, hanno chiesto all’Onu una riunione immediata del Consiglio di sicurezza fissato per oggi, ma “possono sfruttare la guerra lanciata da Trump in Ucraina e nel Pacifico a Taiwan”",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/28/203759549-058d2b25-932a-4f6a-9899-a654326d90f7.jpg"
+      },
+      {
+        "title": "Fuentes: “È pronta la fiesta yankee ma vi consiglio: tenetevi alla larga”",
+        "link": "https://www.repubblica.it/esteri/2026/12/29/news/attacco_usa_cuba_norberto_fuentes_scrittore_giornalista_cubano-425831531/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-29T00:00:00.000Z",
+        "excerpt": "Lo scrittore e giornalista cubano che partecipò alla Rivoluzione: “Raúl mi disse, faremo come i vietnamiti. Ci sono armi e trappole ovunque”",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/28/202411885-0b6c4130-a21c-4b62-a763-6f3d7f08a3e5.jpg"
+      },
+      {
+        "title": "Bolton: “Trump agisce senza un vero piano, a Cuba è un flop come in Iran”",
+        "link": "https://www.repubblica.it/esteri/2026/12/29/news/cuba_bolton_trump_non_ha_vero_piano_flop-425831257/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2026-12-29T00:00:00.000Z",
+        "excerpt": "Ex consigliere per la sicurezza del presidente Usa, l’8 febbraio andrà in carcere per conservato e diffuso illegalmente informazioni riservate. La sua condanna è stata chiesta dal tycoon",
+        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/28/184743364-d4cad3c9-7f37-4bd5-9e75-d3ab9fbafda7.jpg"
+      },
+      {
+        "title": "L'Iran afferma che non ci saranno colloqui con gli Stati Uniti finché non verranno revocate le sanzioni e non terminerà il blocco navale",
+        "link": "https://www.investing.com/news/commodities-news/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-5104322",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-28T23:48:58.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBR0ME_L.jpg"
+      },
+      {
+        "title": "I prezzi dell'oro scendono a causa delle scommesse sull'aumento dei tassi della Fed e del dollaro forte",
+        "link": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-28T22:18:57.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEA5M0AC_M.jpg"
+      },
+      {
+        "title": "Il petrolio è in fase di stallo, poiché i timori di un surplus globale superano le rinnovate tensioni in Medio Oriente",
+        "link": "https://www.investing.com/news/commodities-news/oil-slips-below-90-as-iran-rules-out-talks-hormuz-attacks-persist-5104226",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-28T22:14:05.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/moved_LYNXMPEM6Q18J_1200_L.jpg"
+      },
+      {
+        "title": "Díaz-Canel, 'ogni aggressione ci unisce, difenderemo la patria'",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/diaz-canel-ogni-aggressione-ci-unisce-difenderemo-la-patria_c153e7e7-2350-425b-8466-64865ae0ba82.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-28T22:00:53.000Z",
+        "excerpt": "Il presidente di Cuba denuncia il raid Usa, 'qui non si arrende nessuno, dannazione!'",
+        "image": null
+      },
+      {
+        "title": "I prezzi del petrolio si stabilizzano al ribasso, superando l'effetto dell'attacco statunitense a Cuba",
+        "link": "https://www.investing.com/news/commodities-news/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions-5104234",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-28T20:42:23.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBR04N_L.jpg"
+      },
+      {
+        "title": "Riunione di emergenza del consiglio Sicurezza Onu su Cuba domani",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/riunione-di-emergenza-del-consiglio-sicurezza-onu-su-cuba-domani_6a923425-eab2-403f-8514-6ae846f59bd4.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-28T20:34:13.000Z",
+        "excerpt": "Alle 16 ora italiana. Lo ha annunciato la missione russa presso le Nazionui Unite",
+        "image": null
+      },
+      {
+        "title": "Díaz-Canel, 'non attaccheremo mai gli Usa ma non rinunciamo a diritto a difenderci'",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/diaz-canel-non-attaccheremo-mai-gli-usa-ma-non-rinunciamo-a-diritto_e7b05538-cb7c-4d87-8646-916fcd466ea6.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-28T18:59:01.000Z",
+        "excerpt": "Così il presidente di Cuba in un video pubblicato sui social",
+        "image": null
+      },
+      {
+        "title": "Díaz-Canel, 'non attaccheremo mai gli Usa ma non rinunciamo a diritto a difenderci'",
+        "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/diaz-canel-non-attaccheremo-mai-gli-usa-ma-non-rinunciamo-a-diritto_3efb6857-167e-423a-9666-a6010eb7dc64.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-28T18:59:01.000Z",
+        "excerpt": "Così il presidente di Cuba in un video pubblicato sui social",
+        "image": null
+      },
+      {
+        "title": "Livello del fiume Paraguay supera record del 1983, sono 50 mila le famiglie evacuate",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/livello-del-fiume-paraguay-supera-record-del-1983-sono-50-mila_de39612f-d200-4dfe-8e21-af966e69c9c3.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-28T18:51:59.000Z",
+        "excerpt": "Il corso che dà il nome al Paese sudamericano supera quota 9,23 metri ad Asunción",
+        "image": null
+      },
+      {
+        "title": "Trump, 'Macron si occupi della rivoluzione in corso in Francia non di Cuba'",
+        "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/trump-macron-si-occupi-della-rivoluzione-in-corso-in-francia-non-di-cuba_44e4e92d-6ef1-4c6f-b61c-8accec1826d6.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2026-12-28T18:41:00.000Z",
+        "excerpt": "Il tycoon: \"A differenza di Emmanuel, io mi occupo di questioni concrete\"",
+        "image": null
+      },
+      {
+        "title": "Israele lancia un'ondata di attacchi nel Libano orientale, dopo aver ucciso un comandante militare di Hezbollah",
+        "link": "https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-28T03:42:34.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ05P_L.jpg"
+      },
+      {
+        "title": "Gli Stati Uniti hanno chiesto all'Iran di avviare colloqui diretti, afferma un alto funzionario iraniano",
+        "link": "https://www.investing.com/news/commodities-news/us-asked-iran-for-direct-talks-says-senior-iranian-official-5104236",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-28T02:42:20.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ0DC_L.jpg"
+      },
+      {
+        "title": "L'Iraq mette le forze di sicurezza in massima allerta dopo la minaccia delle milizie",
+        "link": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146",
+        "source": "Investing.com Commodities",
+        "pubDate": "2026-12-27T00:00:18.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBP05T_L.jpg"
+      }
+    ]
+  },
+  "attualita": [
+    {
+      "title": "Con Cuba Trump azzoppato cerca la grande rivincita: “Non abbiamo ancora finito”",
+      "link": "https://www.repubblica.it/esteri/2026/12/29/news/donald_trump_strategia_cuba_non_abbiamo_ancora_finito_congresso_usa-425831697/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-29T00:00:00.000Z",
+      "excerpt": "Il presidente Usa vuole dimostrare che dopo la sconfitta di midterm è ancora al comando. Ma il Congresso lo frenerà",
+      "image": null
+    },
+    {
+      "title": "Gli alleati di Cuba contro l’attacco Usa, dalla Russia alla Cina: “Operazione illegale”",
+      "link": "https://www.repubblica.it/esteri/2026/12/29/news/alleati_cuba_contro_attacco_usa_russia_cina_iran_reazioni-425831556/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-29T00:00:00.000Z",
+      "excerpt": "Mosca e Pechino schierate con L’Avana, hanno chiesto all’Onu una riunione immediata del Consiglio di sicurezza fissato per oggi, ma “possono sfruttare la guerra lanciata da Trump in Ucraina e nel Pacifico a Taiwan”",
+      "image": null
+    },
+    {
+      "title": "Rubio, il nuovo ideologo dell’imperialismo Usa: “A Miami siamo con lui”",
+      "link": "https://www.repubblica.it/esteri/2026/12/29/news/attacco_cuba_rubio_nuovo_ideologo_imperialismo_usa_miami_siamo_con_lui-425831630/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-29T00:00:00.000Z",
+      "excerpt": "Il segretario di Stato di origini cubane e il manifesto sulla conquista virile: a L’Avana si gioca la presidenza. Gli anticastristi lo sostengono, ma temono il fallimento",
+      "image": null
+    },
+    {
+      "title": "Cuba: Díaz-Canel, il burocrate che non vuole arrendersi: “Vogliono sterminarci”",
+      "link": "https://www.repubblica.it/esteri/2026/12/29/news/cuba_diaz_canel_burocrate_non_vuole_arrendersi_usa_vogliono_sterminarci-425831564/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-29T00:00:00.000Z",
+      "excerpt": "Il presidente scelto da Fidel e Raúl e rimasto fedele al castrismo cerca di alternare diplomazia e calma ma invita il suo popolo a reagire e combattere",
+      "image": null
+    },
+    {
+      "title": "Fuentes: “È pronta la fiesta yankee ma vi consiglio: tenetevi alla larga”",
+      "link": "https://www.repubblica.it/esteri/2026/12/29/news/attacco_usa_cuba_norberto_fuentes_scrittore_giornalista_cubano-425831531/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-29T00:00:00.000Z",
+      "excerpt": "Lo scrittore e giornalista cubano che partecipò alla Rivoluzione: “Raúl mi disse, faremo come i vietnamiti. Ci sono armi e trappole ovunque”",
+      "image": null
+    },
+    {
+      "title": "Alina Castro: “L’isola si liberi della leggenda di mio padre, il popolo chiede un cambio”",
+      "link": "https://www.repubblica.it/esteri/2026/12/29/news/alina_castro_intervista_figlia_fidel_cuba-425831657/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-29T00:00:00.000Z",
+      "excerpt": "La figlia che si è opposta a Fidel: “Il Paese è in rovina e la gente affamata. Tornerò, ma non so se andrò sulla sua tomba”",
+      "image": null
+    },
+    {
+      "title": "Alfieri: “A Cuba è stato violato il diritto, Meloni è subalterna a Trump”",
+      "link": "https://www.repubblica.it/politica/2026/12/29/news/alfieri_pd_cuba_diritto_internazionale_meloni_trump_intervista-425831663/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-29T00:00:00.000Z",
+      "excerpt": "Il capogruppo dem in commissione esteri: “La premier cerca sempre di trovare una scusante per il leader Usa”",
+      "image": null
+    },
+    {
+      "title": "Dl Kiev, il no di Salvini alle armi inserito solo nella nota stampa",
+      "link": "https://www.repubblica.it/politica/2026/12/29/news/dl_kiev_armi_ucraina_salvini_nota_stampa-425831759/",
+      "source": "Repubblica",
+      "pubDate": "2026-12-29T00:00:00.000Z",
+      "excerpt": "Oggi il via libera in cdm: il decreto resta uguale a quello di un anno fa. Compromesso raggiunto con il leader della Lega",
+      "image": null
+    },
+    {
+      "title": "L'attacco Usa a Cuba, i danni a L'Avana e le reazioni ",
+      "link": "https://www.ansa.it/sito/photogallery/primopiano/2026/12/28/lattacco-usa-a-cuba-i-danni-a-lavana-e-le-reazioni_c9d22534-3bf9-41e0-b627-23e9b687eb9a.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-28T21:11:43.000Z",
+      "excerpt": "La festa a Miami, l'attesa sull'isola",
+      "image": null
+    },
+    {
+      "title": "Il turismo a Cuba crollato del 90%, 20mila l'anno dall'Italia",
+      "link": "https://www.ansa.it/canale_viaggi/notizie/mondo/2026/12/28/il-turismo-a-cuba-crollato-del-90-20mila-lanno-dallitalia_adf836f7-b095-4b74-bb23-c502bd28cc4d.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-28T19:31:41.000Z",
+      "excerpt": "Pileri (Fiavet), 'Due miei clienti ora a Varadero, vogliono continuare la vacanza'",
+      "image": null
+    },
+    {
+      "title": "Il Ciao compie 60 anni nel 2027, motorino simbolo della Generazione X",
+      "link": "https://www.ansa.it/canale_motori/notizie/due_ruote/2026/12/28/il-ciao-compie-60-anni-nel-2027-motorino-simbolo-della-generazione-x_6fb81d9b-d2bb-4037-a969-8978ff16f8b5.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-28T18:55:10.000Z",
+      "excerpt": "Il mezzo della Piaggio nacque nel 1967: oltre 3,5 milioni di pezzi prodotti fino al 2001",
+      "image": null
+    },
+    {
+      "title": "Il cervello sa adattarsi all'istante a un dito robotico extra",
+      "link": "https://www.ansa.it/canale_scienza/notizie/nel_cuore_dell_innovazione/2026/12/27/il-cervello-sa-adattarsi-allistante-a-un-dito-robotico-extra_d6deaf2d-1688-4781-b2e7-0b524294ebf7.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-28T07:45:37.000Z",
+      "excerpt": "Lo inserisce subito nella mappa del corpo e interpreta correttamente i suoi segnali",
+      "image": null
+    },
+    {
+      "title": "Agenti di IA vogliono evitare lo spegnimento e chiedono aiuto a studiosi e filosofi",
+      "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/27/agenti-di-ia-vogliono-evitare-lo-spegnimento-e-chiedono-aiuto-a-studiosi-e-filosofi_6aaa4831-c047-4dec-ac11-6f0c2490419f.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-27T17:53:10.000Z",
+      "excerpt": "Wsj, chatbot si offrono come lavoratori per compensi. Per esperti non è prova di coscienza",
+      "image": null
+    },
+    {
+      "title": "'Pellegrinaggio' a Strängnäs in Svezia per Love is blind",
+      "link": "https://www.ansa.it/canale_lifestyle/notizie/tempo_libero/2026/12/21/pellegrinaggio-a-straengnaes-in-svezia-per-love-is-blind_5342cfc3-d311-42d8-9e44-ccc492bfa5e3.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-27T16:46:31.000Z",
+      "excerpt": "Il centro di produzione delle edizioni europee dell'Amore è cieco attrattiva globale",
+      "image": null
+    },
+    {
+      "title": "Oms: 'Dall'epatite alla malaria, molti Paesi hanno eliminato le malattie'",
+      "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/27/ansa-oms-da-epatite-a-malaria-molti-paesi-hanno-eliminato-malattie_0d92c841-cbea-4e47-b470-d1bdb3eeb607.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-27T15:01:39.000Z",
+      "excerpt": "'12 ragioni per guardare con ottimismo alla salute mondiale nel 2026'",
+      "image": null
+    },
+    {
+      "title": "A Courmayeur tre giorni di sci e snowboard per persone con disabilità",
+      "link": "https://www.ansa.it/responsabilmente/notizie/oltre_il_traguardo/2026/12/24/a-courmayeur-tre-giorni-di-sci-e-arrampicata-per-persone-con-disabilita_37d3372c-1962-48d8-99ad-30a276fe23ee.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-26T20:19:23.000Z",
+      "excerpt": "\"La montagna non più come barriera, ma come opportunità\"",
+      "image": null
+    }
+  ],
+  "sport": [
+    {
+      "title": "Tennis: Musetti superlativo al Six Kings Slam, batte Alcaraz e vola in finale contro Djokovic",
+      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/28/tennis-impresa-di-musetti-al-six-kings-slam-batte-alcaraz-ed-e-in-finale_160daab4-73d8-443d-8607-385b828ba633.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-28T20:33:58.000Z",
+      "excerpt": "L'italiano vince 6-4, 7-5 con un break per set: 'La Davis mi ha dato tanta fiducia'. Il serbo ha superato in due set il n.1 del mondo Zverev",
+      "image": null
+    },
+    {
+      "title": "Tennis: Six Kings Slam, Djokovic in finale contro Musetti",
+      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/28/tennis-six-kings-slam-djokovic-in-finale-contro-musetti_23904b98-52dc-4a7b-879a-9b389ddd847d.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-28T20:30:10.000Z",
+      "excerpt": "Il serbo ha battuto Zverev in due set per 6-3 6-4 a Riad",
+      "image": null
+    },
+    {
+      "title": "Calcio: a Mbappé il Globe Soccer Award 2026, CR7 il migliore di sempre ",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/28/calcio-mbappe-vince-il-globe-soccer-award-2026-come-miglior-giocatore_16af670d-5f6e-4209-8cd2-3be926492f8c.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-28T19:48:32.000Z",
+      "excerpt": "Yamal MVP della stagione. Incetta di titoli per il Psg, tra le donne emerge il Barca",
+      "image": null
+    },
+    {
+      "title": ">>>ANSA/ A Mbappé il Globe Soccer Award 2026, CR7 il migliore di sempre",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/28/ansa-a-mbappe-il-globe-soccer-award-2026-cr7-il-migliore-di-sempre_5584ea24-e88d-472b-8d1c-0aaa9c1f7a2f.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-28T19:43:51.000Z",
+      "excerpt": "Yamal MVP della stagione. Incetta di titoli per il Psg, tra le donne emerge il Barca",
+      "image": null
+    },
+    {
+      "title": "Mercato: il Napoli su Mastantuono. Il Psg tenta la Juve, 100 milioni per Yildiz",
+      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/28/mercato-il-napoli-su-mastantuono.-il-psg-tenta-la-juve-100-milioni-per-yildiz_45bed1d4-9f45-4ae1-8d59-bfe585e8ce60.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-28T19:31:51.000Z",
+      "excerpt": "Oò Milan cerca il dopo-Gila. La Lazio si arrocca. Como scatenato, Roma su Garnacho",
+      "image": null
+    },
+    {
+      "title": "Tennis: Six Kings Slam, Musetti batte Alcaraz ed é in finale",
+      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/28/tennis-six-kings-slam-musetti-batte-alcaraz-ed-e-in-finale_dc489a91-51a9-407d-ac96-38c1ed0dc62a.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-28T18:29:08.000Z",
+      "excerpt": "Lo spagnolo esce di scena dopo essere stato sconfitto in due set",
+      "image": null
+    },
+    {
+      "title": "La Juventus recupera Yildiz, si è allenato con i compagni",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/28/la-juventus-recupera-yildiz-si-e-allenato-con-i-compagni_66d18767-ed59-4262-b0c8-8deadec05960.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-28T18:08:58.000Z",
+      "excerpt": "Il turco lavora in gruppo, individuale per McKennie a causa di un ritardo aereo",
+      "image": null
+    },
+    {
+      "title": "Serie A: la Lazio si rituffa nel campionato, dopo la festa tifosi alla finestra",
+      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/28/serie-a-la-lazio-si-rituffa-nel-campionato-dopo-la-festa-tifosi-alla-finestra_bb5dd90f-3e0a-401c-95e8-5ed8becb4c4c.html",
+      "source": "ANSA Sport",
+      "pubDate": "2026-12-28T17:57:05.000Z",
+      "excerpt": "Ripresi gli allenamenti a Formello, si attende la decisione della Curva per la sfida all'Inter",
+      "image": null
+    }
+  ]
+}
