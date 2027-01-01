@@ -1,22 +1,134 @@
 {
-  "lastUpdated": "2027-01-01T09:59:46.988Z",
+  "lastUpdated": "2027-01-01T18:04:05.211Z",
   "finanza": {
     "italia": [
+      {
+        "title": "Cisco è il miglior titolo del Dow nel 2026, Nike il peggiore",
+        "link": "https://it.investing.com/news/stock-market-news/cisco-e-il-miglior-titolo-del-dow-nel-2026-nike-il-peggiore-3701616",
+        "source": "Investing.com Italia",
+        "pubDate": "2027-01-01T17:54:10.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXNPEB6R0AQ_M.jpg"
+      },
+      {
+        "title": "Disoccupazione record tra i bancari svizzeri: Credit Suisse e intelligenza artificiale rivoluzionano il mercato del lavoro",
+        "link": "https://www.ilsole24ore.com/art/svizzera-disoccupazione-record-i-bancari-pesano-crollo-credit-suisse-e-l-intelligenza-artificiale-AJ0lPW2C",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2027-01-01T17:51:00.000Z",
+        "excerpt": "In Svizzera la disoccupazione tra i bancari ha raggiunto livelli record. Il crollo di Credit Suisse e l’adozione dell’intelligenza artificiale stanno ridisegnando il mercato del lavoro di una delle principali...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/02/Immagini/Ritagli/2023-06-07T204309Z_7060872_RC28E1AHVIK4_RTRMADP_5_UBS-CREDIT-SUISSE-U56488180710YTI-1440x752@IlSole24Ore-Web.JPG"
+      },
+      {
+        "title": "Moderna è il miglior titolo dell’S&P 500 nel 2026, Fair Isaac il peggiore",
+        "link": "https://it.investing.com/news/stock-market-news/moderna-miglior-titolo-sp-500-del-2026-fair-isaac-il-peggiore-3701615",
+        "source": "Investing.com Italia",
+        "pubDate": "2027-01-01T16:36:14.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/news/LYNXMPEM5L0YH_1200_L.jpg"
+      },
+      {
+        "title": "Manovra, un milione l’anno al Consiglio nazionale dei giovani:  «Garantita continuità»",
+        "link": "https://www.ilsole24ore.com/art/manovra-milione-l-anno-consiglio-nazionale-giovani-garantita-continuita-AJTDON2C",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2027-01-01T15:43:38.000Z",
+        "excerpt": "Un milione di euro l’anno per i prossimi tre anni. È quanto la legge di Bilancio 2027 destina al Consiglio nazionale dei giovani (Cng), l’organismo consultivo che rappresenta le nuove...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/02/Immagini/Ritagli/WhatsApp%20Image%202026-12-31%20at%2014.46.39-U52316324327RYl-1440x752@IlSole24Ore-Web.jpeg"
+      },
+      {
+        "title": "Condono, cedolare e bonus, tutte le novità per la casa del 2027",
+        "link": "https://www.ansa.it/sito/notizie/economia/2027/01/01/condono-cedolare-e-bonus-tutte-le-novita-per-la-casa-del-2027_21848348-d0e3-45f3-bf79-c743976a0ae3.html",
+        "source": "ANSA Economia",
+        "pubDate": "2027-01-01T15:20:31.000Z",
+        "excerpt": "Confermate le detrazioni per le ristrutturazioni e le agevolazioni sui mobili",
+        "image": null
+      },
+      {
+        "title": "Italiani a caccia di saldi, giro d'affari da 6 miliardi",
+        "link": "https://www.ansa.it/sito/notizie/economia/2027/01/01/italiani-a-caccia-di-saldi-giro-daffari-da-6-miliardi_bb21a234-afe9-4a6c-a348-1debf521fd0c.html",
+        "source": "ANSA Economia",
+        "pubDate": "2027-01-01T14:06:43.000Z",
+        "excerpt": "Si parte in Valle d'Aosta, dal 5 gennaio in tutta Italia",
+        "image": null
+      },
+      {
+        "title": "Venticinque anni con l'euro, cemento dell'integrazione europea e faro per l'Ue",
+        "link": "https://www.ansa.it/sito/notizie/economia/2027/01/01/venticinque-anni-con-leuro-cemento-dellintegrazione-europea-e-faro-per-lue_cf70fcdb-82f0-4344-b48a-2f93f31904ec.html",
+        "source": "ANSA Economia",
+        "pubDate": "2027-01-01T12:49:03.000Z",
+        "excerpt": "Un quarto di secolo nell'anno più pericoloso per il futuro comune dei Ventisette",
+        "image": null
+      },
+      {
+        "title": "Attacco informatico ad A2A, violati dati anagrafici e di contatto",
+        "link": "https://www.ilsole24ore.com/art/attacco-informatico-ad-a2a-violati-dati-anagrafici-e-contatto-AJbocG2C",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2027-01-01T12:46:12.000Z",
+        "excerpt": "Interessati i dati personali relativi ad alcuni clienti di A2A Energia. Operazione condotta con AI",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/02/Immagini/Ritagli/sede-a2a-milano-Imagoeconomica_1370945-U25615413783zLK-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Confcommercio: 16 milioni di famiglie a caccia di saldi, budget 137 euro",
+        "link": "https://www.ansa.it/sito/notizie/economia/2027/01/01/confcommercio-16-milioni-di-famiglie-a-caccia-di-saldi-budget-137-euro_61af7343-5b37-4ef3-8c19-860867683748.html",
+        "source": "ANSA Economia",
+        "pubDate": "2027-01-01T12:33:52.000Z",
+        "excerpt": "'Attenzione al prezzo e al capo'. Felloni, spesa stabile",
+        "image": null
+      },
+      {
+        "title": "Il Papa richiama alla responsabilità: «Non si facciano scelte di morte»",
+        "link": "https://www.ilsole24ore.com/art/il-papa-richiama-responsabilita-non-si-facciano-scelte-morte-AJuGXE2C",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2027-01-01T11:41:02.000Z",
+        "excerpt": "Leone XIV: «Noi possiamo anche disprezzarla ma la pace esiste»",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/02/Immagini/Ritagli/LP_25063636-U10653438680NjN-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Saldi al via, 16 milioni di famiglie a caccia di affari, budget 137 euro",
+        "link": "https://www.ansa.it/sito/notizie/economia/2027/01/01/confcom-16-milioni-di-famiglie-a-caccia-di-saldi-budget-137-euro_916d0f90-0c35-469d-b3d1-41387090d6d7.html",
+        "source": "ANSA Economia",
+        "pubDate": "2027-01-01T11:31:33.000Z",
+        "excerpt": "Dal 5 gennaio in tutta Italia. Confcom: 'Attenzione al prezzo e al capo'",
+        "image": null
+      },
       {
         "title": "Rincari in vista per le sigarette, nel 2027 doppio rialzo delle accise",
         "link": "https://www.ansa.it/sito/notizie/economia/2027/01/01/rincari-in-vista-per-le-sigarette-nel-2027-doppio-rialzo-delle-accise_b3ec901d-01f0-4c5c-b05e-a2d078f10718.html",
         "source": "ANSA Economia",
-        "pubDate": "2027-01-01T09:46:58.000Z",
+        "pubDate": "2027-01-01T11:30:24.000Z",
         "excerpt": "Il primo scatta a gennaio, il secondo a inizio luglio",
         "image": null
       },
       {
-        "title": "Riparte la guerra commerciale, nuovi dazi Usa contro il Canada. E Pechino risponde a Trump",
-        "link": "https://www.repubblica.it/economia/2027/01/01/news/auto_cinesi_usa_cina_dazi_canada_guerra_commerciale-425839203/?rss",
-        "source": "Repubblica Economia",
-        "pubDate": "2027-01-01T09:46:57.000Z",
-        "excerpt": "Dopo lo stop Usa alle auto cinesi, il Paese annuncia ritorsioni: “Decisione spregevole”",
-        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/101248393-82b4ad25-432b-48d2-812a-06f52b7b020e.jpg"
+        "title": "L'aeroporto di Venezia raggiunge il record di 13 milioni di passeggeri",
+        "link": "https://www.ansa.it/sito/notizie/economia/2027/01/01/laeroporto-di-venezia-raggiunge-il-record-di-13-milioni-di-passeggeri_812356c1-ff4f-4ab2-9100-441da2b2c8fd.html",
+        "source": "ANSA Economia",
+        "pubDate": "2027-01-01T11:18:22.000Z",
+        "excerpt": "Marchi, nel 2026 si sono concretizzati progetti importanti",
+        "image": null
+      },
+      {
+        "title": "Scatta l'aumento dei pedaggi autostradali, da oggi +2,1%",
+        "link": "https://www.ansa.it/sito/notizie/economia/2027/01/01/scatta-laumento-dei-pedaggi-autostradali-da-oggi-21_9cbe91ec-c8dc-499f-98b5-f5a1a53e3003.html",
+        "source": "ANSA Economia",
+        "pubDate": "2027-01-01T10:54:30.000Z",
+        "excerpt": "Mit, rincaro 'contenuto e in linea con l'inflazione programmata'",
+        "image": null
+      },
+      {
+        "title": "Manovra 2027, doppio aumento delle accise sulle sigarette: rincari in vista",
+        "link": "https://www.ilsole24ore.com/art/il-2027-porta-se-doppio-aumento-accise-sigarette-rincari-vista-AJ2JMB2C",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2027-01-01T10:31:00.000Z",
+        "excerpt": "Si tratta di 13 centesimi di sola accisa fissa in più per un pacchetto da venti",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/02/Immagini/Ritagli/Imagoeconomica_29872-U14144085116kim-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Ricambio generazionale, sfida per il 30% delle aziende",
+        "link": "https://www.ilsole24ore.com/art/ricambio-generazionale-sfida-il-30percento-aziende-AJo6KF0C",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2027-01-01T10:26:51.000Z",
+        "excerpt": "Per il Cnel coinvolto già l’11,8% degli addetti Il CsC: le imprese si organizzano, con l’81,2% che prevede misure per i giovani e il 77,1% per i senior. Istat e Bankitalia: entro il 2040 rischiamo di perdere tre milioni ",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/30/Immagini/Ritagli/AdobeStock_235180194-U77024632784CGg-1440x752@IlSole24Ore-Web.jpeg"
       },
       {
         "title": "TotalEnergies investirà altri 166 milioni di dollari nella JV con Adani Green",
@@ -27,34 +139,18 @@
         "image": "https://content-media.investing.com/news/LYNXNPEC0Q1B5_M.jpg"
       },
       {
-        "title": "Il gap dell’Europa sull’IA: ultima chiamata per Bruxelles",
-        "link": "https://www.repubblica.it/economia/2027/01/01/news/il_gap_dell_europa_sull_ia_ultima_chiamata_per_bruxelles-425821577/?rss",
-        "source": "Repubblica Economia",
-        "pubDate": "2027-01-01T09:00:00.000Z",
-        "excerpt": "Cresce il gap tra Ue e superpotenze. Bria: “Pechino governa le terre rare, negli Usa il potere politico si è fuso con quello tecnologico. C’è un vero interruttore capace di uccidere l’economia europea”",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/23/145657041-4683026c-f26a-4037-b945-b276cf817cca.jpg"
-      },
-      {
         "title": "Mobili, elettrodomestici, spese veterinarie e scuola: ecco i bonus del 2027",
         "link": "https://www.ilsole24ore.com/art/mobili-elettrodomestici-spese-veterinarie-e-scuola-ecco-bonus-2027-AJVAP81C",
         "source": "Il Sole 24 Ore",
-        "pubDate": "2027-01-01T08:46:54.000Z",
+        "pubDate": "2027-01-01T08:46:00.000Z",
         "excerpt": "In sintesi i principali sconti introdotti dalla manovra",
         "image": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/02/Immagini/Ritagli/AdobeStock_2236107302-U47872256041gFx-1440x752@IlSole24Ore-Web.jpeg"
-      },
-      {
-        "title": "Confcom, 16 milioni di famiglie a caccia di saldi, budget 137 euro",
-        "link": "https://www.ansa.it/sito/notizie/economia/2027/01/01/confcom-16-milioni-di-famiglie-a-caccia-di-saldi-budget-137-euro_916d0f90-0c35-469d-b3d1-41387090d6d7.html",
-        "source": "ANSA Economia",
-        "pubDate": "2027-01-01T08:31:46.000Z",
-        "excerpt": "'Attenzione al prezzo e al capo'. Felloni, spesa stabile",
-        "image": null
       },
       {
         "title": "Meloni a Mattarella: «Lavoriamo a ordine mondiale basato su pace e diritto». Schlein: «Il discorso è bussola per il nuovo anno» ",
         "link": "https://www.ilsole24ore.com/art/meloni-mattarella-lavoriamo-ordine-mondiale-basato-pace-e-diritto-schlein-il-discorso-e-bussola-il-nuovo-anno-AJG2o71C",
         "source": "Il Sole 24 Ore",
-        "pubDate": "2027-01-01T07:59:29.000Z",
+        "pubDate": "2027-01-01T07:59:00.000Z",
         "excerpt": "Nel suo 12° messaggio di fine anno il presidente della Repubblica Sergio Mattarella ha alternato preoccupazione a messaggi di fiducia",
         "image": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/02/Immagini/Ritagli/e2e94e4bbf189d37301b214be7123c46-U43641562327UQt-1440x752@IlSole24Ore-Web.jpg"
       },
@@ -80,31 +176,15 @@
         "source": "Investing.com Italia",
         "pubDate": "2027-01-01T04:46:11.000Z",
         "excerpt": "",
-        "image": null
+        "image": "https://content-media.investing.com/news/LYNXMPEBBR0PM_M.jpg"
       },
       {
-        "title": "Anthropic: Claude ha inviato dati degli utenti a terze parti \"involontariamente\"",
+        "title": "Anthropic: Claude ha inviato dati degli utenti a terzi \"involontariamente\"",
         "link": "https://it.investing.com/news/stock-market-news/anthropic-claude-ha-inviato-dati-degli-utenti-a-terze-parti-involontariamente-3701552",
         "source": "Investing.com Italia",
         "pubDate": "2027-01-01T04:11:34.000Z",
         "excerpt": "",
-        "image": null
-      },
-      {
-        "title": "Pensioni, ecco i tagli della Befana: chi non recupera l’inflazione e chi ha la clausola di garanzia",
-        "link": "https://www.repubblica.it/economia/dossier/manovra-finanziaria-legge-di-bilancio/2027/01/01/news/pensioni_ecco_i_tagli_della_befana_chi_non_recupera_l_inflazione_e_chi_ha_la_clausola_di_garanzia-425838775/?rss",
-        "source": "Repubblica Economia",
-        "pubDate": "2027-01-01T04:00:00.000Z",
-        "excerpt": "Gli assegni in pagamento il 4 gennaio alle Poste e il 5 in banca. La stretta sulla rivalutazione vale quasi 15 miliardi in dieci anni. Cinque fasce protette per evitare che chi oggi prende di più domani prenda di meno",
-        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/021645489-3bc512cb-bb75-4105-b15a-099363d6a417.jpg"
-      },
-      {
-        "title": "Isee da rifare nel 2027 per assegno unico e gli altri bonus. Come recuperare la documentazione",
-        "link": "https://www.repubblica.it/economia/diritti-e-consumi/fisco/2027/01/01/news/isee_da_rifare_nel_2027_per_assegno_unico_e_gli_altri_bonus_come_recuperare_la_documentazione-425838798/?rss",
-        "source": "Repubblica Economia",
-        "pubDate": "2026-12-31T23:00:00.000Z",
-        "excerpt": "la via più veloce e naturale è la Dsu precompilata accessibile direttamente dal Portale unico Isee sul sito dell’Inps. Oppure bisogna rivolgersi a un Caf",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/31/192422284-efed9189-d398-4d0e-8ab6-49169417db9d.jpg"
+        "image": "https://content-media.investing.com/news/LYNXMPEB0M0CA_M.jpg"
       },
       {
         "title": "I rendimenti canadesi balzano al rialzo, il biennale sale di oltre 70 pb nel 2026",
@@ -113,153 +193,33 @@
         "pubDate": "2026-12-31T22:29:33.000Z",
         "excerpt": "",
         "image": "https://content-media.investing.com/news/LYNXMPEA9U12P_M.jpg"
-      },
-      {
-        "title": "Il nuovo robot Optimus Gen 3 di Tesla gioca a calcio. Ma regge un turno intero?",
-        "link": "https://it.investing.com/news/stock-market-news/il-nuovo-robot-optimus-gen-3-di-tesla-gioca-a-calcio-ma-regge-un-turno-intero-3701438",
-        "source": "Investing.com Italia",
-        "pubDate": "2026-12-31T21:16:08.000Z",
-        "excerpt": "",
-        "image": "https://content-media.investing.com/news/moved_small-LYNXMPEM3M1GQ_1200_L.jpg"
-      },
-      {
-        "title": "Nvidia chiude il 2026 con un calo del 28%, bruciando 1.300 miliardi",
-        "link": "https://it.investing.com/news/stock-market-news/nvidia-chiude-il-2026-con-un-calo-del-28-bruciando-1300-miliardi-3701428",
-        "source": "Investing.com Italia",
-        "pubDate": "2026-12-31T21:08:14.000Z",
-        "excerpt": "",
-        "image": "https://content-media.investing.com/news/LYNXNPEB670Y6_M.jpg"
-      },
-      {
-        "title": "Mattarella: no alla politica delle cannoniere e a un nuovo colonialismo",
-        "link": "https://www.ilsole24ore.com/art/mattarella-no-politica-cannoniere-e-un-nuovo-colonialismo-AJ5Kys1C",
-        "source": "Il Sole 24 Ore",
-        "pubDate": "2026-12-31T19:44:00.000Z",
-        "excerpt": "Sull’intelligenza artificiale: straordinarie potenzialità ma c’è il rischio di allarmanti scenari di distruzione",
-        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/01/Immagini/Ritagli/b07e2a98d802b64983944e1613602d17(2)-U11400842627ERc-1440x752@IlSole24Ore-Web.jpg"
-      },
-      {
-        "title": "Mattarella, Capodanno con figli e nipoti al Quirinale",
-        "link": "https://www.ilsole24ore.com/art/mattarella-capodanno-figli-e-nipoti-quirinale-AJpyXt1C",
-        "source": "Il Sole 24 Ore",
-        "pubDate": "2026-12-31T19:38:00.000Z",
-        "excerpt": "I primi impegni del 2027",
-        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/01/Immagini/Ritagli/1062358ca6912ca6190423aa521bfa54-U80630106115fVs-1440x752@IlSole24Ore-Web.jpg"
-      },
-      {
-        "title": "Ucraina, decreto in Gazzetta: prorogata l’assistenza sanitaria per gli sfollati",
-        "link": "https://www.ilsole24ore.com/art/ucraina-decreto-gazzetta-prorogata-l-assistenza-sanitaria-gli-sfollati-AJelEl1C",
-        "source": "Il Sole 24 Ore",
-        "pubDate": "2026-12-31T17:10:00.000Z",
-        "excerpt": "Il decreto legge proroga l’autorizzazione alla cessione di mezzi, materiali ed equipaggiamenti militari e di difesa civile, con priorità per quelli logistici, sanitari, ad uso civile e di protezione dagli attacchi aerei,",
-        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/01/Immagini/Ritagli/AdobeStock_374663586-U12686823111MBQ-1440x752@IlSole24Ore-Web.jpeg"
-      },
-      {
-        "title": "Milleproroghe in Gazzetta, rinvio di un anno per gli arretrati dei magistrati",
-        "link": "https://www.ilsole24ore.com/art/milleproroghe-gazzetta-rinvio-un-anno-gli-arretrati-magistrati-AJ5ygd1C",
-        "source": "Il Sole 24 Ore",
-        "pubDate": "2026-12-31T17:06:00.000Z",
-        "excerpt": "La proroga dell’assistenza sanitaria per gli sfollati ucraini anche nel 2027 e nel 2028 entra nel decreto Ucraina",
-        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/01/Immagini/Ritagli/AdobeStock_479403915_Editorial_Use_Only-U83120550426gce-1440x752@IlSole24Ore-Web.jpeg"
-      },
-      {
-        "title": "Capodanno, la rivincita delle lenticchie: tornate in auge grazie a Castelluccio e alle altre Ipg",
-        "link": "https://www.repubblica.it/economia/2026/12/31/news/capodanno_la_rivincita_delle_lenticchie_tornate_in_auge_grazie_a_castelluccio_e_alle_altre_ipg-425838660/?rss",
-        "source": "Repubblica Economia",
-        "pubDate": "2026-12-31T16:54:19.000Z",
-        "excerpt": "Piatto tipico della cena della vigilia, erano quasi scomparse tra gli anni Ottanta e Novanta. Valorizzate solo le produzioni di eccellenza: un chilo di prodotto può arrivare a 5,50 euro, rileva Cia-Agricoltori italiani",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/31/175356452-dc82418f-98bb-40f4-a512-8cd72a99c213.jpg"
-      },
-      {
-        "title": "«Vado a vivere in Sardegna», quasi 3mila domande per i bonus nuovi residenti",
-        "link": "https://www.ilsole24ore.com/art/vado-vivere-sardegna-quasi-3-mila-domande-i-bonus-nuovi-residenti-AJJAYo1C",
-        "source": "Il Sole 24 Ore",
-        "pubDate": "2026-12-31T16:11:00.000Z",
-        "excerpt": "Quasi 3 mila under 40 torneranno in Sardegna. O meglio, prenderanno residenza, per almeno cinque anni, e si gioveranno di un bonus economico variabile tra i 20 mila e i...",
-        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/31/Immagini/Ritagli/AdobeStock_2264201532_20261231170830-U20157854308JDj-1440x752@IlSole24Ore-Web.jpeg"
-      },
-      {
-        "title": "Saldi, si parte il 5 gennaio con l’eccezione  della Valle d’Aosta che anticipa al 2",
-        "link": "https://www.ilsole24ore.com/art/saldi-si-parte-5-gennaio-l-eccezione-valle-d-aosta-che-anticipa-2-AJQEz7zC",
-        "source": "Il Sole 24 Ore",
-        "pubDate": "2026-12-31T15:51:35.000Z",
-        "excerpt": "La durata media degli sconti è di 60 giorni ma, in qualche caso si arriva anche a 89",
-        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/30/Immagini/Ritagli/image-U56248815778JAk-1440x752@IlSole24Ore-Web.jpg"
-      },
-      {
-        "title": "Cybersicurezza, tutti gli allarmi delle banche da Amsterdam a Hong Kong",
-        "link": "https://www.repubblica.it/economia/2026/12/31/news/cybersicurezza_tutti_gli_allarmi_delle_banche_da_amsterdam_a_hong_kong-425838462/?rss",
-        "source": "Repubblica Economia",
-        "pubDate": "2026-12-31T15:28:52.000Z",
-        "excerpt": "L’allarme non è limitato all’Italia, ma è di portata mondiale: in queste ore lo stop precauzionale della banca olandese ASN. E in Asia si contano una quindicina di attacchi e blocchi solo negli ultimi dieci giorni",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/31/162830994-fe11abb1-04d1-4836-92cf-a188b4804c11.jpg"
-      },
-      {
-        "title": "Borsa: Europa contrastata a fine anno, Parigi -0,32%, Londra +0,05%",
-        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/31/borsa-europa-contrastata-a-fine-anno-parigi-032-londra-005_0e24732e-825d-4647-920b-20d548aa42ad.html",
-        "source": "ANSA Economia",
-        "pubDate": "2026-12-31T14:25:09.000Z",
-        "excerpt": "Il balzo del greggio spinge i petroliferi e frena le compagnie aeree",
-        "image": null
-      },
-      {
-        "title": "Stop Usa alle auto cinesi fino al 2042. “Sono un rischio per la sicurezza”",
-        "link": "https://www.repubblica.it/economia/2026/12/31/news/stop_usa_alle_auto_cinesi_fino_al_2042_sono_un_rischio_per_la_sicurezza-425838233/?rss",
-        "source": "Repubblica Economia",
-        "pubDate": "2026-12-31T13:41:59.000Z",
-        "excerpt": "La protesta di Pechino: “Forte insoddisfazione e ferma opposizione\" al provvedimento",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/31/144148809-0bf97657-c550-4b36-81b4-23947f25627a.jpg"
-      },
-      {
-        "title": "Prosegue il balzo del greggio e del gas dopo gli incidenti di Hormuz",
-        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/31/prosegue-il-balzo-del-greggio-e-del-gas-dopo-gli-incidenti-di-hormuz_3e38defc-a071-4806-acc9-35bac0dfee46.html",
-        "source": "ANSA Economia",
-        "pubDate": "2026-12-31T13:23:46.000Z",
-        "excerpt": "Il Brent sopra quota 89 dollari mentre il metano supera i 66,5 euro",
-        "image": null
-      },
-      {
-        "title": "Uilm-Fismic, licenziati via email 40 lavoratori della Logitech di Melfi",
-        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/31/uilm-fismic-licenziati-via-email-40-lavoratori-della-logitech-di-melfi_a2168cd9-9e90-4d10-813c-098af87eca2f.html",
-        "source": "ANSA Economia",
-        "pubDate": "2026-12-31T13:02:11.000Z",
-        "excerpt": "'Un atto di inaudita gravità e di totale irresponsabilità sociale'",
-        "image": null
-      },
-      {
-        "title": "Terme&Spa, nel 2027 attese nuove acquisizioni",
-        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/31/termespa-nel-2027-attese-nuove-acquisizioni_9644b16a-8035-4331-a8f2-0cadd1afedd7.html",
-        "source": "ANSA Economia",
-        "pubDate": "2026-12-31T12:31:54.000Z",
-        "excerpt": "Del Regno: 'Vogliamo essere punto di riferimento europeo di wellness e healthy longevity'",
-        "image": null
-      },
-      {
-        "title": "Caregiver familiari, da lunedì 4 gennaio al via le domande di riconoscimento all'Inps",
-        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/31/caregiver-familiari-da-lunedi-4-gennaio-al-via-le-domande-di-riconoscimento-allinps_e99d2767-fc82-49a6-b03c-911e501ed515.html",
-        "source": "ANSA Economia",
-        "pubDate": "2026-12-31T12:27:59.000Z",
-        "excerpt": "'Non è un clic day', chiarisce l'Istituto nel fornire spiegazioni in una circolare",
-        "image": null
-      },
-      {
-        "title": "Venticinque anni fa l’euro iniziava la sua scalata: oggi 31 miliardi di banconote in circolazione",
-        "link": "https://www.repubblica.it/economia/2026/12/31/news/l_euro_compie_25_anni_i_festeggiamenti_della_bce_le_nuove_banconote_e_la_versione_digitale-425837967/?rss",
-        "source": "Repubblica Economia",
-        "pubDate": "2026-12-31T12:03:50.000Z",
-        "excerpt": "Passato da 12 a 21 Paesi, è la seconda valuta più usata al mondo dopo il dollaro Usa: il valore complessivo si è moltiplicato per sette, superando i 1.600 miliardi. Illuminazioni speciali per celebrare l’anniversario nel",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/31/122254338-56a02ef0-f034-4a38-8ad9-679b5000bae5.jpg"
-      },
-      {
-        "title": "Bankitalia celebra i 25 anni dell'euro, installazione su Palazzo Koch",
-        "link": "https://www.ansa.it/sito/notizie/economia/2026/12/31/bankitalia-celebra-i-25-anni-delleuro-installazione-su-palazzo-koch_8070d2e7-519b-42c6-a342-92da4e8c4645.html",
-        "source": "ANSA Economia",
-        "pubDate": "2026-12-31T11:49:27.000Z",
-        "excerpt": "Altre iniziative celebrative in programma per tutto il 2027",
-        "image": null
       }
     ],
     "europa": [
+      {
+        "title": "L’Avana ammette: nell’impianto colpito dagli Usa si costruivano droni ma «a scopo difensivo»",
+        "link": "https://www.ilsole24ore.com/art/l-avana-nell-impianto-colpito-usa-si-costruivano-droni-a-scopo-difensivo-AJOeiT2C",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2027-01-01T17:22:00.000Z",
+        "excerpt": "Pareti annerite e crivellate di fori, macerie in un capannone, macchinari industriali e frammenti degli elettrodomestici che uscivano da quelle linee. È quanto resta di una parte dell’impianto portuale dell’Avana...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/02/Immagini/Ritagli/2027-01-01T161600Z_1637219580_RC2RJPA26JED_RTRMADP_5_CUBA-CRISIS-U20814036254LGr-1440x752@IlSole24Ore-Web.JPG"
+      },
+      {
+        "title": "Strage di migranti al largo della Tunisia, donne e bambini tra i 25 morti ",
+        "link": "https://www.ilsole24ore.com/art/strage-migranti-largo-tunisia-donne-e-bambini-i-25-morti-AJeioD2C",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2027-01-01T11:12:45.000Z",
+        "excerpt": "Strage di fine anno al largo della Tunisia: almeno 25 le vittime, tra cui molti bambini, sono morte in mare dopo che il gommone su cui erano a bordo ha...",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/02/20/Immagini/Ritagli/2026-02-17T123857Z_1064487412_RC2Y4GAPY9UN_RTRMADP_5_UN-RIGHTS-LIBYA-U27261163233zxu-1440x752@IlSole24Ore-Web.JPG"
+      },
+      {
+        "title": "La Route 66 diventa patrimonio storico nazionale Usa nell’anno del centenario",
+        "link": "https://www.ilsole24ore.com/art/la-route-66-diventa-patrimonio-storico-nazionale-usa-nell-anno-centenario-AJYtVB2C",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2027-01-01T10:11:00.000Z",
+        "excerpt": "La US Highway 66, la strada del sogno americano che collegava Chicago alla California, con il capolinea successivamente portato a Santa Monica, diventa ufficialmente patrimonio storico nazionale degli Stati Uniti....",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/02/Immagini/Ritagli/01-U44622478235MtD-1440x752@IlSole24Ore-Web.jpg"
+      },
       {
         "title": "Trump,  rialzo dazi su import automotive dal Canada. Bando auto cinesi, Pechino reagisce",
         "link": "https://www.ilsole24ore.com/art/trump-rialzo-dazi-import-automotive-canada-bando-auto-cinesi-pechino-reagisce-AJoNc81C",
@@ -277,7 +237,7 @@
         "image": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/02/Immagini/Ritagli/2026-12-30T165309Z_1265412028_RC2Y8EA0MDMV_RTRMADP_5_CUBA-CRISIS-PEOPLE-U30776704435ONU-1440x752@IlSole24Ore-Web.JPG"
       },
       {
-        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "title": "Aon annuncia modifiche agli incarichi dirigenziali e aggiornamenti delle retribuzioni",
         "link": "https://www.investing.com/news/sec-filings/aon-announces-executive-assignment-changes-and-compensation-updates-93CH-5109570",
         "source": "Investing.com Eurozona",
         "pubDate": "2026-12-31T23:59:10.000Z",
@@ -285,7 +245,7 @@
         "image": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg"
       },
       {
-        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "title": "Intel nomina Vishnu Venkatesh Chief Accounting Officer, con decorrenza da febbraio",
         "link": "https://www.investing.com/news/sec-filings/intel-appoints-vishnu-venkatesh-as-chief-accounting-officer-effective-february-93CH-5109569",
         "source": "Investing.com Eurozona",
         "pubDate": "2026-12-31T23:55:03.000Z",
@@ -293,7 +253,7 @@
         "image": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg"
       },
       {
-        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "title": "Atlantic American proroga il termine per la presentazione del bilancio ai sensi del contratto di credito",
         "link": "https://www.investing.com/news/sec-filings/atlantic-american-extends-deadline-for-financial-statement-delivery-under-credit-agreement-93CH-5109568",
         "source": "Investing.com Eurozona",
         "pubDate": "2026-12-31T23:51:14.000Z",
@@ -301,7 +261,7 @@
         "image": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg"
       },
       {
-        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "title": "Endra Life Sciences modifica l'accordo di fusione e proroga il termine per il perfezionamento",
         "link": "https://www.investing.com/news/sec-filings/endra-life-sciences-amends-merger-agreement-extends-closing-deadline-93CH-5109564",
         "source": "Investing.com Eurozona",
         "pubDate": "2026-12-31T23:46:49.000Z",
@@ -309,7 +269,7 @@
         "image": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg"
       },
       {
-        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "title": "Gli azionisti di New Providence Acquisition Corp. III approvano il revisore e rieleggono gli amministratori",
         "link": "https://www.investing.com/news/sec-filings/new-providence-acquisition-corp-iii-shareholders-approve-auditor-and-reelect-directors-93CH-5109545",
         "source": "Investing.com Eurozona",
         "pubDate": "2026-12-31T23:41:23.000Z",
@@ -317,7 +277,7 @@
         "image": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg"
       },
       {
-        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "title": "Gli azionisti di iSpecimen approvano l'elezione del consigliere, il raggruppamento azionario e il trasferimento in Nevada",
         "link": "https://www.investing.com/news/sec-filings/ispecimen-stockholders-approve-director-election-reverse-split-and-move-to-nevada-93CH-5109543",
         "source": "Investing.com Eurozona",
         "pubDate": "2026-12-31T23:37:08.000Z",
@@ -325,7 +285,7 @@
         "image": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg"
       },
       {
-        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "title": "Nakamoto Inc. nomina Amanda Fabiano Chief Operating Officer nell'ambito di un nuovo contratto di lavoro",
         "link": "https://www.investing.com/news/sec-filings/nakamoto-inc-appoints-amanda-fabiano-as-chief-operating-officer-under-new-employment-agreement-93CH-5109539",
         "source": "Investing.com Eurozona",
         "pubDate": "2026-12-31T23:32:30.000Z",
@@ -333,7 +293,7 @@
         "image": "https://content-media.investing.com/news/moved_LYNXMPEM40318_1200_L.jpg"
       },
       {
-        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "title": "SmartStop Self Storage REIT annuncia la dichiarazione dei dividendi per gennaio 2027",
         "link": "https://www.investing.com/news/sec-filings/smartstop-self-storage-reit-announces-january-2027-dividend-declaration-93CH-5109530",
         "source": "Investing.com Eurozona",
         "pubDate": "2026-12-31T23:28:48.000Z",
@@ -355,124 +315,84 @@
         "pubDate": "2026-12-31T12:04:00.000Z",
         "excerpt": "Tingting Liu è un’avvenente avvocata cinese che lavorava per un importante studio legale americano. Il grande pubblico non sapeva nulla di lei fino a poche re fa, quando è finita...",
         "image": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/01/Immagini/Ritagli/Ha00siXawAAzQ1H-U02642242233LPW-1440x752@IlSole24Ore-Web.png"
-      },
-      {
-        "title": "India, valanga su villaggio nel Kashmir: si temono 60 morti",
-        "link": "https://www.ilsole24ore.com/art/india-valanga-villaggio-kashmir-si-temono-60-morti-AJ0CRc1C",
-        "source": "Il Sole 24 Ore Mondo",
-        "pubDate": "2026-12-31T09:10:00.000Z",
-        "excerpt": "«Circa 60 persone» potrebbero aver perso la vita dopo che una valanga di neve ha colpito un villaggio nella regione del Kashmir amministrata dall’India: lo ha dichiarato il ministro capo...",
-        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/01/Immagini/Ritagli/2026-12-31T081024Z_1100828666_RC2WEPA1XXNH_RTRMADP_5_ASIA-WEATHER-INDIA-U07544587146Pwz-1440x752@IlSole24Ore-Web.JPG"
-      },
-      {
-        "title": "Turchia, almeno 23 morti e 25 feriti in incidente di autobus turistico ",
-        "link": "https://www.ilsole24ore.com/art/turchia-almeno-23-morti-e-25-feriti-incidente-autobus-turistico-AJmzCY1C",
-        "source": "Il Sole 24 Ore Mondo",
-        "pubDate": "2026-12-31T07:16:24.000Z",
-        "excerpt": "Il veicolo è precipitato in un dirupo a causa del fondo ghiacciato",
-        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/01/Immagini/Ritagli/bus-turchia-U07703717648rHO-1440x752@IlSole24Ore-Web.png"
       }
     ],
     "usa": [],
     "mondo": [
       {
-        "title": "Kiev: 'Sei morti e 15 feriti in violazioni della tregua da parte dei russi'",
-        "link": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/kiev-sei-morti-e-15-feriti-in-violazioni-della-tregua-da-parte-dei-russi_d4e0aba8-b397-4c3b-8458-adf5208d585a.html",
+        "title": "Ex ambasciatore cubano, 'i Castro preferirebbero morire piuttosto che lasciare Cuba'",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/ex-ambasciatore-cubano-i-castro-preferirebbero-morire-piuttosto-che-lasciare-cuba_30bad366-08fc-472b-9a07-d9cbc8cf385f.html",
         "source": "ANSA Mondo",
-        "pubDate": "2027-01-01T08:59:03.000Z",
-        "excerpt": "Le forze armate ucraine riportano di diversi attacchi con droni e bombardamenti",
+        "pubDate": "2027-01-01T17:18:34.000Z",
+        "excerpt": "Carlos Alzugaray al Nyt , 'escludo la possibilità di un esilio negoziato con gli Usa'",
         "image": null
       },
       {
-        "title": "Media: 'Almeno 13 morti in raid israeliani su Gaza'. Hamas: 'Pericolosa escalation'",
-        "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/media-almeno-13-morti-in-raid-israeliani-su-gaza.-hamas-pericolosa-escalation_425b4970-450d-4d8d-9a56-2fc716c52ed6.html",
+        "title": "Musk l'uomo più ricco del mondo nel 2026, ha un patrimonio di 953 miliardi",
+        "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/musk-luomo-piu-ricco-del-mondo-nel-2026-ha-un-patrimonio-di-953_96d6550a-8210-4d96-adbf-38872ecac1dc.html",
         "source": "ANSA Mondo",
-        "pubDate": "2027-01-01T08:47:43.000Z",
-        "excerpt": "Tra le vittime due bambini e due donne. L'Idf: 'Uccisi due membri del gruppo terroristico'",
+        "pubDate": "2027-01-01T17:09:37.000Z",
+        "excerpt": "Forbes, 'cifra supera il valore di mercato di Samsung e il Pil dell'Argentina'",
         "image": null
       },
       {
-        "title": "Indagine su Epstein nel New Mexico, 'portò ragazza inglese nel ranch Zorro'",
-        "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/indagine-su-epstein-nel-new-mexico-porto-ragazza-inglese-nel-ranch_eabd03e9-7726-4d31-9baf-f28f3f587484.html",
+        "title": "Manifestazioni Hezbollah in Libano, oltre 20 militari feriti",
+        "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/manifestazioni-hezbollah-in-libano-oltre-20-militari-feriti_7fe5fc35-ea34-458b-a506-e0864326ba2c.html",
         "source": "ANSA Mondo",
-        "pubDate": "2027-01-01T08:17:28.000Z",
-        "excerpt": "Anche il principe Andrea avrebbe passato tre giorni nella tenuta",
+        "pubDate": "2027-01-01T17:06:48.000Z",
+        "excerpt": "L'esercito promette di intervenire con fermezza",
         "image": null
       },
       {
-        "title": "Indagine su Epstein nel New Mexico, 'portò ragazza inglese nel ranch Zorro'",
-        "link": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/indagine-su-epstein-nel-new-mexico-porto-ragazza-inglese-nel-ranch_e39ad838-8c41-456f-82da-172df3dc47b9.html",
+        "title": "Media, via libera commissione a piano Trump su quattro progetti a Washington",
+        "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/media-via-libera-commissione-a-piano-trump-su-quattro-progetti-a-washington_be45b580-74c6-4857-afc1-82b90c8f6c20.html",
         "source": "ANSA Mondo",
-        "pubDate": "2027-01-01T08:17:28.000Z",
-        "excerpt": "Anche il principe Andrea avrebbe passato tre giorni nella tenuta",
+        "pubDate": "2027-01-01T17:05:27.000Z",
+        "excerpt": "Dal Lincoln Memorial al campo da golf fino alla tinteggiatura dell'Eisenhower Building",
         "image": null
       },
       {
-        "title": "Come trasformare le bambine in investitrici di successo",
-        "link": "https://www.repubblica.it/esteri/dossier/lena/2027/01/01/news/donne_investimenti_borsa_educazione_finanziaria_bambine_continental_breakfast-425836416/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2027-01-01T08:00:00.000Z",
-        "excerpt": "A parità di conoscenze degli uomini in materia di azioni e investimenti, le donne investono molto meno, scrive il quotidiano tedesco Welt. Uno studio spiega da dove nasce questa insicurezza e perché, nel corso della vita",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/30/181828358-e944fa9f-b0d7-428a-96e6-6f6e0593c918.jpg"
-      },
-      {
-        "title": "Raul Castro rompe il silenzio, 'Cuba supererà ogni ostacolo'",
-        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/raul-castro-rompe-il-silenzio-cuba-superera-ogni-ostacolo_676de1b7-9539-44a8-a1ef-f31365d84918.html",
+        "title": "Eisenkot, ogni decisione sull'Iran si baserà solo sull'interesse a lungo termine",
+        "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/eisenkot-ogni-decisione-sulliran-si-basera-solo-sullinteresse-a-lungo-termine_46892728-a912-4f52-a303-f7e277073fb4.html",
         "source": "ANSA Mondo",
-        "pubDate": "2027-01-01T07:54:57.000Z",
-        "excerpt": "Messaggio al suo popolo per il nuovo anno, ma senza riferimenti diretti all'attacco Usa",
+        "pubDate": "2027-01-01T17:03:19.000Z",
+        "excerpt": "'Preoccupato per decisioni fatali basate su considerazioni non oggettive'",
         "image": null
       },
       {
-        "title": "Zelensky rimuove formalmente Zaluzhnyi dall'incarico di ambasciatore nel Regno Unito",
-        "link": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/zelensky-rimuove-formalmente-zaluzhnyi-dallincarico-di-ambasciatore-nel-regno-unito_586e0de9-116c-4ad5-8b37-3465da6c3562.html",
+        "title": "Massima allerta nella California meridionale tra tempesta e raro tornado",
+        "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/massima-allerta-nella-california-meridionale-tra-tempesta-e-raro-tornado_4111992a-7c8f-4e1e-9a8f-5ad60eae6b35.html",
         "source": "ANSA Mondo",
-        "pubDate": "2027-01-01T07:33:17.000Z",
-        "excerpt": "Dopo le dimissioni di quest'ultimo il 18 dicembre",
+        "pubDate": "2027-01-01T17:01:32.000Z",
+        "excerpt": "Piogge torrenziali e venti forti stanno causando gravi allagamenti nelle aree urbane",
         "image": null
       },
       {
-        "title": "Kiev, 6 morti e 15 feriti in violazioni della tregua da parte dei russi",
-        "link": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/kiev-6-morti-e-15-feriti-in-violazioni-della-tregua-da-parte-dei-russi_2ac626a8-677d-4ae0-937b-9a4b02d71a33.html",
+        "title": "Il mega spettacolo di Capodanno del leader coreano Kim Jong-un",
+        "link": "https://www.ansa.it/sito/notizie/mondo/asia/2027/01/01/il-mega-spettacolo-di-capodanno-del-leader-coreano-kim-jong-un_503ba74f-d70e-4ccf-8a79-247eb58219e0.html",
         "source": "ANSA Mondo",
-        "pubDate": "2027-01-01T07:13:25.000Z",
-        "excerpt": "Lo riferiscono le Forze armate che parlano di attacchi con droni e bombardamenti",
+        "pubDate": "2027-01-01T17:00:13.000Z",
+        "excerpt": "E invoca una 'lotta ancora più vigorosa per promuovere lo sviluppo della Corea'",
         "image": null
       },
       {
-        "title": "Trump rispolvera una legge anticomunista di 70 anni fa: “Colpire chi cospira con il regime cubano”",
-        "link": "https://www.repubblica.it/esteri/2027/01/01/news/trump_legge_anticomunista_70_anni_fa_cuba-425839008/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2027-01-01T04:44:27.000Z",
-        "excerpt": "Il presidente Usa si aspetta inoltre che la famiglia Castro “lasci l’isola”. “Tutte le opzioni sono ancora sul tavolo”",
-        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/054130073-8b5dc29e-549f-4767-b9f7-3465f6af4991.jpg"
-      },
-      {
-        "title": "“Esplosioni in Iran”, ma gli Usa negano il raid. Trump: no attacco imminente ma si comportano male",
-        "link": "https://www.repubblica.it/esteri/2027/01/01/news/iran_esplosioni_allarme_stati_uniti_negano_attacco_trump-425838997/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2027-01-01T03:38:45.000Z",
-        "excerpt": "Il presidente esclude un nuovo raid nelle prossime ore. Secondo Fox News , però, sarebbero atterrati aerei cisterna americani a Tel Aviv",
-        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/042131297-a6a90d20-3e9e-4476-82b7-f0c68945fb1c.jpg"
-      },
-      {
-        "title": "Francia, esplosione durante un falò causa una ventina di feriti",
-        "link": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/francia-esplosione-durante-un-falo-causa-una-ventina-di-feriti_6f12d892-82fe-4899-8c62-deeb3a029a6f.html",
+        "title": "Axios, vertici 007 Usa avevano avvisato su crescenti capacità di Cuba nei droni",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/axios-vertici-007-usa-avevano-avvisato-su-crescenti-capacita-di-cuba-nei_f3f75093-8233-4500-af6d-a9609b3de39d.html",
         "source": "ANSA Mondo",
-        "pubDate": "2027-01-01T03:01:34.000Z",
-        "excerpt": "L'incidente vicino Parigi, 6 sono gravi. Sul posto polizia, pompieri e ambulanze",
+        "pubDate": "2027-01-01T16:58:50.000Z",
+        "excerpt": "Declassificata lettera al Capitol, 'l'Avana rafforza legami con avversari Stati Uniti'",
         "image": null
       },
       {
-        "title": "Cuba, l’azzardo di Trump per il nuovo anno: gli Usa tra guerre, faide interne e fantasmi del passato",
-        "link": "https://www.repubblica.it/esteri/2027/01/01/news/usa_2027_guerre_iran_attacco_cuba_divisioni-425838465/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2027-01-01T00:00:00.000Z",
-        "excerpt": "L'America, che ha celebrato il 4 luglio 250 anni di indipendenza, si avvia al 2027 fra due conflitti all’estero e una terza, politica e culturale, in casa",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/31/162814242-f6a14657-f166-479f-910f-153972b7c088.jpg"
+        "title": "Le restrizioni statunitensi sui chip destinati alla Cina stanno per diventare legge, con il rischio di rinnovate tensioni commerciali",
+        "link": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
+        "source": "Investing.com Commodities",
+        "pubDate": "2027-01-01T14:36:31.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/trkd-images/LYNXMPEN001BT_L.jpg"
       },
       {
-        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "title": "I prezzi dell'oro registrano il peggior anno dal 2013, con i prezzi spot in calo del 36% rispetto al massimo storico",
         "link": "https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418",
         "source": "Investing.com Commodities",
         "pubDate": "2026-12-31T22:01:17.000Z",
@@ -480,7 +400,7 @@
         "image": "https://content-media.investing.com/news/LYNXNPEB880JW_M.jpg"
       },
       {
-        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "title": "Il petrolio sale del 7% mentre Trump valuta la ripresa degli attacchi all'Iran",
         "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
         "source": "Investing.com Commodities",
         "pubDate": "2026-12-31T20:06:31.000Z",
@@ -488,7 +408,7 @@
         "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBU01K_L.jpg"
       },
       {
-        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "title": "I consumatori statunitensi di zucchero temono un aumento dei prezzi a causa della proposta di incremento delle tariffe",
         "link": "https://www.investing.com/news/commodities-news/us-sugar-consumers-worry-about-higher-prices-from-proposed-tariff-increase-5109001",
         "source": "Investing.com Commodities",
         "pubDate": "2026-12-31T18:06:56.000Z",
@@ -496,7 +416,7 @@
         "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBU0U8_L.jpg"
       },
       {
-        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "title": "Trump pone il veto all'emendamento al disegno di legge sulle infrastrutture mentre i Democratici si preparano a controllare il Congresso",
         "link": "https://www.investing.com/news/commodities-news/trump-vetoes-amendment-to-infrastructure-bill-as-democrats-ready-to-control-congress-5108401",
         "source": "Investing.com Commodities",
         "pubDate": "2026-12-31T17:36:19.000Z",
@@ -504,31 +424,7 @@
         "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBU00V_L.jpg"
       },
       {
-        "title": "Blindati in piazza e rifugi pronti, a L’Avana la paura per un nuovo raid Usa: “Non è finita qui”",
-        "link": "https://www.repubblica.it/esteri/2026/12/31/news/l_avana_paura_nuovo_raid_usa_cuba_reportage-425838639/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2026-12-31T16:51:57.000Z",
-        "excerpt": "Per i cubani l’aggressione americana non si è conclusa con l’attacco del 28 dicembre. Così il Paese, già allo stremo, fa scorte di cibo e carbone e prepara i riservisti",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/31/175032648-c7062661-3974-4709-8546-ec0887e6c125.jpg"
-      },
-      {
-        "title": "Sarajevo come Nuova Delhi, allarme inquinamento alle porte dell’Ue. In Bosnia 3.300 morti in un anno",
-        "link": "https://www.repubblica.it/esteri/2026/12/31/news/sarajevo_nuova_delhi_allarme_inquinamento_morti-425838586/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2026-12-31T16:20:33.000Z",
-        "excerpt": "A rivelarlo il rapporto del Difensore civico nazionale. Alla base, criticità strutturali e fragilità economiche, fra centrali a carbone e stufe a legna",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/31/172014818-f4b39064-c7b2-403d-9b33-bf52f762b7c7.jpg"
-      },
-      {
-        "title": "I Paesi baltici boicottano il concerto di Capodanno di Vienna: “Il direttore è russo”",
-        "link": "https://www.repubblica.it/esteri/2026/12/31/news/concerto_capodanno_vienna_paesi_baltici_boicottano_direttore_russo-425838273/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2026-12-31T15:22:36.000Z",
-        "excerpt": "Protestano gli orchestrali e difendono Sokhiev: “Nel 2022 si è dimesso dal Bolshoi per protestare contro l’invasione”",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/31/145556284-1ae932e1-4b67-47c2-998f-d5d268c255b9.jpg"
-      },
-      {
-        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "title": "I prezzi del petrolio salgono di oltre il 6% poiché le minacce degli Houthi e il rischio di un attacco iraniano riaccendono i timori per l'approvvigionamento",
         "link": "https://www.investing.com/news/commodities-news/oil-mixed-as-us-stockpile-surge-offsets-fresh-hormuz-shipping-attacks-5108403",
         "source": "Investing.com Commodities",
         "pubDate": "2026-12-31T15:11:55.000Z",
@@ -536,15 +432,7 @@
         "image": "https://content-media.investing.com/news/LYNXNPEF0F1NE_M.jpg"
       },
       {
-        "title": "Hotel, canna da zucchero e cobalto: un anno di trattative segrete per mettere le mani su Cuba",
-        "link": "https://www.repubblica.it/esteri/2026/12/31/news/cuba_usa_affari_trattative_segrete_per_mettere_le_mani_sull_isola-425838371/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2026-12-31T14:37:05.000Z",
-        "excerpt": "Un’inchiesta di Usa Today racconta quali interessi ci sono dietro l’attacco all’isola: l’idea è costringere la leadership cubana a cedere il controllo dei beni statali",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/31/153653737-c92287d7-3b15-4da9-9e10-579c0b669691.jpg"
-      },
-      {
-        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "title": "I prezzi del petrolio dovrebbero diminuire nel 2027 con l'aumento dell'offerta: sondaggio Reuters",
         "link": "https://www.investing.com/news/commodities-news/oil-prices-seen-easing-in-2027-as-supply-set-to-grow--reuters-poll-5108631",
         "source": "Investing.com Commodities",
         "pubDate": "2026-12-31T11:36:20.000Z",
@@ -552,86 +440,46 @@
         "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBU0GL_L.jpg"
       },
       {
-        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+        "title": "Il prezzo del gas in Europa schizza al rialzo in seguito alle nuove notizie di attacchi in Iran, raggiungendo un incremento annuo del 130%",
         "link": "https://www.investing.com/news/commodities-news/europe-gas-jumps-on-fresh-iran-strike-reports-capping-130-annual-surge-5108537",
         "source": "Investing.com Commodities",
         "pubDate": "2026-12-31T09:54:47.000Z",
         "excerpt": "",
         "image": "https://content-media.investing.com/news/NaturalGas_800x533_L_1778185544.jpg"
-      },
-      {
-        "title": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-        "link": "https://www.investing.com/news/commodities-news/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery-5107086",
-        "source": "Investing.com Commodities",
-        "pubDate": "2026-12-31T00:06:07.000Z",
-        "excerpt": "",
-        "image": "https://content-media.investing.com/news/LYNXNPEC2U0WF_M.jpg"
       }
     ]
   },
   "attualita": [
     {
-      "title": "Crans, la lettera delle famiglie italiane: “Non abbiamo avuto la forza di tornare in quei luoghi”",
-      "link": "https://milano.repubblica.it/cronaca/2027/01/01/news/crans_cerimonia_commemorazione_lettera_famiglie_italiane-425839213/",
-      "source": "Repubblica",
-      "pubDate": "2027-01-01T09:14:03.000Z",
-      "excerpt": "A scriverla, indirizzandola alle autorità elvetiche nel giorno delle commemorazioni ufficiali, i genitori riuniti nell’associazione Next-Crans Montana: “Chiediamo piena luce sulle responsabilità, la Svizzera si dimostri ",
+      "title": "Nel segno di Giove, gli astri 2027 segno per segno",
+      "link": "https://www.ansa.it/canale_lifestyle/notizie/tempo_libero/2026/12/30/nel-segno-di-giove-gli-astri-2027-segno-per-segno_ac9e4baa-943c-44cc-ab16-a2c1f9d1ad72.html",
+      "source": "ANSA",
+      "pubDate": "2027-01-01T14:46:32.000Z",
+      "excerpt": "Barbanera interpreta i movimenti dei pianeti e delle loco influenze",
       "image": null
     },
     {
-      "title": "Riparte la guerra commerciale tra Usa e Cina",
-      "link": "https://www.repubblica.it/economia/2027/01/01/news/auto_cinesi_usa_cina_dazi_canada_guerra_commerciale-425839203/",
-      "source": "Repubblica",
-      "pubDate": "2027-01-01T09:12:54.000Z",
-      "excerpt": "Dopo lo stop Usa alle auto cinesi, Pechino annuncia ritorsioni: “Decisione spregevole”. Dazi contro il Canada al 35%",
+      "title": "Stop all'home banking su diverse banche fino al 4 gennaio contro gli attacchi hacker",
+      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/stop-allhome-banking-su-diverse-banche-fino-al-4-gennaio-contro-gli-attacchi_c0945425-5a6c-48df-8b08-913aa70cf359.html",
+      "source": "ANSA",
+      "pubDate": "2027-01-01T13:10:30.000Z",
+      "excerpt": "Sospensione dal Cse per precauzione, clienti non possono fare bonifici e operazioni online",
       "image": null
     },
     {
-      "title": "Il doppio Capodanno di Paola e Chiara, fra Milano e Palermo: \"Siamo atterrate, aspettateci\"",
-      "link": "https://milano.repubblica.it/cronaca/2027/01/01/news/paola_chiara_capodanno_milano_palermo_concerto-425839188/",
-      "source": "Repubblica",
-      "pubDate": "2027-01-01T09:02:08.000Z",
-      "excerpt": "Le cantanti milanesi si sono esibite prima in piazza Duomo e due ore dopo in Sicilia per la diretta su Rai Uno. E al ritorno la nebbia le ha dirottate su Orio al Serio",
+      "title": "Ivan Graziani, 30 anni senza il talento incompreso del rock",
+      "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/31/ivan-graziani-30-anni-senza-il-talento-incompreso-del-rock_6043022a-603a-4ae9-b3d4-a45d15adf778.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-31T15:37:06.000Z",
+      "excerpt": "Morto il 1 gennaio 1997 a 51 anni, i testi e le note in filodiffusione per ricordarlo",
       "image": null
     },
     {
-      "title": "Raúl Castro rompe il silenzio: “Cuba supererà ogni ostacolo”",
-      "link": "https://www.repubblica.it/esteri/2027/01/01/diretta/cuba_usa_attacco_news_oggi-425839128/",
-      "source": "Repubblica",
-      "pubDate": "2027-01-01T08:05:05.000Z",
-      "excerpt": "Il messaggio è stato affidato a un giornalista della tv di stato",
-      "image": null
-    },
-    {
-      "title": "Botti di Capodanno, a Napoli bambina di 12 anni ferita da proiettile vagante. Ustionata una ragazza",
-      "link": "https://www.repubblica.it/cronaca/2027/01/01/news/botti_di_capodanno_feriti_ustionati_proiettili_napoli_italia_bilancio-425839068/",
-      "source": "Repubblica",
-      "pubDate": "2027-01-01T06:50:09.000Z",
-      "excerpt": "A Palermo un uomo rischia di perdere quattro dita. In tutto sono stati 845 gli interventi dei vigili del fuoco per gli incendi riconducibili ai festeggiamenti, più dell'anno scorso",
-      "image": null
-    },
-    {
-      "title": "Da Velázquez a Miró, le grandi mostre da non perdere in Italia e in Europa nel 2027",
-      "link": "https://www.repubblica.it/cultura/2027/01/01/news/mostre_arte_2027_cosa_vedere_in_italia_in_europa-425838336/",
-      "source": "Repubblica",
-      "pubDate": "2027-01-01T05:00:00.000Z",
-      "excerpt": "Le grandi dell’arte contemporanea, da Cindy Sherman a Louise Bourgeois. I maestri del passato e le icone del Novecento. Ecco tutti gli appuntamenti da non mancare con la grande arte nel nostro Paese e all’estero",
-      "image": null
-    },
-    {
-      "title": "Trump rispolvera una legge anticomunista di 70 anni fa: “Colpire chi cospira con il regime cubano”",
-      "link": "https://www.repubblica.it/esteri/2027/01/01/news/trump_legge_anticomunista_70_anni_fa_cuba-425839008/",
-      "source": "Repubblica",
-      "pubDate": "2027-01-01T04:41:35.000Z",
-      "excerpt": "Il presidente Usa si aspetta inoltre che la famiglia Castro “lasci l’isola”. “Tutte le opzioni sono ancora sul tavolo”",
-      "image": null
-    },
-    {
-      "title": "Pensioni, ecco i tagli della Befana: chi non recupera l’inflazione e chi ha la clausola di garanzia",
-      "link": "https://www.repubblica.it/economia/dossier/manovra-finanziaria-legge-di-bilancio/2027/01/01/news/pensioni_ecco_i_tagli_della_befana_chi_non_recupera_l_inflazione_e_chi_ha_la_clausola_di_garanzia-425838775/",
-      "source": "Repubblica",
-      "pubDate": "2027-01-01T04:00:00.000Z",
-      "excerpt": "Gli assegni in pagamento il 4 gennaio alle Poste e il 5 in banca. La stretta sulla rivalutazione vale quasi 15 miliardi in dieci anni. Cinque fasce protette per evitare che chi oggi prende di più domani prenda di meno",
+      "title": "WhatsApp si aggiorna per festeggiare il 2027 con animazioni dedicate al nuovo anno",
+      "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/31/whatsapp-si-aggiorna-per-festeggiare-il-2027-con-animazioni-dedicate-al-nuovo-anno_f6c46c55-8f93-421d-bc07-a9bed51ff965.html",
+      "source": "ANSA",
+      "pubDate": "2026-12-31T13:38:31.000Z",
+      "excerpt": "Media, scovata funzione su Android e iOs, temporanea come per altre festività",
       "image": null
     },
     {
@@ -640,30 +488,6 @@
       "source": "ANSA",
       "pubDate": "2026-12-31T07:10:17.000Z",
       "excerpt": "E’ un cubetto spesso come un capello, può aiutare a capire gli effetti della gravità",
-      "image": null
-    },
-    {
-      "title": "Capodanno, una moda di luce e splendore",
-      "link": "https://www.ansa.it/canale_lifestyle/notizie/moda/2026/12/28/capodanno-una-moda-di-luce-e-splendore_db6cf5e9-9165-487e-88f1-5e10217c20ac.html",
-      "source": "ANSA",
-      "pubDate": "2026-12-30T19:03:00.000Z",
-      "excerpt": "In tendenza ci sono mini abiti con paillettes, maglioni scintillanti e gonne con perline",
-      "image": null
-    },
-    {
-      "title": "Brindisi di Capodanno, 10 consigli per bere al meglio",
-      "link": "https://www.ansa.it/canale_lifestyle/notizie/food/2026/12/30/brindisi-di-capodanno-10-consigli-per-bere-al-meglio_7b24299f-04b2-4ab5-a75d-4c18b4f18ae7.html",
-      "source": "ANSA",
-      "pubDate": "2026-12-30T19:02:57.000Z",
-      "excerpt": "Cibi e trucchi, accostamenti sbagliati e giusti",
-      "image": null
-    },
-    {
-      "title": "Rischi da botti e super cenoni, i consigli per un Capodanno sicuro",
-      "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/30/ansa-focusrischi-da-botti-e-super-cenoni-i-consigli-per-un-capodanno-sicuro_13d4ab88-5304-4052-b5c2-25299bb2ae74.html",
-      "source": "ANSA",
-      "pubDate": "2026-12-30T17:19:44.000Z",
-      "excerpt": "Iss: 'Attenzione ai fumi dei fuochi d'artificio'. Cardiologi: 'Con feste cuore sotto stress'",
       "image": null
     },
     {
@@ -689,79 +513,71 @@
       "pubDate": "2026-12-30T10:29:19.000Z",
       "excerpt": "Dagli scontri a Milano alla Coppa Davis, per entrare dentro la notizia",
       "image": null
-    },
-    {
-      "title": "Nasce Freenet 1.0, l'alternativa a internet gestita dagli utenti",
-      "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/29/nasce-freenet-1.0-lalternativa-a-internet-gestita-dagli-utenti_2d8de038-a04d-4bca-b1e7-1191b6c5afb3.html",
-      "source": "ANSA",
-      "pubDate": "2026-12-29T17:41:52.000Z",
-      "excerpt": "La piattaforma creata da Ian Clarke funziona senza server e raccoglie oltre 180 servizi",
-      "image": null
     }
   ],
   "sport": [
     {
-      "title": "Calcio: il Real perde Coutois per tre settimane, infortunio alla caviglia",
-      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-il-real-perde-coutois-per-tre-settimane-infortunio-alla-caviglia_f91409c5-d783-455f-8940-d54945ef5d5d.html",
+      "title": "Il Real Madrid prende il 16enne Gabriel. 'Realizzo un sogno'",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/il-real-madrid-prende-il-16enne-gabriel-realizzo-un-sogno_ed71725f-a6fe-4e0d-bb9e-f8a86e0ff770.html",
       "source": "ANSA Sport",
-      "pubDate": "2026-12-31T16:25:26.000Z",
-      "excerpt": "Il portiere potrebbe saltare sette partite tra Liga, Coppa del Re e Champions",
+      "pubDate": "2027-01-01T16:36:31.000Z",
+      "excerpt": "Accordo chiuso col Manchester United per il talento inglese",
       "image": null
     },
     {
-      "title": "Calcio: Lecce, Berisha e Pierotti migliorano per la partita a Como",
-      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-lecce-berisha-e-pierotti-migliorano-per-la-partita-a-como_367aeed7-b135-4d16-a07d-c5ba6e8ac404.html",
+      "title": "Kvaratskhelia, 'motivato a tornare piu' forte'",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/kvaratskhelia-motivato-a-tornare-piu-forte_8fbf4e16-3fdb-4e9b-84e6-76400685dcc0.html",
       "source": "ANSA Sport",
-      "pubDate": "2026-12-31T16:20:09.000Z",
-      "excerpt": "Ancora fuori Ilic e Gandelman. Calabrò conferma il 4-3-3",
+      "pubDate": "2027-01-01T16:33:00.000Z",
+      "excerpt": "Il georgiano del Psg a due mesi dall'operazione invia messaggi ai suoi tifosi",
       "image": null
     },
     {
-      "title": "Calcio: Frosinone, Oyono si ferma per infortunio",
-      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-frosinone-oyono-si-ferma-per-infortunio_f0678e8f-4115-4964-a268-b9a47e11031c.html",
+      "title": "Calcio: Zanetti, \"mancanza continuità è stato brutto fantasma\"",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/calcio-zanetti-mancanza-continuita-e-stato-brutto-fantasma_16b78d90-43dc-4524-a06d-05b753150701.html",
       "source": "ANSA Sport",
-      "pubDate": "2026-12-31T16:18:04.000Z",
-      "excerpt": "Il terzino ha un problema alla caviglia destra. Tempi di recupero incerti",
+      "pubDate": "2027-01-01T16:31:17.000Z",
+      "excerpt": "Dobbiamo dare continuità di prestazione, visto che affrontiamo squadre forti e di livello",
       "image": null
     },
     {
-      "title": "Djokovic dopo la sconfitta  al Six Kings: 'Musetti ha giocato in modo incredibile'",
-      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/31/djokovic-dopo-la-sconfitta-al-six-kings-musetti-ha-giocato-in-modo-incredibile_f3a6b3f4-ee5d-40d4-b052-2daf079af6f3.html",
+      "title": "Il mistero di Robinio Vaz, non si hanno sue notizie dal 19 dicembre ",
+      "link": "https://www.ansa.it/sito/notizie/sport/2027/01/01/il-mistero-di-robinio-vaz-non-si-hanno-sue-notizie-dal-19-dicembre_74248a6c-9377-415e-9292-85dd490a2e5a.html",
       "source": "ANSA Sport",
-      "pubDate": "2026-12-31T16:17:26.000Z",
-      "excerpt": "Il serbo: \"Ho dato tutto, si sarà visto. Voglio tornare l'anno prossimo\"",
+      "pubDate": "2027-01-01T16:21:17.000Z",
+      "excerpt": "Il manager Jakirovic: 'Non so dove sia, è una situazione davvero strana'. L'attaccante della Roma era in prestito",
       "image": null
     },
     {
-      "title": "Genoa: primo allenamento per Lucca, già a disposizione a Cagliari",
-      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/genoa-primo-allenamento-per-lucca-gia-a-disposizione-a-cagliari_cea250da-07ef-4f17-a07c-aa8ff02d0f5b.html",
+      "title": "Pisacane 'Cagliari ritrovi identità per tornare alla vittoria'",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/pisacane-cagliari-ritrovi-identita-per-tornare-alla-vittoria_e39aef4a-b35f-4e6b-8a41-4c19dae13c6e.html",
       "source": "ANSA Sport",
-      "pubDate": "2026-12-31T16:09:47.000Z",
-      "excerpt": "Out Colombo, Messias e Nuredini. Vitinha verso cessione proprio al club sardo",
+      "pubDate": "2027-01-01T16:19:58.000Z",
+      "excerpt": "Il mister sfida Genoa, emergenze e crisi. Su Mina e Nzola dice 'programmazione del club'",
       "image": null
     },
     {
-      "title": "Manchester United: Mainoo, \"i metodi di Pochettino cominciano a dare frutti\"",
-      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/manchester-united-mainoo-i-metodi-di-pochettino-cominciano-a-dare-frutti_bcc6ad51-d37a-4232-9bb5-d289cac53471.html",
+      "title": "Ciclocross: van der Poel imbattibile, 28/o successo di fila in coppa del mondo",
+      "link": "https://www.ansa.it/sito/notizie/sport/ciclismo/2027/01/01/ciclocross-van-der-poel-imbattibile-28o-successo-di-fila-in-coppa-del_e285441e-5f23-41dc-9a41-d2eabacda4f1.html",
       "source": "ANSA Sport",
-      "pubDate": "2026-12-31T15:43:29.000Z",
-      "excerpt": "Con nuovo allenatore due vittorie nelle ultime due partite",
+      "pubDate": "2027-01-01T15:40:51.000Z",
+      "excerpt": "L'olandese fa il vuoto anche a Baal. Tra le donne assente Casasola, vince Brand",
       "image": null
     },
     {
-      "title": "Calcio: il Napoli ufficializza l'acquisto di André",
-      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-il-napoli-ufficializza-lacquisto-di-andre_79afe1ea-f0bf-43f7-a6b1-5ad77acc9001.html",
+      "title": "Pallamano: i Mondiali si avvicinano, da domani ultimo raduno per l'Italia",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2027/01/01/pallamano-i-mondiali-si-avvicinano-da-domani-ultimo-raduno-per-litalia_b9fcce0c-0f90-45b3-969b-66f7cdc5af51.html",
       "source": "ANSA Sport",
-      "pubDate": "2026-12-31T15:12:27.000Z",
-      "excerpt": "Le prime parole del brasiliano, \"Mi piace questo ambiente, spero di fare bene\"",
+      "pubDate": "2027-01-01T15:19:31.000Z",
+      "excerpt": "Gli azzurri a Trento, amichevole il 5 gennaio col Cile e poi partenza per la Germania",
       "image": null
     },
     {
-      "title": "Calcio: Cagliari in emergenza con il Genoa tra infortuni e mercato",
-      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-cagliari-in-emergenza-con-il-genoa-tra-infortuni-e-mercato_91ace35e-dea0-408f-95d5-35080002d0ac.html",
+      "title": "Mistero Robinio Vaz, l'allenatore dell'Hull \"non so dove sia\"",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/mistero-robinio-vaz-lallenatore-dellhull-non-so-dove-sia_378ba6cd-e6ab-4e42-8936-b2dcbcc764a4.html",
       "source": "ANSA Sport",
-      "pubDate": "2026-12-31T14:52:45.000Z",
-      "excerpt": "In uscita Mina, Kevin Carlos e Nzola. Pisacane recupera Mendy",
+      "pubDate": "2027-01-01T15:09:05.000Z",
+      "excerpt": "L'attaccante della Roma era in prestito, sembra conclusa la sua avventura in Premier",
       "image": null
     }
   ]
