@@ -1,7 +1,55 @@
 {
-  "lastUpdated": "2027-01-01T23:56:10.449Z",
+  "lastUpdated": "2027-01-02T04:54:25.337Z",
   "finanza": {
     "italia": [
+      {
+        "title": "Tavoli di crisi, solo la metà si chiude con cessione o rilancio",
+        "link": "https://www.ilsole24ore.com/art/tavoli-crisi-solo-meta-si-chiude-cessione-o-rilancio-AJyzfI2C",
+        "source": "Il Sole 24 Ore",
+        "pubDate": "2027-01-02T02:47:01.000Z",
+        "excerpt": "Lo studio di Banca d’Italia: negli altri casi commissari, liquidazione o stallo",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/02/Immagini/Ritagli/Banca_d%27Italia_-_panoramio_(2)-U10588540282WiP-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "title": "Autostrade più care, scattano gli aumenti. Pedaggi su del 2,1%",
+        "link": "https://www.repubblica.it/economia/2027/01/02/news/autostrade_pedaggi_rincari_primo_gennaio-425840528/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2027-01-02T00:00:00.000Z",
+        "excerpt": "Il Mit dà il via libera. Su alcune tratte, come la Pedemontana, la crescita delle tariffe è anche più alta. Protestano le opposizioni",
+        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/222026984-73f4868c-f6ea-45a5-96ec-1fbbd2af15d0.jpg"
+      },
+      {
+        "title": "Auto, favori ai big di Detroit e voglia di riscossa dopo le midterm: così Trump rischia tutto",
+        "link": "https://www.repubblica.it/economia/2027/01/02/news/auto_favori_big_detroit_riscossa_midterm_trump_dazi_cina_canada-425840516/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2027-01-02T00:00:00.000Z",
+        "excerpt": "Dietro l’ultima escalation commerciale della Casa Bianca c’è un desiderio di rivalsa: il presidente vuole dimostrare chi comanda ancora. Nonostante l’inflazione alle stelle e il dissenso tra i Maga",
+        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/220734103-e7f2113b-1450-4cdd-8cdf-1e42906d4b6f.jpg"
+      },
+      {
+        "title": "“L’euro è stato un affare per l’Italia: risparmi enormi sugli interessi, ma sprecati dai governi”",
+        "link": "https://www.repubblica.it/economia/2027/01/02/news/l_euro_e_stato_un_affare_per_l_italia_risparmi_enormi_sugli_interessi_ma_sprecati_dai_governi-425840512/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2027-01-02T00:00:00.000Z",
+        "excerpt": "Per l’economista Gualtieri, la moneta unica dal 2002 ha abbattuto il costo del debito, l’inflazione è stata minore che negli Usa e le imprese hanno “dovuto” competere. Ma resta da completare l’infrastruttura di mercato e",
+        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/220426255-2e83cb8d-2f08-4f36-8058-239ddbab7220.jpg"
+      },
+      {
+        "title": "Con il furto di mail e numeri di telefono clienti a rischio truffe",
+        "link": "https://www.repubblica.it/economia/2027/01/02/news/cybersecurity_banche_furto_di_mail_e_numeri_di_telefono_clienti_a_rischio_truffe-425840508/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2027-01-02T00:00:00.000Z",
+        "excerpt": "Intrusioni hacker di fine anno nei due istituti, che avvertono i clienti: sottratti i dati personali. Mediobanca Premier blocca i bonifici istantanei. L’escalation preoccupa il mondo del credito",
+        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/220334584-d67c510c-deaf-4c75-aa58-710141ec2bac.jpg"
+      },
+      {
+        "title": "Escalation Usa sull’auto: dazi più alti per il Canada e stop ai veicoli cinesi",
+        "link": "https://www.repubblica.it/economia/2027/01/02/news/usa_automobili_dazi_trump_cina_canada-425840236/?rss",
+        "source": "Repubblica Economia",
+        "pubDate": "2027-01-02T00:00:00.000Z",
+        "excerpt": "Pechino attacca: “Iniziativa spregevole, ritorsioni a tempo debito”. Dalla Casa Bianca barriere anche sulle importazioni di rame raffinato",
+        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/201800969-bc539048-b4de-4594-8305-e31c85042897.jpg"
+      },
       {
         "title": "Banche, allarme cybersicurezza colpite Mediolanum, Ifis e Poste",
         "link": "https://www.repubblica.it/economia/2027/01/01/news/banche_allarme_cybersicurezza_colpite_mediolanum_e_ifis-425840219/?rss",
@@ -24,7 +72,7 @@
         "source": "Investing.com Italia",
         "pubDate": "2027-01-01T17:54:10.000Z",
         "excerpt": "",
-        "image": null
+        "image": "https://content-media.investing.com/news/LYNXNPEB6R0AQ_M.jpg"
       },
       {
         "title": "Disoccupazione record tra i bancari svizzeri: Credit Suisse e IA rivoluzionano mercato del lavoro",
@@ -48,7 +96,7 @@
         "source": "Investing.com Italia",
         "pubDate": "2027-01-01T16:36:14.000Z",
         "excerpt": "",
-        "image": "https://content-media.investing.com/news/LYNXMPEM5L0YH_150x108_S.jpg"
+        "image": "https://content-media.investing.com/news/LYNXMPEM5L0YH_1200_L.jpg"
       },
       {
         "title": "Manovra, un milione l’anno al Consiglio nazionale dei giovani:  «Garantita continuità»",
@@ -65,14 +113,6 @@
         "pubDate": "2027-01-01T15:20:31.000Z",
         "excerpt": "Confermate le detrazioni per le ristrutturazioni e le agevolazioni sui mobili",
         "image": null
-      },
-      {
-        "title": "Riparte la guerra commerciale, nuovi dazi Usa contro il Canada. E Pechino risponde a Trump",
-        "link": "https://www.repubblica.it/economia/2027/01/01/news/auto_cinesi_usa_cina_dazi_canada_guerra_commerciale-425839203/?rss",
-        "source": "Repubblica Economia",
-        "pubDate": "2027-01-01T14:51:40.000Z",
-        "excerpt": "Dopo lo stop Usa alle auto cinesi, il Paese annuncia ritorsioni: “Decisione spregevole”",
-        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/101248393-82b4ad25-432b-48d2-812a-06f52b7b020e.jpg"
       },
       {
         "title": "Attacco hacker ad Alpitour, prime truffe via WhatsApp ai clienti: è allarme finti albergatori",
@@ -115,14 +155,6 @@
         "image": null
       },
       {
-        "title": "A2A: “Violati i dati di alcuni utenti nell’attacco del 24 dicembre con l’utilizzo dell’IA”",
-        "link": "https://www.repubblica.it/economia/2027/01/01/news/a2a_attacco_hacker_dati_rubati_ia-425839580/?rss",
-        "source": "Repubblica Economia",
-        "pubDate": "2027-01-01T12:22:32.000Z",
-        "excerpt": "La comunicazione dell'azienda, che aveva già reso noto di essere stata vittima di una intrusione informatica",
-        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/132226543-d5448eca-4e52-406c-9a0b-3de3ff7af4e7.jpg"
-      },
-      {
         "title": "Il Papa richiama alla responsabilità: «Non si facciano scelte di morte»",
         "link": "https://www.ilsole24ore.com/art/il-papa-richiama-responsabilita-non-si-facciano-scelte-morte-AJuGXE2C",
         "source": "Il Sole 24 Ore",
@@ -153,14 +185,6 @@
         "pubDate": "2027-01-01T11:18:22.000Z",
         "excerpt": "Marchi, nel 2026 si sono concretizzati progetti importanti",
         "image": null
-      },
-      {
-        "title": "Sostenibilità 2027: le nuove ragionidella transizione",
-        "link": "https://www.repubblica.it/economia/2027/01/01/news/sostenibilita_2027_le_nuove_ragionidella_transizione-425821638/?rss",
-        "source": "Repubblica Economia",
-        "pubDate": "2027-01-01T11:00:00.000Z",
-        "excerpt": "Per le industrie diventa un tema di ricerca e innovazione capace di dare impulso competitivo. Anche la finanza è chiamata a un salto L’Europa deve ridurre la dipendenza dalla Cina su materiali e tecnologie",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/23/150656283-19c0fcd4-751a-4aac-9d13-91a3298876da.jpg"
       },
       {
         "title": "Scatta l'aumento dei pedaggi autostradali, da oggi +2,1%",
@@ -195,22 +219,6 @@
         "image": "https://content-media.investing.com/news/LYNXNPEC0Q1B5_M.jpg"
       },
       {
-        "title": "Il gap dell’Europa sull’IA: ultima chiamata per Bruxelles",
-        "link": "https://www.repubblica.it/economia/2027/01/01/news/il_gap_dell_europa_sull_ia_ultima_chiamata_per_bruxelles-425821577/?rss",
-        "source": "Repubblica Economia",
-        "pubDate": "2027-01-01T09:00:00.000Z",
-        "excerpt": "Cresce il gap tra Ue e superpotenze. Bria: “Pechino governa le terre rare, negli Usa il potere politico si è fuso con quello tecnologico. C’è un vero interruttore capace di uccidere l’economia europea”",
-        "image": "https://www.repstatic.it/content/nazionale/img/2026/12/23/145657041-4683026c-f26a-4037-b945-b276cf817cca.jpg"
-      },
-      {
-        "title": "Mobili, elettrodomestici, spese veterinarie e scuola: ecco i bonus del 2027",
-        "link": "https://www.ilsole24ore.com/art/mobili-elettrodomestici-spese-veterinarie-e-scuola-ecco-bonus-2027-AJVAP81C",
-        "source": "Il Sole 24 Ore",
-        "pubDate": "2027-01-01T08:46:00.000Z",
-        "excerpt": "In sintesi i principali sconti introdotti dalla manovra",
-        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/02/Immagini/Ritagli/AdobeStock_2236107302-U47872256041gFx-1440x752@IlSole24Ore-Web.jpeg"
-      },
-      {
         "title": "NIO: le consegne di veicoli elettrici a dicembre calano del 26%",
         "link": "https://it.investing.com/news/stock-market-news/nio-le-consegne-di-veicoli-elettrici-a-dicembre-calano-del-26-93CH-3701555",
         "source": "Investing.com Italia",
@@ -243,14 +251,6 @@
         "image": "https://content-media.investing.com/news/LYNXMPEB0M0CA_M.jpg"
       },
       {
-        "title": "Pensioni, ecco i tagli della Befana: chi non recupera l’inflazione e chi ha la clausola di garanzia",
-        "link": "https://www.repubblica.it/economia/dossier/manovra-finanziaria-legge-di-bilancio/2027/01/01/news/pensioni_ecco_i_tagli_della_befana_chi_non_recupera_l_inflazione_e_chi_ha_la_clausola_di_garanzia-425838775/?rss",
-        "source": "Repubblica Economia",
-        "pubDate": "2027-01-01T04:00:00.000Z",
-        "excerpt": "Gli assegni in pagamento il 4 gennaio alle Poste e il 5 in banca. La stretta sulla rivalutazione vale quasi 15 miliardi in dieci anni. Cinque fasce protette per evitare che chi oggi prende di più domani prenda di meno",
-        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/021645489-3bc512cb-bb75-4105-b15a-099363d6a417.jpg"
-      },
-      {
         "title": "I rendimenti canadesi balzano al rialzo, il biennale sale di oltre 70 pb nel 2026",
         "link": "https://it.investing.com/news/stock-market-news/i-rendimenti-canadesi-balzano-al-rialzo-il-biennale-sale-di-oltre-70-pb-nel-2026-3701492",
         "source": "Investing.com Italia",
@@ -260,6 +260,14 @@
       }
     ],
     "europa": [
+      {
+        "title": "Trump, un «dovere assoluto» attaccare l’Iran. I democratici: «Guerra illegale»",
+        "link": "https://www.ilsole24ore.com/art/trump-dovere-assoluto-nuovo-attacco-teheran-democratici-guerra-illegale-AJxi1o2C",
+        "source": "Il Sole 24 Ore Mondo",
+        "pubDate": "2027-01-02T04:28:00.000Z",
+        "excerpt": "Il presidente Usa ha detto di volere una «vittoria», non più negoziati. Presi di mira il leader supremo Mojtaba Khamenei e i vertici dei Guardiani della rivoluzione",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/03/Immagini/Ritagli/2027-01-02T042406Z_476476960_RC24KPAPJ6FC_RTRMADP_5_IRAN-CRISIS-U72868484676BNI-1440x752@IlSole24Ore-Web.JPG"
+      },
       {
         "title": "L’Avana ammette: nell’impianto colpito dagli Usa si costruivano droni ma «a scopo difensivo»",
         "link": "https://www.ilsole24ore.com/art/l-avana-nell-impianto-colpito-usa-si-costruivano-droni-a-scopo-difensivo-AJOeiT2C",
@@ -384,20 +392,124 @@
     "usa": [],
     "mondo": [
       {
+        "title": "I rinnovati attacchi all'Iran esercitano una nuova pressione al rialzo sui prezzi del petrolio",
+        "link": "https://www.investing.com/news/commodities-news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices-5109730",
+        "source": "Investing.com Commodities",
+        "pubDate": "2027-01-02T04:30:25.000Z",
+        "excerpt": "",
+        "image": "https://content-media.investing.com/trkd-images/LYNXMPEN0105W_L.jpg"
+      },
+      {
+        "title": "Teheran, 'l'Iran è unito, ci difenderemo fino all'ultimo respiro'",
+        "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/teheran-liran-e-unito-ci-difenderemo-fino-allultimo-respiro_b52101c9-b461-4e43-b2b3-f55dfb397808.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2027-01-02T04:01:38.000Z",
+        "excerpt": "Ghalibaf, 'colpi devastanti contro i nemici e i loro alleati'",
+        "image": null
+      },
+      {
+        "title": "Axios, 'per Israele Khamenei è stato ucciso, ma non è ancora confermato'",
+        "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/axios-per-israele-khamenei-e-stato-ucciso-ma-non-e-ancora-confermato_84921189-4ec6-49a9-ab89-9389d0e1cb68.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2027-01-02T03:29:12.000Z",
+        "excerpt": "Obiettivo meeting con capo pasdaran. Per Trump possibilità morte sono '50-50 o 70-30'",
+        "image": null
+      },
+      {
+        "title": "Media Iran, 'nell'attacco ucciso Jalili, collaboratore di Khamenei'",
+        "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/media-iran-nellattacco-ucciso-jalili-collaboratore-di-khamenei_532b00cd-0ed2-4adb-a46f-13f3898ff733.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2027-01-02T03:26:12.000Z",
+        "excerpt": "La tv iraniana, colpito in casa insieme alla moglie",
+        "image": null
+      },
+      {
+        "title": "Attacco in Iran, usata la “Madre di tutte le bombe”. Così gli Usa vogliono distruggere la montagna nucleare",
+        "link": "https://www.repubblica.it/esteri/2027/01/02/news/attacco_iran_stati_uniti_moab_madre_tutte_bombe_armi_nucleare-425840725/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2027-01-02T03:25:04.000Z",
+        "excerpt": "L’emergenza immediata, prima delle armi atomiche, è però quella degli arsenali missilistici iraniani: gli Stati Uniti devono fermarli prima che le rappresaglie colpiscano Israele e le monarchie arabe del Golfo",
+        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/02/035352406-1622e728-5547-4563-b46c-43ab8921af17.jpg"
+      },
+      {
+        "title": "Trump, 'è più facile sconfiggere l'Iran che fare un accordo'",
+        "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/trump-e-piu-facile-sconfiggere-liran-che-fare-un-accordo_e7cd0515-1f30-4a37-932a-eb828de6693a.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2027-01-02T03:24:23.000Z",
+        "excerpt": "'L'operazione è tutt'altro che conclusa, durerà a lungo'",
+        "image": null
+      },
+      {
+        "title": "Trump una belva ferita, la guerra come via di fuga alle pressioni del Congresso",
+        "link": "https://www.repubblica.it/esteri/2027/01/02/news/trump_una_belva_ferita_la_guerra_come_via_di_fuga_alle_pressioni_del_congresso-425840686/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2027-01-02T01:36:02.000Z",
+        "excerpt": "L’attacco, ordinato dal presidente, arriva alla vigilia dell’insediamento del nuovo Congresso guidato dai democratici, decisi a limitare il raggio d’azione di Trump.",
+        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/02/011924575-db747943-82a5-4057-be24-71bb60880eb9.jpg"
+      },
+      {
+        "title": "Messico, la settimana lavorativa scende da 48 a 46 ore",
+        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/02/messico-la-settimana-lavorativa-scende-da-48-a-46-ore_bb10ef5a-490e-48ff-afb2-7041583bb2fd.html",
+        "source": "ANSA Mondo",
+        "pubDate": "2027-01-02T00:57:05.000Z",
+        "excerpt": "Taglio graduale fino a 40 nel 2030, sale il salario minimo",
+        "image": null
+      },
+      {
+        "title": "Cuba, il carretto con l’acqua e i maiali nel cortile: così tirano avanti i Roldán",
+        "link": "https://www.repubblica.it/esteri/2027/01/02/news/cuba_costo_vita_crisi_economica_famiglia_reportage-425840579/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2027-01-02T00:00:00.000Z",
+        "excerpt": "Junior fa l’acquaiolo per i palazzi dell’Avana dove l’impianto idrico non funziona più. Barbara si occupa del nipotino: “Il pavimento è bucato, devo evitare che ci cada dentro”",
+        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/224549200-828cb67b-7a87-4dab-bd15-2e3147ebfeb3.jpg"
+      },
+      {
+        "title": "La vita blindata di Eisenkot: minacciato dall’estrema destra. In Israele clima da guerra civile",
+        "link": "https://www.repubblica.it/esteri/2027/01/02/news/gadi_eisenkot_minacce_estrema_destra_netanyahu_israele-425840422/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2027-01-02T00:00:00.000Z",
+        "excerpt": "Anche Golan nel mirino. La polizia scorta i bus guidati da arabi. L’“Intifada di Netanyahu” ricorda l’omicidio Rabin",
+        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/212122423-868f5884-035a-495d-899b-2eab0dd9895f.jpg"
+      },
+      {
+        "title": "Cuba: “Ecco i droni, difensivi”. Trump rinnova la minaccia: “Ogni opzione è sul tavolo”",
+        "link": "https://www.repubblica.it/esteri/2027/01/02/news/trump_minaccia_cuba_raul_castro_droni-425840390/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2027-01-02T00:00:00.000Z",
+        "excerpt": "L’isola ammette la produzione dei quadricotteri: “Però non servono ad attaccare”. Intanto Raúl Castro torna a parlare e avverte: “Supereremo tutti gli ostacoli",
+        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/211023892-569b195f-4441-437a-8321-72bbf3a204db.jpg"
+      },
+      {
+        "title": "Kiev, la tregua finisce tra morti e violazioni: torna la paura dei missili",
+        "link": "https://www.repubblica.it/esteri/2027/01/02/news/ucraina_tregua_capodanno_morti_violazioni_missili-425840363/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2027-01-02T00:00:00.000Z",
+        "excerpt": "Tra Russia e Ucraina pace lontana, Zelensky a Putin: “Macellaio”. Lo zar celebra i soldati russi: “Sappiamo che insieme vinceremo”",
+        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/210430279-955effcb-ec57-408d-a007-4290c610bdf7.jpg"
+      },
+      {
+        "title": "Panetta: “Il Congresso agisca, gli tagli i fondi per le guerre come ai tempi del Vietnam”",
+        "link": "https://www.repubblica.it/esteri/2027/01/02/news/leon_panetta_intervista_cuba_trump_congresso_tagli_fondi-425840258/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2027-01-02T00:00:00.000Z",
+        "excerpt": "Intervista a Leon Panetta, ex capo della Cia e del Pentagono. “A Cuba non c’era una minaccia, il presidente ha violato la legge. Serve una intesa bipartisan per fermarlo”",
+        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/202413509-7402c9b3-ee05-4616-bf41-84cea6e35489.jpg"
+      },
+      {
+        "title": "“Il regime era in difficoltà, il raid ha allontanato la svolta”",
+        "link": "https://www.repubblica.it/esteri/2027/01/02/news/manuel_cuesta_morua_intervista_dissidente_cuba_regime_trump-425840051/?rss",
+        "source": "Repubblica Esteri",
+        "pubDate": "2027-01-02T00:00:00.000Z",
+        "excerpt": "Il dissidente Manuel Cuesta Morúa parla dagli arresti domiciliari: “La democrazia si costruisce con il dialogo tra popolo e governo, non con bombe straniere”",
+        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/190325100-b6896ce8-d4da-45db-9c92-a5cb52f35389.jpg"
+      },
+      {
         "title": "Lula attacca Putin e Trump, 'falsi pretesti per le guerre'",
         "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/02/lula-attacca-putin-e-trump-falsi-pretesti-per-le-guerre_d1177b94-b5f6-45c6-8344-2d06b3b4ca55.html",
         "source": "ANSA Mondo",
         "pubDate": "2027-01-01T23:37:46.000Z",
         "excerpt": "Parallelo tra Ucraina e attacchi a Cuba e Iran, citato anche l'Iraq",
         "image": null
-      },
-      {
-        "title": "L’alleanza Israele-Usa lancia l’attacco all’Iran: Khamenei l’obiettivo",
-        "link": "https://www.repubblica.it/esteri/2027/01/01/news/iran_guerra_usa_israele_stato_allerta_aerei_iraq-425840597/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2027-01-01T23:34:57.000Z",
-        "excerpt": "Aerei, missili e droni sulla repubblica islamica. Colpita anche Teheran. Trump: fanatici, mio dovere reagire. Chiuso lo spazio aereo israeliano",
-        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/231247215-cbe1ce77-ad75-4aff-b006-d8b0f040dad2.jpg"
       },
       {
         "title": "Axios, Usa e Israele hanno lanciato attacco a Iran",
@@ -408,7 +520,7 @@
         "image": null
       },
       {
-        "title": "Le restrizioni statunitensi sui chip per la Cina stanno per diventare legge, con il rischio di rinnovate tensioni commerciali",
+        "title": "Le restrizioni statunitensi sui chip imposte alla Cina stanno per diventare legge, con il rischio di rinnovate tensioni commerciali",
         "link": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
         "source": "Investing.com Commodities",
         "pubDate": "2027-01-01T22:36:19.000Z",
@@ -424,102 +536,6 @@
         "image": null
       },
       {
-        "title": "Channel 12, 'Israele in massima allerta per un possibile attacco Usa a Iran'",
-        "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/channel-12-israele-in-massima-allerta-per-un-possibile-attacco-usa-a-iran_88d92ed7-110a-4209-ae28-55b1fd4d895f.html",
-        "source": "ANSA Mondo",
-        "pubDate": "2027-01-01T19:26:58.000Z",
-        "excerpt": "",
-        "image": null
-      },
-      {
-        "title": "Gb, 'ritirato il personale dell'ambasciata in Iran per motivi di sicurezza'",
-        "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/gb-ritirato-il-personale-dellambasciata-in-iran-per-motivi-di-sicurezza_65e82283-0aa2-4316-bc91-f640bea9078e.html",
-        "source": "ANSA Mondo",
-        "pubDate": "2027-01-01T18:48:20.000Z",
-        "excerpt": "'La sede diplomatica continuerà ad operare da remoto'",
-        "image": null
-      },
-      {
-        "title": "La fragile la tregua di Capodanno, sei morti tra le accuse incrociate",
-        "link": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/la-fragile-la-tregua-di-capodanno-sei-morti-tra-le-accuse-incrociate_d4e0aba8-b397-4c3b-8458-adf5208d585a.html",
-        "source": "ANSA Mondo",
-        "pubDate": "2027-01-01T18:39:30.000Z",
-        "excerpt": "Kiev denuncia assalti russi nonostante lo stop ai missili, cessate il fuoco solo parziale",
-        "image": null
-      },
-      {
-        "title": "Nuovo affondo di Trump, blocca le auto cinesi e porta al 35% i dazi al Canada",
-        "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/nuovo-affondo-di-trump-blocca-le-auto-cinesi-e-porta-al-35-i-dazi-al-canada_26df1950-6102-4c2f-a684-e5ad494797e0.html",
-        "source": "ANSA Mondo",
-        "pubDate": "2027-01-01T18:35:57.000Z",
-        "excerpt": "Colpo di coda del tycoon. Carney: 'Accordi violati'. Il Dragone: 'Dure contromisure'",
-        "image": null
-      },
-      {
-        "title": "Regno Unito, è guerra totale al fumo: da oggi i nati dal 2009 non potranno più acquistare sigarette",
-        "link": "https://www.repubblica.it/esteri/2027/01/01/news/regno_unito_divieto_fumo_nati_2009_sigarette-425839913/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2027-01-01T17:39:35.000Z",
-        "excerpt": "È la legge più severa al mondo dopo le Maldive. Il governo: “Sarà la prima generazione senza tabacco, salveremo oltre 150mila vite”. Ma le sigarette elettroniche sono escluse dal divieto e ci sono polemiche",
-        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/171045506-6a8f01d0-42c5-49a0-aa70-6fbe2d4f96be.jpg"
-      },
-      {
-        "title": "Capodanno di sangue a Gaza: dalla mezzanotte almeno 20 morti nei raid israeliani",
-        "link": "https://www.repubblica.it/esteri/2027/01/01/news/gaza_capodanno_morti_raid_israele-425839834/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2027-01-01T17:34:54.000Z",
-        "excerpt": "Da quando è in carica il governo Eisenkot sono state 107 le vittime nella Striscia. Entro febbraio dovrebbe arrivare il primo nucleo della tanto attesa forza di stabilizzazione internazionale",
-        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/164112016-3a36963d-1628-42b8-b1da-eb1f69b02053.jpg"
-      },
-      {
-        "title": "Ex ambasciatore cubano, 'i Castro preferirebbero morire piuttosto che lasciare Cuba'",
-        "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/ex-ambasciatore-cubano-i-castro-preferirebbero-morire-piuttosto-che-lasciare-cuba_30bad366-08fc-472b-9a07-d9cbc8cf385f.html",
-        "source": "ANSA Mondo",
-        "pubDate": "2027-01-01T17:18:34.000Z",
-        "excerpt": "Carlos Alzugaray al Nyt , 'escludo la possibilità di un esilio negoziato con gli Usa'",
-        "image": null
-      },
-      {
-        "title": "Cuba, il capodanno triste dell’Avana: tra veglioni nostalgici, cannonate e reggaeton",
-        "link": "https://www.repubblica.it/esteri/2027/01/01/news/cuba_capodanno_2027_avana_reportage-425839961/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2027-01-01T17:01:44.000Z",
-        "excerpt": "Il racconto del passaggio al nuovo anno dall’isola appena colpita dal raid statunitense. La mezzanotte viene accolta secondo il cerimoniale militare con ventuno colpi ma i festeggiamenti sono mesti: “I cubani hanno paura",
-        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/174030266-b3abdbd5-dd47-4c3c-9290-79f70617eac1.jpg"
-      },
-      {
-        "title": "India, la siccità devasta i raccolti: 66 agricoltori chiedono di ricorrere all’eutanasia",
-        "link": "https://www.repubblica.it/esteri/2027/01/01/news/india_siccita_el_nino_devasta_raccolti_66_agricoltori_chiedono_eutanasia-425839812/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2027-01-01T15:33:54.000Z",
-        "excerpt": "El Niño ha inaridito i campi e compromesso i raccolti, lasciandoli senza risorse e sommersi dai debiti. Cinquanta uomini e sedici donne hanno così fatto richiesta di “ ichha maran ” alle autorità locali. Nella speranza d",
-        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/163342897-ac2d53eb-c0f0-4060-8619-96c039b0787f.jpg"
-      },
-      {
-        "title": "Usa, Trump riesuma una legge maccartista contro chi collabora con Cuba: torna la caccia alle streghe",
-        "link": "https://www.repubblica.it/esteri/2027/01/01/news/trump_legge_anticomunista_70_anni_fa_cuba-425839008/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2027-01-01T13:34:18.000Z",
-        "excerpt": "Il presidente americano ha firmato una direttiva che ordina di esaminarne l’uso per perseguire individui e organizzazioni collegati a L’Avana. Durante la guerra fredda portò all’arresto e la prosecuzione contro chiunque ",
-        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/054130073-8b5dc29e-549f-4767-b9f7-3465f6af4991.jpg"
-      },
-      {
-        "title": "Chi comanda davvero a Kiev: le ombre sul “gruppo Monaco” e le pressioni sulla stampa ucraina",
-        "link": "https://www.repubblica.it/esteri/2027/01/01/news/chi_comanda_davvero_kiev_gruppo_monaco_pressioni_ukrainska_pravda_inchieste-425839394/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2027-01-01T11:16:02.000Z",
-        "excerpt": "L’Ukrainska Pravda denuncia le intimidazione dopo le inchieste su David Arakhamia, capogruppo in Parlamento del partito di Zelennsky e sulla rete di influenza di cui fa parte: politici e imprenditori che hanno acquisito ",
-        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/113914673-574c4878-d3b7-4b80-a5fb-adf5ab3cec98.jpg"
-      },
-      {
-        "title": "Come trasformare le bambine in investitrici di successo",
-        "link": "https://www.repubblica.it/esteri/dossier/lena/2027/01/01/news/donne_investimenti_borsa_educazione_finanziaria_bambine_continental_breakfast-425836416/?rss",
-        "source": "Repubblica Esteri",
-        "pubDate": "2027-01-01T08:00:00.000Z",
-        "excerpt": "A parità di conoscenze degli uomini in materia di azioni e investimenti, le donne investono molto meno, scrive il quotidiano tedesco Welt. Uno studio spiega da dove nasce questa insicurezza e perché, nel corso della vita",
-        "image": "https://www.repstatic.it/content/nazionale/img/2027/01/01/132812366-ed471c4f-48e9-4413-b826-4b04d8382289.jpg"
-      },
-      {
         "title": "I prezzi dell'oro registrano il peggior anno dal 2013, con i prezzi spot in calo del 36% rispetto al massimo storico",
         "link": "https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418",
         "source": "Investing.com Commodities",
@@ -528,7 +544,7 @@
         "image": "https://content-media.investing.com/news/LYNXNPEB880JW_M.jpg"
       },
       {
-        "title": "Il petrolio sale del 7% mentre Trump valuta la ripresa degli attacchi all'Iran",
+        "title": "Il petrolio balza del 7% mentre Trump valuta la ripresa degli attacchi all'Iran",
         "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
         "source": "Investing.com Commodities",
         "pubDate": "2026-12-31T20:06:31.000Z",
@@ -552,7 +568,7 @@
         "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBU00V_L.jpg"
       },
       {
-        "title": "I prezzi del petrolio salgono di oltre il 6% poiché le minacce degli Houthi e il rischio di un attacco iraniano riaccendono i timori sull'offerta",
+        "title": "I prezzi del petrolio salgono di oltre il 6% poiché le minacce degli Houthi e il rischio di un attacco da parte dell'Iran riaccendono i timori sull'offerta",
         "link": "https://www.investing.com/news/commodities-news/oil-mixed-as-us-stockpile-surge-offsets-fresh-hormuz-shipping-attacks-5108403",
         "source": "Investing.com Commodities",
         "pubDate": "2026-12-31T15:11:55.000Z",
@@ -566,80 +582,72 @@
         "pubDate": "2026-12-31T11:36:20.000Z",
         "excerpt": "",
         "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBU0GL_L.jpg"
-      },
-      {
-        "title": "Il prezzo del gas in Europa schizza al rialzo in seguito alle nuove notizie di attacchi in Iran, raggiungendo un aumento annuo del 130%",
-        "link": "https://www.investing.com/news/commodities-news/europe-gas-jumps-on-fresh-iran-strike-reports-capping-130-annual-surge-5108537",
-        "source": "Investing.com Commodities",
-        "pubDate": "2026-12-31T09:54:47.000Z",
-        "excerpt": "",
-        "image": "https://content-media.investing.com/news/NaturalGas_800x533_L_1778185544.jpg"
       }
     ]
   },
   "attualita": [
     {
-      "title": "Il prossimo discorso di fine anno: la vignetta di Ellekappa",
-      "link": "https://www.repubblica.it/politica/2027/01/02/news/il_prossimo_discorso_di_fine_anno_la_vignetta_di_ellekappa-425840317/",
+      "title": "Dalla telefonia alle sigarette: tutti i rincari del 2027",
+      "link": "https://www.repubblica.it/economia/2027/01/02/news/rincari_2027_tariffe_telefoni_sigarette_autostrade_monte_bianco-425840486/",
       "source": "Repubblica",
-      "pubDate": "2027-01-01T23:01:00.000Z",
+      "pubDate": "2027-01-02T04:00:00.000Z",
+      "excerpt": "Per le “bionde” aumenti di circa 7 centesimi a pacchetto ora e altri 6 a luglio. Più caro il passaggio per il traforo del Monte Bianco",
+      "image": null
+    },
+    {
+      "title": "Madame: “Ho rischiato di andare fuori di testa. Ora voglio solo pace”",
+      "link": "https://www.repubblica.it/spettacoli/musica/2027/01/02/news/madame_intervista_nuovo_album-425840168/",
+      "source": "Repubblica",
+      "pubDate": "2027-01-02T04:00:00.000Z",
+      "excerpt": "Ama gli inizi e insegue il piacere senza sosta, la cosa a cui non rinuncerebbe mai è la fantasia. Il 15 gennaio esce “Notti bianche” il quarto album in studio della cantautrice. Poi il tour. “Mi sento un po’ stronza, un ",
+      "image": null
+    },
+    {
+      "title": "Attacco in Iran, usata la “Madre di tutte le bombe”. Così gli Usa vogliono distruggere la montagna nucleare",
+      "link": "https://www.repubblica.it/esteri/2027/01/02/news/attacco_iran_stati_uniti_moab_madre_tutte_bombe_armi_nucleare-425840725/",
+      "source": "Repubblica",
+      "pubDate": "2027-01-02T02:54:02.000Z",
+      "excerpt": "L’emergenza immediata, prima delle armi atomiche, è però quella degli arsenali missilistici iraniani: gli Stati Uniti devono fermarli prima che le rappresaglie colpiscano Israele e le monarchie arabe del Golfo",
+      "image": null
+    },
+    {
+      "title": "Trump una belva ferita, la guerra come via di fuga alle pressioni del Congresso",
+      "link": "https://www.repubblica.it/esteri/2027/01/02/news/trump_una_belva_ferita_la_guerra_come_via_di_fuga_alle_pressioni_del_congresso-425840686/",
+      "source": "Repubblica",
+      "pubDate": "2027-01-02T00:19:45.000Z",
+      "excerpt": "L’attacco, ordinato dal presidente, arriva alla vigilia dell’insediamento del nuovo Congresso guidato dai democratici, decisi a limitare il raggio d’azione di Trump.",
+      "image": null
+    },
+    {
+      "title": "La vita blindata di Eisenkot: minacciato dall’estrema destra. In Israele clima da guerra civile",
+      "link": "https://www.repubblica.it/esteri/2027/01/02/news/gadi_eisenkot_minacce_estrema_destra_netanyahu_israele-425840422/",
+      "source": "Repubblica",
+      "pubDate": "2027-01-02T00:00:00.000Z",
+      "excerpt": "Anche Golan nel mirino. La polizia scorta i bus guidati da arabi. L’“Intifada di Netanyahu” ricorda l’omicidio Rabin",
+      "image": null
+    },
+    {
+      "title": "Cuba, il carretto con l’acqua e i maiali nel cortile: così tirano avanti i Roldán",
+      "link": "https://www.repubblica.it/esteri/2027/01/02/news/cuba_costo_vita_crisi_economica_famiglia_reportage-425840579/",
+      "source": "Repubblica",
+      "pubDate": "2027-01-02T00:00:00.000Z",
       "excerpt": "",
       "image": null
     },
     {
-      "title": "Chiama il 112 e confessa di aver ucciso la moglie a Cagliari",
-      "link": "https://www.repubblica.it/cronaca/2027/01/01/news/femminicidio_cagliari_marito_uccide_moglie-425840588/",
+      "title": "Cuba: “Ecco i droni, difensivi”. Trump rinnova la minaccia: “Ogni opzione è sul tavolo”",
+      "link": "https://www.repubblica.it/esteri/2027/01/02/news/trump_minaccia_cuba_raul_castro_droni-425840390/",
       "source": "Repubblica",
-      "pubDate": "2027-01-01T21:58:26.000Z",
-      "excerpt": "L’uomo, di 48 anni, è stato fermato e portato in questura",
+      "pubDate": "2027-01-02T00:00:00.000Z",
+      "excerpt": "L’isola ammette la produzione dei quadricotteri: “Però non servono ad attaccare”. Intanto Raúl Castro torna a parlare e avverte: “Supereremo tutti gli ostacoli",
       "image": null
     },
     {
-      "title": "Medio Oriente, le news. Usa e Israele lanciano l'attacco all'Iran, esplosioni in tutto il Paese. “La guida suprema tra gli obiettivi”",
-      "link": "https://www.repubblica.it/esteri/2027/01/01/diretta/iran_stati_uniti_news_oggi-425840535/",
+      "title": "“Il regime era in difficoltà, il raid ha allontanato la svolta”",
+      "link": "https://www.repubblica.it/esteri/2027/01/02/news/manuel_cuesta_morua_intervista_dissidente_cuba_regime_trump-425840051/",
       "source": "Repubblica",
-      "pubDate": "2027-01-01T21:24:16.000Z",
-      "excerpt": "Il Regno Unito ha richiamato il personale dell’ambasciata",
-      "image": null
-    },
-    {
-      "title": "Magistrato dona 9000 euro della tredicesima in beneficenza: “Faccio parte di una élite strapagata”",
-      "link": "https://bologna.repubblica.it/cronaca/2027/01/01/news/magistrato_dona_9000_euro_tredicesima_beneficenza_18_associazioni_cucine_popolari-425840294/",
-      "source": "Repubblica",
-      "pubDate": "2027-01-01T19:37:29.000Z",
-      "excerpt": "Luca Baiada ha 66 anni: ha scelto 18 associazioni che assistono i più fragili, tra cui la bolognese Cucine Popolari, a cui distribuire i soldi",
-      "image": null
-    },
-    {
-      "title": "Banche, allarme cybersicurezza colpite Mediolanum, Ifis e Poste",
-      "link": "https://www.repubblica.it/economia/2027/01/01/news/banche_allarme_cybersicurezza_colpite_mediolanum_e_ifis-425840219/",
-      "source": "Repubblica",
-      "pubDate": "2027-01-01T19:15:33.000Z",
-      "excerpt": "Il gruppo postale: stiamo verificando. Intrusioni hacker di fine anno negli altri due istituti che avvertono i clienti: sottratti i dati personali. Mediobanca Premier blocca i bonifici istantanei",
-      "image": null
-    },
-    {
-      "title": "L’abbraccio di Milano alle vittime di Crans. Le famiglie: “41 vite calpestate da piedi ingiusti”",
-      "link": "https://milano.repubblica.it/cronaca/2027/01/01/news/concerto_milano_vittime_crans_commemorazione_famiglie_vittime_feriti-425839987/",
-      "source": "Repubblica",
-      "pubDate": "2027-01-01T16:58:55.000Z",
-      "excerpt": "La zia di Achille Barosi parla a nome dei familiari delle vittime dal palco del concerto commemorativo organizzato in piazza Duomo. Il papà di Francesca Nota: “In Comune a Crans dovrebbero dimettersi tutti”",
-      "image": null
-    },
-    {
-      "title": "Gucci, parla il grande accusatore Carmine Rotondaro: “Voglio svelare il volto nascosto del lusso”",
-      "link": "https://www.repubblica.it/economia/2027/01/01/news/gucci_accusatore_carmine_rotondaro_lusso_ad_luca_de_meo_bild-425839976/",
-      "source": "Repubblica",
-      "pubDate": "2027-01-01T16:57:12.000Z",
-      "excerpt": "L’ex manager, in causa con la griffe, aveva diffuso un video con l’ad che indicava i clienti come “mucche da mungere”. Alla Bild spiega: “Non è il frutto di un’amarezza personale”",
-      "image": null
-    },
-    {
-      "title": "Cuba, il capodanno triste dell’Avana: tra veglioni nostalgici, cannonate e reggaeton",
-      "link": "https://www.repubblica.it/esteri/2027/01/01/news/cuba_capodanno_2027_avana_reportage-425839961/",
-      "source": "Repubblica",
-      "pubDate": "2027-01-01T16:41:28.000Z",
-      "excerpt": "Il racconto del passaggio al nuovo anno dall’isola appena colpita dal raid statunitense. La mezzanotte viene accolta secondo il cerimoniale militare con ventuno colpi ma i festeggiamenti sono mesti: “I cubani hanno paura",
+      "pubDate": "2027-01-02T00:00:00.000Z",
+      "excerpt": "Il dissidente Manuel Cuesta Morúa parla dagli arresti domiciliari: “La democrazia si costruisce con il dialogo tra popolo e governo, non con bombe straniere”",
       "image": null
     },
     {
